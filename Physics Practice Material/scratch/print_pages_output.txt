@@ -1,0 +1,285 @@
+=== atomic_physics_01.txt - PAGE 1 ===
+Bohr's Theory & Results
+1. The angular momentum of electron in nth orbit is given by
+A. h/2n
+B. n²h/2π
+C. nh/2
+D. nh
+A. 2nr = +
+nh
+B.mvr =
+nh
+D.mvr =
+nh
+3. To explain his theory, Bohr used the concept of
+A.Conservation of energy
+B. Conservation of quantum frequency
+C. Conservation of linear momentum
+D. Conservation of angular momentum
+second orbit is:
+A.0.5
+B.2
+C.1
+D.none of them
+5. Bohr's atomic model:
+A. Assumes that electrons have wave properties
+B. Assumes only certain values of angular momenta to be possible for orbital electrons
+C. Has an origin from the theory of relativity
+D. Assumes that an electron in an atom can never radiate.
+6. The difference in angular momentum associated with the electron in the two successive
+orbits ofhydrogen atom is
+A.
+B. h
+C.
+D. (n - 1)
+7. The orbital speed of the electron in the nth orbit is:
+2元
+A.Vn 
+nh
+B. Vn = 2nmrn
+2mrn
+nh
+C. Vn :
+nh
+Tmrn
+D.Vn= 23m/s
+8. The Rydberg constant'R' in per meter is
+A.1.0274x107
+B.1.04274x107
+C. 1.0674 x 107
+D. 1.0974 x 107
+9. SI unit of Rydberg constant is:
+A. m-2
+B. m-s
+C. m-1
+D. ms-1
+10.According to Bohr's atomic model, the energy is radiated in the form of a photon by an
+atom,whenever:
+A.One ofitselectrons jumpsfrom ahigherenergy orbittolower energyorbit
+B. One ofits electrons speed up in its orbit
+C. One of its electrons speed down in its orbit
+D. One of its electrons jumps from a lower energy to a higher energy orbit
+11.Which of the following statements about the Bohr model of the hydrogen atom is false
+A. Acceleration of electron in n=2 orbit is less than that in n=1 orbit
+B. Angular momentum of electron in n=2 orbit is more than that in n=1 orbit
+C.Kinetic energy ofelectron in n=2 orbit is less than thatin n=1orbit
+D. Potential energy of electron in n=2 orbit is less than that in n=1 orbit
+cS
+CamScanner
+
+=== atomic_physics_02.txt - PAGE 1 ===
+Hydrogen Spectrum
+B. Absorb energy
+A. Emit energy
+C. neither emit nor absorb energy
+D. both emit and absorb energy
+A. Visible
+B. Infrared
+C. of X-rays
+D. Ultraviolet
+3. The prominent lines of the Balmer series lie in
+A. Visible
+B. Infrared
+C. Ultraviolet
+D. Red
+4. The radiations emitted from hydrogen filled discharge tube show.
+A. Band spectrum
+B. Line spectrum
+C. Continuous spectrum
+D. None
+5. When electron jumps from nth to the pth orbit in a hydrogen atom then the wavelength of
+the emitted radiation is given by
+1[1
+A =R-动
+B. 
+R [p2
+1[1
+1=RH-7
+D.
+p2
+RH [42
+6. Lyman series in mathematical form can be written as:
+1= RH
+[1
+1[1-
+C.
+A.
+[22
+n2
+RH [12 -
+D.
+B.
+7. In emission spectrum of hydrogen atom, Paschen series is
+B.
+A.
+(12
+(1
+D.
+42
+n2
+8.
+in this relation P = 1, 2, 3 .... and n will be:
+A. P, P+ 1, P+ 2....
+C. P, P- 1, P- 2...
+B. P+ 1, P+ 2....
+D. P- 1, P- 2....
+9. In hydrogen spectrum, which one of the following series lies in the ultraviolet region:
+A. Balmer series
+B. Bracket series
+C. Pfund series
+D. Lyman series
+1o.Which of the following is not the spectral series of hydrogen atom?
+A. Paschen series
+B. Lyman series
+C. Balmer series
+D. None of these
+11.Paschen series is obtained when the transition of the electron is terminated on:
+A. 3rd orbit
+B. 2nd orbit
+C. 1st orbit
+D. 4th orbit
+12.The series spectral lines in the ultraviolet region of the hydrogen spectrum are called:
+A. Balmer series
+B.Brackett series
+C.Paschen series
+D. Lyman series
+13.The Balmer series is obtained when an electron in hydrogen atom jumps from higher
+orbit to an orbit where n is equal to:
+A.1
+B.2
+C. 3
+D. 4
+14.The ratio of the longest and shortest wavelength of the Lyman series is approximately:
+A.4/3
+B.9/4
+C. 9/5
+D. 16/7
+
+=== atomic_physics_02.txt - PAGE 2 ===
+15.The ratio of the longest and shortest wavelength of the Balmer series is approximately:
+A.4/3
+B.9/4
+C. 9/5
+D. 16/7
+16.According to Bohr's theory, a line in the Balmer series arises when the electron jumps
+from any of the higher orbits to the orbit with quantum number:
+A. 1
+B. 2
+C.3
+D. 4
+17.Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines
+emitted is called:
+A. Lyman
+B. Blamer
+C. Paschen
+D. Brackett
+18. Which of the following transitions in hydrogen atom emits the photon of highest
+frequency:
+A.n = 1 to n= 3
+B. n = 2 to n = 1
+C. n = 2 to n = 8
+D.n=6ton=2
+19.The shortest wavelength of Lyman series is (RH = Rydberg Constant):
+A. RH
+C. 3RH
+B. 1/RH
+D. 5/RH
+20.The shortest wavelength of Balmer series is (RH = Rydberg Constant):
+4/RH
+3RH
+5/RH
+21.The longest wavelength observed in Balmer series is:
+A.36/5R
+C. 36/11R
+B.36/7R
+D.36/13R
+22.The longest wavelength observed in Paschen series is:
+A 144/7R
+C 36/11R
+B 36/7R
+D 36/13R
+23.if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the
+emitted radiation has wavelength (R is the Rydberg's constant)
+A.
+36
+B. SR
+5R
+D.
+5R
+24.when an electron jumps from higher orbit to lower orbit it emits photon of energy equal
+to.
+A. Difference of the energies in the two orbits.
+B. Sum of the energies in the two orbits.
+C. The energy of the higher orbit
+D. None of these
+25.The shortest possible wavelength is associated with:
+A. Lyman Series
+C. Paschen Series
+B. Balmer Series
+D. Brackett Series
+26.Radiation with wavelength longer than red light is called:
+A.Ultravioletradiation
+B. Gamma radiation
+C. Infra-red radiation
+D.Visible radiation
+
+=== nuclear_physics_03.txt - PAGE 1 ===
+03:Law of RadioactiveDecayHalfLife
+A. 入=
+T1/2
+C. 入= 0.693 T1/2
+B. 入= T1/2
+D. 入= 0.693
+T1/2
+2. Half-life of radioactive element is:
+A. Inversely proportional to square of decay constant
+B. Directly proportional to decay constant
+C. Directly proportional to square of decay constant
+D. Inversely proportional to decay constant
+3. The decay constant is absolutely independent of:
+A. Mass number, charge number of radioactive substances
+B. Density of nucleons in parent of radioactive substance
+C. Temperature and pressure
+D. Volume and charge of radioactive element
+4. What is the half-time of a radioactive sample (in minutes), ifit means life is 200 s?
+A. 0.69 min
+C. 2.57 min
+B. 2 min
+D. 2.31 min
+5. In a sample of radioactive material, what fraction of the initial number of active nuclei
+will remain undisintegrated after half of a half-life of the sample?
+A.
+c. 1
+B.
+D. V2-1
+6. The radioactivity of a certain radioactive element drops to 1/64 of its initial value in 30
+seconds.Its half-life is
+A. 4 seconds
+C. 5 seconds
+B.3 seconds
+D. 2 seconds
+7. The decay constant of radium is 4.28 x 10-4 per year. Its half-life will be
+A.1240years
+C.1620years
+B.2000years
+D. 63 years
+8. Let T be the mean life of a radioactive sample. 75% of the active nuclei present in the
+sample initially will decay in time.
+A. 2T
+C. (In 2) T
+B. 4T
+D. 2 (In 2) T
+9. The half-life of radium is 1600 years. The fraction of a sample of radium that would
+remain undecayed after 6400 years is:
+A. V2
+c. 1/8
+B.14
+D. 1/16
+10.The percentage of the original quantity of a radioactive material left after five half-lives
+is approximately:
+C. 5%
+A. 1%
+B. 3%
+D. 20%
+CamScanner
+

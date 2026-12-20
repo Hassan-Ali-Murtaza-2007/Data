@@ -1,0 +1,527 @@
+=== PAGE 1 ===
+WORK AND ENERGY
+Chapter
+PRACTICE EXERCISE
+()
+A car of mass m has an engine which can deliver power P, what is the minimum time in
+which the car can be accelerated from rest to speed
+(a) Mv/P
+(b) P/Mv
+(c) Mv/2p
+(d) P/Mv2
+(2)
+Under the influence of a force, an object of mass 4 kg accelerates from 3 m/s to 6 m/s in 8 s.
+How much work was done on the object during this time?
+(a) 27J
+(b) 54 J
+(c) 72 J
+(d) 96 J
+(3)
+A 500gm ball is thrown vertically upward with K.E of 58.8J the K.E is reduced to half at
+a height of_m abovc point of projections
+(a) 2m
+ (b) 3m
+(c) 5m
+(d) 6m
+(4)
+Which of the following types of force does no work on the particle when it acts on it?
+(a) Frictional force
+(b)Gravitational force
+(c) Elastic force
+(d) Centripetal force
+(5)
+if a body of mass of 2 kg is raised vertically through 2m, then the work done will be
+(a) 38.2 J
+(b) 392.1 J
+(c) 39.2J
+(d) 3.92J
+(6)
+An elevator weighing 3.5 x 10+6 N is raised to a height.of 1000 m in the absence of
+friction, the work done is
+(a) 3.5 × 103 J
+(b) 3.5 × 104 J
+(c) 3.5 × 10° J
+(d) 3.5 × 10 J
+(7)
+The average power and instantaneous power become cqual if work is done at
+(a) Any ratc
+(b) Variable ratc
+(c) Uniform rate
+(d) High rate
+(8)
+The relation between horse power and watt is
+(a) 1 hp = 546 walts
+(b)1 hp=746 watts
+(c) 1 hp.= 1000 watts
+(d) 1 hp = 946 watts
+(6)
+Proton, clectron, neutron and α particles have same momentum. Which of them have highest KE?
+(a) Proton
+(b) Electron
+(c) Neutron 
+(d) α-particle
+(10)
+The power output of a lamp is 6W. How much energy does'the lamp give out in 2 minutes?
+(a) 3 J
+(b) 120J
+(c) 720J
+(d) 430J
+(1)
+Work done by variable force is determine by dividing
+(a) Force into small interval
+(b) Displacement into small interval
+(c) Both force and displacement into small intervals
+(d) Force into small and displacement into largc intervals
+A'box of mass m slides down a frictionliess inclined plane of length L and vertical
+(12)
+height h. What is the change in its gravitational potential energy?
+(a) -mgL
+(b) -mgh .
+(c) -mgL/h
+(d) -mgh/L
+The escape velocity of a body in gravitational field of earth is independent of
+(13)
+(a) Its mass
+(b) The angle at which it is thrown
+62
+CamScanner
+
+=== PAGE 2 ===
+Work and Energy
+(b) Twice
+(a) Once
+(d) Eight time
+(c) Four time
+(d) All in a, b and c
+(b) Neptune
+(a) Earth
+(d) Moon
+(c) Jupiter
+(b) Always negative
+(a) A/ways positive
+(d) Positive only for large frictional force
+18)
+(b) 4
+(a) 2
+(d) 8
+(c)6
+Iif velocity is doubled, then
+(19)
+[20】
+(a) -30J
+(b) OJ
+(c) -103 .
+(d) -15J
+One mega watt hour is equal to
+(21)
+(a) 3.6 × 10% j
+(b) 3.6 × 1012 J
+(c) 3.6 × 108 J
+(d) 3.6 × 10° J
+The work done by the force of the boy on the weight while he is holdinig it is:
+(a) 0
+(b) 90J
+(c) 60J
+(d) 40J
+（23）
+A block of mass 3 kg slides down a frictionless inclined plane of length 6 m and height 4
+m. If the block is released from rest at the top of the incline, what is its speed at the
+bottom?
+(a) 5 m/s
+(b) 8 m/s
+(c) 6 m/s
+(d) 9 m/s
+(24)
+)A man pulls a 100 N crate up on a frictionless plane, as shown. Assuming that the crate 
+moves at constant speed, the work done by the man at highest point is
+100N
+5m
+30
+(a) -500J
+(b) 500J
+(c) -250J
+(d) 0
+[25]
+(b) vesc = /2 vo
+(a) Vesc =1/2Vo
+(c) Vesc = Vo
+(d) Vesc = 2vo
+63
+CamScanner
+
+=== PAGE 3 ===
+(26)
+The escape velocity form the earth surface is about.
+(b) 7.5 km s-l
+(a) 4.2 km s*l
+(d) I1km sl
+(c) 9.5 km sl
+(27)
+F. What is the power developed by the boat?
+(b)
+(a) 
+(d) Fv
+(c) Fv?
+(28)
+When two protons are brought close, their
+(b) P.E. increases
+(a) Kinetic energy increases
+(d) P.E. doe not change
+(c) P.E. decreases
+(29)
+A trolley runs from P to Q along a track. At Q, its potential energy is 50 kJ less than at P.
+Trolley a
+At P, the kinetic energy of the trolley is.5 kJ. Between P and Q the work that the trolley
+does against friction is 1o kJ. What is the kinetic energy of the trolley at Q?
+(a) 35 kJ
+(b) 55 kJ
+(c) 45 kJ
+(d) 65 kj
+(30)
+Initially, four identical uniform blocks, each of mass m and thickness h, are spread on a table.
+How much work is done on the blocks in stacking them on top of one another?
+(a) 2mgh
+(b) 4mgh
+(c) 6mgh
+(d) 8mgh
+(31)
+A horizontal force F pulls a 2o kg box at a constant speed along. a horizontal floor. If the
+coefficient of friction between the box and the floor is 0.25, how much work is done by
+thc force F in moving the box through a distance of 2m?
+(a) 49 j
+(b) 98 J
+(c) 147.J
+T.961 (p)
+(32)
+Temperature of hot igneous rocks is about
+(a) 20, 000°C or more
+(b) 2000°C or more
+(c) 200C or morc
+(d) 20°C or morc
+(33)
+A ball is thrown vertically upwards. Neglecting air resistance, which statement is
+correct?
+(a) The kinetic cncrgy of thc ball is greatest at the greatest height attained
+(b) The potential energy of the ball increase uniformly with time during the ascent.
+(c) By the principle of conservation of momentum, the momentum of the ball is constant
+throughout its motion
+(34)
+Propulsion force of a rocket is
+(a) Non-conscrvative force
+(b) Conservative force
+(c) Conservative and rocket has reached high altitude
+(d) None of these
+64
+cS
+CamScanner
+
+=== PAGE 4 ===
+Chapter-4
+Work and Energy
+(35)
+length I is:
+(a) mgh
+(b) mg (h* +1)
+(c) mghsino
+(d) mghcos0
+Geothermal energy is a
+(36)
+source of energy.
+(a) Non-renewable
+(b) Stable
+(c) Renewable
+(d) None of the above.
+(37)
+rock hit the ground?
+(a) 8 m/s
+(b) 10 m/s
+(c) 12 m/s
+(d) 20 m/s
+(38)
+(a) 50 W
+(b) 100 W
+(c) 200 W
+(d) 400 w
+(39)
+(a) Mass 3M and spccd v
+(b) Mass 3M and specd 2v
+(c) Mass 2M and speed 3v
+(d) Mass M and speed 4v
+A body travels displacement of 10 m by force of 5N if work done is 25 J then angle
+(40)
+between F and d is
+(a) 00
+(b) 450
+(c) 300
+(d) 60°
+(41)
+A particle of mass 10 g is kept on the surface of a uniform sphere of mass 100kg and
+radius 10cm. find the work to be done against the gravitational force between them to
+take the particle far away from them.
+(a)13.34 ×10-10. )
+(b) 3.33 ×10-l0 J
+(c) 6.67 ×10-l" j
+(d) 6.67 ×10-1" J
+(42) : A man of mass 65 kg is holding a bucket of mass 15 kg. He walks 50 m on a level road at 
+a constant speed of 3 ms-' and then climbs up a hill of height 20 m. What is the work
+done by the man in lifting the bucket? Take g = 10ms-2.
+(a) 2.05 kJ
+. (b) 3.0 kJ
+(c) 12 kJ
+(d) 16 kJ
+(43)
+An electric motor can lift a weight of 2000 N through a height of 10 m in 20 s. What is the
+power of the motor?
+(b) 1000 W
+(a) 10 W
+(d) 2000 w
+(c) 1500 W
+(44)
+A bicycle, motor cycle, car and a truck have same momentum. Which of them have
+highest K.E?
+(b) Motor cycle
+(a) Truck
+(d) Bicycle
+(c) Car
+65
+CamScanner
+
+=== PAGE 5 ===
+Work and Er
+Chapter-4
+(45)
+along the y-axis?
+(b) 12 J
+(a)6 J
+(d) 24 J
+(c) 18 J
+(46)
+height will be
+(b)50 m
+(a) 100 m
+(d) 5 m
+(c) 10 m
+(47)
+velocity on reaching the ground
+(b) 1.41 ms-
+(a) 1410 ms-
+(d) 9800 ms-1
+(c) 141 ms*l
+(48)
+(b) 900
+(a) 00
+(d) 230
+(c) 600
+(49)、
+(a) only potential energy
+(c) only kinetic energy
+(50)
+momentum will be same
+(b) 4 : 1
+(a) 18 : 1
+(d) 104 : 1
+(c) 1 : 4
+ANSWER KEY
+b.
+CamScanner
+
+=== PAGE 6 ===
+EXPLANATORYNOTES
+Workand Energy
+Chapter-4
+my?
+P=
+2t
+my?
+2P
+= 54J
+Gain in P.E = Loss in K.E.
+(3)
+K.E
+mgh
+K.E
+2mg
+58.8
+2×0.5×9.8
+58.8
+9.8
+h=6m
+Centripetal force does not work. Because centripetal force is perpendicular to displacement.
+(4)
+(5)
+W = mgh
+=2×9.8×2=39.2J
+(6)
+W= mgh
+=3.5×10°×103
+= 3.5x 10′ J
+At uniform rate average and instantaneous values are equal.
+(8)
+1 hp = 746 watt
+p2
+(P = const.)
+(9)
+K.E
+K.Eα
+2m
+Since mass of electron is least, so it has highest K.E.
+67
+CamScanner
+
+=== PAGE 7 ===
+Chapter-4
+and Er
+(10)
+ W = Pt = 6W×120scc = 720J
+(11)
+(12)
+Change in P.E = Final value-initial value
+= 0 - mgh = -mgh
+(13)
+projection.
+(14)
+Book information.
+(sl)
+Book information.
+(9)
+Book information.
+(17)
+Frictional forcc and displacement are always opposite, fo give -fve work.
+(81)
+Initial and final K.E of projectile are same.
+K.E
+2×4=4J
+(19)
+P=mv, K.E=-
+Po v, K.E αcv?
+If velocity is doubled, momentum will also double and K.E becomes four times.
+(20)
+Work done on body against gravitation is always negative.
+W =-mgh =-(2×10×1.5)= -30J
+(21)
+IMW h = I ×10°W ×3600sec
+= 3.6×10' J
+(22)
+In case of just holding wcight without displacement, work is zero.
+(23)
+loss of P.E = Gain in K.E
+mgh -=my?
+/2gh =v
+/2×10×4 =v
+9 = /80 = v
+cS
+CamScanner
+
+=== PAGE 8 ===
+Work and Energy
+(25)
+J2gR, v, = VgR
+J2v.
+J2gR = 1 1 kms-'
+P= Fv
+5+x-10= K.E +-50
+K.Eg= 5-10+ 50 = 45KJ
+(30)
+Wal = W,+ W, + W, + W;
+= mgh, + mgh, + mgh, + imgh.
+= 0+ mgh + 2mgh + 3mgh
+: = 6mgh
+(31)
+W=μmgS = F,S
+= 0.25×20×9.8×2
+= 98J
+(32)
+(34)
+(35)
+W=AP.E
+W = mgh -0= mgh
+(36)
+(37)
+loss of P.E - work against friction = Gain in K.E
+Imgh - fh = =mv?
+1600 -800 = 2v2
+20ms' = v
+(38)  P= Fv= 200×2 = 400 W
+69
+CamScanner
+
+=== PAGE 9 ===
+Chapter-4
+(39)
+K.E=-
+3 mv?
+=18mm））
+=18K.E
+K.E'-
+(40)
+W=Fdcoso
+25 = (5)(10)cos0
+cos'()=0
+60° = 0
+(41)
+GMm
+6.67×10- ×100×10-2
+=6.67×10-l0 J
+W-AU
+10-1
+(42)
+W = mgh = 15×10×20
+W=3000J=3kJ
+(43)
+mgh
+Wxh
+2000×10
+1000W
+20
+(44)
+K.E
+2m
+K.E oc
+ = constant)
+(45)
+W=Fd, +Fd, +Ed,
+=(0)(1)+(2)(3)+(3)(4)
+W=18J
+(46)
++h=*^
+Y=0.
+ID='h
+10
+10
+x10x(1)
+cs
+CamScanner
+
+=== PAGE 10 ===
+Work and Energy
+Chapter-4
+(47)
+v= V2×10×1000
+p=V2000
+y=141/
+(48)
+P=F.v
+P= Fvcos0
+0 = cos
+2500
+=COS
+500×10
+()
+= COS
+:09 = 0
+energy and half potential energy.
+(50)  Mass of α - paricle=6.644×10-2 kg
+mass of proton = 1.672 × 10-27 kg
+P。=Pp
+K.E
+K.Eα
+L672 x T0-27
+K.E.
+m.
+4 (1.672×t0-7)
+K.E.
+K.e.
+71
+CS
+CamScanner
+

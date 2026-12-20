@@ -1,0 +1,549 @@
+=== PAGE 1 ===
+MEASUREMENTS
+Chapter
+PRACTICE EXERCISE
+(1)
+A nanosecond is:
+(a) 10°s
+(b) 10-10 s
+(c) 10-'s
+(d) 10-" s
+(2)
+The dimension of energy density is same as that of
+(a) Pressure
+(b) Force
+(c) (velocity)?
+(d) Acceleration
+(3)
+The quantities L/R and RC (where L, C and R stand for inductancc, capacitance and
+resistance respectively) have the same dimensions as those of
+(a) Velocity
+(b) Acceleration
+(c) Time
+(d) Force
+(4)
+Which pair of quantities has dimensions different from the other three pairs?
+(a) Impulse and linear momentum
+(b) Plank's constant and angular momentum
+(c) Moment of inertia and moment of force(d) Young's modulus and pressure
+(5)
+In scientific notation numbers are expressed in
+(a) Power of ten
+(b) Powers of two
+(c) Reciprocal
+(d) Decimal
+(6)
+1024 can be written in scicntific notation as
+(a) 1.024x103
+(b) 210
+(c) 0.000976
+(d) 1/0.00097
+(7)
+The dimensions of plank's constant are the same as those of
+(a) Energy
+(b) Power
+(c) Angular frequency
+(d) Angular momentum
+(8)
+The density of a cube is measured by measuring its mass and the length of its side. If the
+maximum errors in the measurement of mass and length are 3% and 2%, respectively
+the maximum error in the measurement of density is
+(a) 1%
+(b) 5%
+(c) 7%
+(d) 9%
+(9)
+The uncertainty in a measurement may occur due to
+(a) Limitation of an instrument
+(b) Natural variation of the object to be measured
+(c) Inadequate technique
+(d) All given in a, b and c
+(10)
+Which of the following quantities has not been expressed in the proper units?
+(a) Young's modulus =Nm'?
+(b) Surface Tension=Nm'l
+(c) Pressure=N m*2
+(d) Energy = Kg ms*l
+(11)
+One nanometer is equal to
+(a) 10 mm
+(b) 10-6 cm
+(c) 10-7 cm
+(d) 10-° cm
+(12)
+A digit zero in a measurement
+(a) May or may not be significant
+(b) A/ways significant
+(c) A/ways insignificant
+(d) Significant only if left to a significant figure
+cs
+CamScanner
+
+=== PAGE 2 ===
+Chapter-1
+Measurements
+(13)
+Number of sig:cant figures in 0.0173 are
+(a) Three
+(b) Four
+(c) Five
+(d) Two
+(14)
+Smaller the least count of the instrument more is the measurement
+(a) Accurate
+(b) Precise
+(c) Accurate and precise
+(d) None of these
+(15)
+The number of significant figures in 15.0 is/are
+(a) 2
+(b) 6
+(c) 1
+(d) 3
+(16)
+The equation of plane progressive wave is given by. y = Asin(ol - kx) the dimensions of
+o/k are that of
+(a) Frequency
+(b) Velocity
+(c) Wavelength
+(d) Inverse of velocity
+(17)
+Dimensional analysis is helpful for
+(a) Deriving a possible formula
+(b) Checking the homogeneity of a physical equation
+(c) Verification of laws
+(d) Only a and b are correct
+(18)
+Which equation is not dimensionally correct?
+(a) E=mc2
+(b) v(-V;+at
+(c) S =vt?
+(d) S =
+at?
+(19)
+SI unit of coefficient of viscosity is
+(a) kg.m.s*!
+(b) kg m'.s-!
+(c) kg.m.s
+(d) kg*".m".s-i
+(20)
+Three students measured length of a needle with meter rod and recorded as: (i) 0.2145m
+(ii) 0.21m (ii) 0.214m. Which one is correct record?
+(a) Only (i) 
+(b) Only (ii)
+(c) Only (iii)
+(d) Both (i) and (ii)
+(21)
+A force F is applied on a square plate of side L. If the percentage error in the
+determination of L is 2% and that in F is 4%, maximum error in pressure is
+(a) 2%
+(b) 4%
+(c) 6%
+(d) 8%
+(22)
+The energy of a photon of light of frequency f is given by hf, where h is the
+Planck constant. What are the base units of h?
+(a) kg m s-!
+(b) kg m² s-i
+(c) kg m² s-2
+(d) kg m? s-3
+(23)
+Steradian is the SI unit of
+(a) Plane angle
+(b) Solid angle
+(c) Both plane angle and solid angle
+(d) Neither plane angle nor solid angle
+(24)
+Which pair has same dimension
+(a) Work, torque
+(b) Work, energy
+(c) Energy, torque
+(d) All are correct
+(25)
+Total uncertainty, in result obtained from the subtraction of two measurement, is equal to
+(a) Sum of their absolute uncertainties
+(b) Difference of their absolute uncertainties
+(c) Product of their absolute uncertainties  (d) Division of their absolute uncertainties
+CamScanner
+
+=== PAGE 3 ===
+Chapter-1
+Menaurementa
+(26)
+Which one is the highest power multiple?
+(a) giga
+(b) peta
+(c) mega
+(d) deen
+(27)
+One femto stands for
+(a) 10-15
+(b) 10-12
+(c) 10-9
+(d) 10-6
+(28)
+Percentage uncertainty in radius r is 2%. The percentage uncertainty in volume of
+sphere is
+(a) 4%
+(b) 6%
+(c) 8%
+(d) 9%
+(29)
+The unit of force is
+and its symbol is
+Which is the correct pair?
+(a) Newton, n
+(b) Newton, N
+(c) Newton, n
+(d) newton, N
+(30)
+Which quantity has different units from the other thrce?
+(A) Weight
+(b) The Young modulus × area
+(c) Rate of change of momentum
+(d) Density × volume × velocity
+(31)
+Which one is the derived quantity in SI units?
+(a) Electric current
+(b) Electric charge
+(c) Mass
+(d) Amount of substance
+(32)
+Which one is the correct representation of the unit of pressure?
+(a) newton'/meter
+(b) newton/meter2
+(c) newton/meter -2
+(d) Newton/meter?
+(33)
+In an experiment to determine the acceleration of frce fall g, the period of oscillation T
+and length t of a simple pendulum were measured. The uncertainty in the measurement
+of ( was estimated to be 4% and that of T, 1%. The value of g was determined using the
+formula g =
+What is the uncertainty in the calculated value for g?
+T?
+(a) 2%
+(b) 6%
+(c) 5%
+(d) 8%
+(34)
+Which experimental technique reduces the systematic error of the quantity being
+investigated?
+(a) Adjusting an ammeter to remove its zero error before measuring a current
+(b) Timing a large number.of.oscillations to find a period
+(c) Measuring the diameter of a wire repeatedly and calculating the average
+(d) All of these
+(35)
+In multiplication and division of measurement
+(a) Percentage uncertainties are added
+(b) Absolute uncertainties are added
+(c) Percentage uncertainties are divided
+(d) Absolute uncertainties are divided
+(36)
+The number of significant figures in 5.400 are
+(a) Three
+(b) Five
+(c) Two
+(d) Four
+(37)
+Which of the following could be measured in the same units as force?
+(a) Momentum ×distance
+(b) Energy × distance
+(c)Energy/time
+(d)Energy/distance
+(38)
+The number of significant figures in the length ofa bnr 980Omm measured by meter rod are
+(a) Four
+(b) Three
+(c) Two
+(d) None of these
+cs
+CamScanner
+
+=== PAGE 4 ===
+Chapter-1
+Measurements
+(39)
+A radio aerial of length L, when the current is I, emits a signal of wavelength  and
+power P. These quantities are related by
+(T
+P= kl?
+Where k is a constant. What unit, if any, should be used for the constant k?
+(a) Volt
+(b) Watt
+(c) Ohm
+(d) No unit
+(40)
+Dimension of resistance
+(a) [M'L2T-"A-2]
+(b) [M'L-2T3A-2]
+(c) [M-"L2T-3A-{]
+(d) [MT-2]
+The equation of state of a real gas can be expressed as
+(41)
+-b)=cT where P is
+pressure, V the volume, T the absolute temperature and a, b and c are constants. What
+are dimensions of a?
+(a) [MLT"]
+(b) [ML'T-2]
+(c) [M°L3T]
+(d) [ML-2T5]
+(42)
+Thc error in measurement may occur due to
+(a) Inexperience ofa person
+(b) The faulty apparatus
+(c) Inappropriate method.
+(d) Due to all reasons in a, b and c
+(43)
+Total No. of base units in international system of unit.
+(a) 7.
+(b) 3
+(c) 5
+(d) 10
+(44)
+Random errors can be reduced by
+(a) Taking zero correction
+(b) Comparing the instrument with another more accurate one
+(c) Taking mean of several measurement
+(d) All methods explained in a, b and'c
+(45)
+Time period T of a simple pendulum may depend on m, the mass of the bob, l, the length
+of the string and g, the acceleration due to gravity, i.e. T oc m'l'g' What are the values of
+a, b and c?
+(b) C
+(46)
+The velocity of a particle is given by:
+V = at' +bt +c.
+If v is measured in ms-' and t is measured in s, the unit of:
+(a) a is ms-!
+(b) b is ms-!
+(c) c is ms-l
+(d) a and b are same but that of c is different
+(47)
+The least count of a stop watch is 0.1 sec. The time of 20 oscillations of the pendulum is
+found to be 20 sec. The percentage error in the time period is:
+(a) 0.25 %
+(b) 0.5 %
+(c) 0.75%
+(d) 1.0%
+(48)
+Physics is an experimental science'and the scientific method emphasizes on:
+(a)Accurate measurements
+(b)Approximate measurements
+(c) Uncertain measurements
+(d) % age measurements
+cs
+CamScanner
+
+=== PAGE 5 ===
+Chapter-1
+Measurements
+(49)
+What is the answer or millix kilo
+deca
+(a) 102
+(b) 10~3
+(c) 10~l
+(d) 107
+(50)
+The radius of a ball is (5.2 + 0.2) cm. Thc percentage error in the volume of the ball is:
+(a) 11%
+(b) 4%
+(c) 7%
+(d) 9%
+ANSWER KEY
+21
+32
+42
+12
+33
+43
+34
+35
+26
+36
+16
+46
+37
+17
+28
+38
+18
+8t
+39
+19
+49
+30
+40
+10
+50
+EXPLANATORY NOTES
+(1)
+Nano is prefix which is equal to 10-9.
+Energy
+Nm
+(2)
+Energy density
+Nm-2
+Volume
+m3
+Pressure = P :
+= Nm-?
+(3)
+(i) RC =
+t = sec
+Henry
+VsA-!
+()
+ sec
+.ohm
+VA-!
+(4)
+- Moment of Inertia = I = mr? =kgm?
+Moment of force = torque =.  =  × F = Nm = kgms-'m = kgm’s-?
+(5)
+Basic rule
+(6)
+1024=1.024×103
+(7)
+nh
+L = mvnrn :
+2元
+cs
+CamScanner
+
+=== PAGE 6 ===
+Chapter-1
+Measurene
+(8)
+% percentage error in p= percentage error in mass + 3 × percentage error in length
+= 3% +3×2% = 9%
+(9)
+Causes of uncertainty.
+(10)
+Energy = J = Nm = (kgms)m
+= kgm’s-2
+(11)
+Inm = 10-m
+= 10-7×102m = 107cm
+(12)
+Basic rule of significant figures.
+(13)
+Zeroes on left side of non-zero digit are not significant.
+(14)
+Least count means more precise measurement
+(15)
+Zeroes on right side of non-zero digit are always significant.
+(16)
+[o1] -[kx] 
+[][]
+= velocity
+(17)
+Use of dimensional analysis.
+(18)
+S=vt?
+L.H.S=S=m=[L]
+R.H.S=vt²=(ms")(s°) = ms=[LT]
+(61)
+F =6元mrv
+mxms
+(20)
+Least count of metre rod is Imm.
+(21)
+Percentage error in P= percentage error in F + 2 × percentagc error in 
+= 4% + 2× 2% = 8%
+(22)
+E= hf
+kgms
+cs
+CamScanner
+
+=== PAGE 7 ===
+napter-
+(23)
+Unit of solid angle.
+(24)
+Dimension of work, energy and torque is same i.c. [ML'T-2].
+(25)
+Absolute uncertainties are always added.
+(27)
+Femto is prefix.
+(28)
+Percentage error in v = 3 × percentage error in r
+ = 3× 2%
+= 6%
+(29)
+Convention to write unit.
+(30)
+= px volume × velocity
+= kgmxm × ms-l = kgms!
+(31)
+Q=Ixt
+(32)
+m?
+4元℃
+(33)
+T?
+Percentage error in g = percentage error in ( + 2, × percentage error in T
+= 4% + 2× 1%
+= 6%
+(34)
+A Zero error is a systematic error.
+(35)
+(36)  Zerces on right side of reading after decimal are always significant.
+(37)
+W = Fd
+(38)
+Least count of meter rod is Imm.
+Js- × m?
+(39)
+Watt
+ohm
+(: P=T'R)
+A'xm?
+(40)
+Jc-
+AXC
+AxAxS
+Kgm's--
+MLT-A]
+cs
+CamScanner
+
+=== PAGE 8 ===
+Chapter-1
+Measurement.
+(41)
+P→a=pv?
+= Kgm"'s(m")
+= ML'T-?
+(42)
+All are the reasons of error.
+(43)
+Seven base quantities has seven base units.
+(44)
+Random error can only remove by taking mean.
+(45)
+Tαmig
+(46)
+v= at'+bt +c
+As 'v' is in ms-', all other quantities which are being added must have same units, so 'c' is
+ms-!
+0.1
+(47)
+× 100 = 0.5%
+20
+(48)
+10-3 ×103
+(49)
+1-01
+10'
+0.2
+(50)
+Percentage error in radius :
+<100 = 3.8%
+5.2
+Percentage.error in volume :
+= 3.8%×3 ~ 11%
+cs
+CamScanner
+

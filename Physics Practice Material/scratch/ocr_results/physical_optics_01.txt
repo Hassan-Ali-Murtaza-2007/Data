@@ -1,0 +1,677 @@
+=== PAGE 1 ===
+MCQS
+(1)
+In Young's experiment for interference of light
+(8)
+In Young's double-slit experiment the separation
+with two slits, maxima occur at angles for which
+between the slits is doubled and the distance
+between the slit and screen is halved. The fringe
+width becomes:
+(a) distance of slits from screen
+(a) one-fourth
+(b) half
+(b) distance between dark and bright fringes
+(c) double
+(d) quadruple
+(c) distance between slits
+(9)
+ The fringe pattern observed in Young's double slit
+(d) width of m"h fringe
+experiment is:
+Young's experiment establishes that:
+(2)
+(a) a diffraction pattern
+(a) light consists of wave
+(b) an interference pattern
+(b) light consists of particles
+(c) a combination of diffraction and interference
+(c) light is neither particle nor wave
+patterns
+(d) light is both particle and wave
+. (d) neither a diffraction nor an interference
+Colours of thin films are due to:
+(3)
+pattern
+(10)  The phenomenon of interference is shown by:
+(a) dispersion of light  (b) interference of light
+(c) absorption of light  (d) scattering of light
+(a) longitudinal mechanical waves only
+When viewed in white light, soap bubbles show
+(4)
+(b) transverse mechanical waves only
+colours because of:
+(c) non-mechanical transverse waves only
+(a) interference
+(b) scattering
+(d) all the above types of waves
+(c) diffraction
+(d) dispersion
+(11)
+Polarization of light proves the:
+(5)
+ A thin air film between a plane glass plate and a
+(a) corpuscular nature of light
+convex lens is irradiated with parallel beam of
+(b) quantum nature of light
+monochromatic light and is observed under a
+(c) transverse wave nature of light
+microscope. We see:
+(a) uniform brightness
+(d) longitudinal wave nature of light
+(12)  Longitudinal waves do not exhibit:
+(b) comp!ete darkness
+(a) refraction
+(c) field crossed over by concentric bright and
+(b) reflection
+dark rings
+(c) diffraction
+(d) polarization
+(d) field crossed over by straight bright and dark
+(13) Two sources of waves are called coherent if:
+fringes
+(a) both have the same amplitude of vibrations
+(6)
+Huygen's conception of secondary waves:
+(b) both produce waves of the same wavelength
+(a). helps us to find the focal length of a thick
+(c) both produce waves of the same wavelength
+lens
+having a constant phase difference
+(b) is a geometrical method to find a wave-front
+(d). both produce waves having the same velocity
+(c) is used to determine the velocity of light
+(14) In Young's experiment with one source and two
+(d) is used to explain polarization of light
+slits, one of the slits is covered with black paper.
+(7)
+The fringe width in Young's double slit
+Then:
+experiment can be increased by decreasing:
+(a) the fringes will be darker
+(a) separation of the slits
+(b) the fringes will be narrower
+ (b) distance between slit and stress
+(c) the fringes will be broader
+(c) wavelength of the source of light
+(d) non fringes will be obtained and the screen
+(d) all of the above
+will have uniform illumination
+cs
+CamScanner
+
+=== PAGE 2 ===
+Physical Optics
+126
+(15) In Young's interference experiment with one
+(21) Interference and diffraction of light support the:
+source and two slits, one slit is covered with a
+(a) electromagnetic nature of light
+cellophane sheet which absorbs half the intensity.
+(b) wave nature of light
+Then:
+(c) quantum nature of light
+(a)no fringes are obtained
+(d) longitudinal nature of light waves
+(b) bright fringes will be brighter and dark
+(22)
+Which one of.the following properties of light
+fringes will be darker
+does not changes with the nature of medium?
+(c) all fringes will be darker
+(a) velocity
+(b) wavelength
+(d) bright fringes will be less bright and dark
+(c) frequency
+(d) amplitude
+fringes will be less dark
+(23)  Huygen's principle is used to explain the:
+(16) Oil floating on water appears coloured due to
+(a) speed of light
+(b) dispersion of light
+interference of light. The approximate thickness
+of oil for such effect to be visible is:
+(c) propagation oflight (d) reflection of light
+(a) I'cm
+(b) 1 mm
+(24) Polarized sun glasses decreases glare on a sunny
+day because they:
+(c) 10,000 A
+(d) 100 A
+(a) completely absorb the light
+Note (angstrom A)
+(b) block a portion of light
+(c) have a special colour
+It is an obsolescent unit of length, used in atomic
+(d) refract the light
+physics and chemistry, equal to 10-l0m, it is
+being superseded by the nanometer.
+(25) The central part of Newton's.rings is dark due to
+the reason that:
+(17)  Candela is aunit of:
+(a) the reflection from the lower surface of air
+(a) acoustic intensity (b) electric intensity
+film undergoes a phase shift of 180°
+(c) magnetic intensity (d) luminous intensity
+(b) the part of the ray reflected from upper
+Note: (Luminous intensity)
+ surface of plane : onvex lens undergoes a
+Luminous intensity of a source is defined as,
+phase shift of 180°
+"light energy emitted by the source per unit time
+(c) the reflection froin the upper surface of air
+per unit solid angle".
+film undergoes a phase shift of 1800
+(18) In Huygen's wave theory, the locus of all the
+(d) all of the above
+points in the same state of vibration is called a:
+(26)  Longitudinal waves do not exhibit:
+(a) refraction
+(a) half period zone (b) vibrator
+(b) reflection
+(c) diffraction
+(d) ray
+(c) wave-front
+(d) polarization
+(19) In a Young's double-slit experiment the distance
+(27) The splitting up of white light into component
+between slits is d, distance of the screen from
+colours is called:
+the slits is D and the wavelength of light is 2.
+(a) refraction
+(b) interference
+The expression for the wavelength is:
+(c) reflection
+(d) dispersion
+(b)
+(28) The interference fringe spacing.depends on:
+(a)
+(a) the wavelength of light used
+22D
+32D
+(c)
+(d)
+(b) separation between the source
+(c) the distance of screen from the coherent sources
+(20) Light from the sun reaches the Earth in:
+(d) all of the above
+(a) spherical wave-fronts
+(29) Newton's rings are experimentally derived from
+(b) plane wave-fronts
+the phenomena of:
+(a) polarization of light (b) resolution of light
+(c) packets
+(d) all of these
+(c) interference of light (d) diffraction of light
+cs
+CamScanner
+
+=== PAGE 3 ===
+(30) The interference can occur only if the two
+(37) The path difference between rays from two
+sources of light:
+ sources at a point of maximum is:
+(a) have same frequency
+(a)ddmulipeo(b) evenmulipleo
+(b) have different frequencies
+(c) have frequency very close to each other
+(c) integral multipleof (d) none of these
+(d) none of these
+(38) The equation for Michelson's interferometer is:
+(31) The path difference between rays from two
+sources at a point of maximum is:
+(b) L=±m)
+(a) L = 2ma
+(c) Lm = 2)
+(d) ^L = 2m
+(b) even multiple of
+(39) The wavelength of x-rays is of the order of:
+(a) 10 A
+(b) 1000 A
+(c) integral multiple of
+(c) 1A
+(d) 100 A
+(d) none of the above
+(40) A diffraction grating has 500 lines per mm. Its
+(32) To observe diffraction, the size of the obstacle:
+slit spacing or grating element will be:
+(a) 5 × 10-3 mm
+(a) should be of the same order as the wavelength
+(b) 2 × 10-* mm
+(c) 2 × 10° mm
+(b) should be much larger than the wavelength
+(d) 500 mm
+(41)  Expressionforpath
+difference
+(c) has no relation to wavelength
+during
+constructive interference by grating plate is:
+(d) should be exactly half the wavelength
+(33) In Young's double slit experiment the condition
+(a) d sing =
+for dark fringes or destructive interference is:
+(c) d sino = ma
+(d) d sino =
+(d) 2d sino = m2
+(42) A limited region taken on the wave-front formed
+(c), d sino = ma
+at a very large distance from a source can be
+(34) In Young's double slit experiment, if white light
+regarded as:
+is used:
+(a) spherical. wave-front .. (b) plane wave-front
+(a) bright fringes will be seen
+(c) cylindrical wave-front (d) none of these
+(b) dark fringes will be seen 
+(43) Two light sources (beams) obtained from a
+(c) alternate dark and bright fringes will be seen
+single source are called:
+(d) no interference fringes will be seen
+(a) non-coherent sources
+(35) In Young's double slit experiment the condition
+(b) coherent sources
+for bright fringes or constructive interference is:
+(c) monochromatic sources
+(a) d sine=(m)a (b) d sine=m)
+(d) spherical sources
+(44) If the movable mirror M in Michelson
+(d) 入 sino = md
+interferometer moves a distance
+the path
+(36) Interference and diffraction of light support the:
+difference introduced is:
+(a) wave nature of light
+212
+(a) 入
+(b) 
+(b) quantum nature o flight
+(c) transverse nature of light
+32
+24
+(c)
+(d)
+(d) complex nature of light
+cs
+CamScanner
+
+=== PAGE 4 ===
+(45) In an interference pattern:
+(52) If in a Young's double slit experiment, the
+distance between the slits is' halved and the
+(a) bright fringes are wider than dark fringes
+distance between slit and screen is doubled, then
+(b) Dark fringes are wider than bright fringes
+the fringe width will become:
+(c) both dark and bright fringes are of equal width
+(a) four times
+(b) unchanged :
+(d) bright fringes are narrower'than dark fringes
+(c) :half
+(d) double
+(46) Laser light is considered to be coherent because
+(53) If the path difference between the interfering
+it consists of:
+waves. is n) then the fringes obtained on the
+(a) many wavelength
+. 'screen will be:
+(b), uncoordinated wavelength
+(a) coloured
+(b) white
+(c) coordinated waves of exactly
+the
+same
+(c) bright
+(d) dark
+wavelength .
+ : (d) divergent beams.
+(54): In Newton's rings formed with reflected light
+central fringe (ring)'is ... when sodium light
+(47), Optically active substances are those 'substances
+'is used.
+which:
+(a) bright
+(b) dark
+(a) produce polarized light
+(c) white
+(d) red
+(b) rotate the'plane of polarization of polarized
+light
+(55)  The wave nature of light was proposed by:
+(c). produce double refraction : 
+(a) Thomas young.
+(b) Fresnel
+(d) convert a plane polarized light into
+(c) Maxwell
+. (d) Huygen
+circularly polarized light.
+(56)  Electromagnetic waves transport:
+(48)
+The illumination from the sun is greater at noon
+than in the evening because:
+(a) Energy only
+(a) the sun is brighter at noon
+(b) Momentum only
+(b) the sun is'nearer to the earth at noon
+:(c) Both energy and momehtum
+(c) the rays of the sun are less oblique at nooh
+(d) Momentum and disturbance
+that in the morning
+(57) According to moderm idea about the nature of . 
+(d) the atmo'sphere is thinner at naon than in the
+light, light shows: :
+morning
+(a) Particle nature only (b) Wave nature only
+(49) If a torch is used .in place .of monochromatic
+(c) Dual nature
+(d) Electromagnetic
+light in Young's experiment: .
+.wave nature
+(a) fringes will appear as for monochromatic light
+(58)  The danger signals are red while the eye is more
+(b) fringes will appear for a moment and then
+sensitive to yellow because:
+they will disappear,
+(a) Scattering in yellow.colour is less than that
+(c) no fringes will appear :
+pat jo
+(d) only bright fringes will appear
+(b) Red light is longer in wave length than
+(50) For which of the following. colours will the
+yellow. light
+fringe-width be minimum in the double-slit
+(c) Scattering in red is less than in yellow
+experiment:
+(b) red
+(a) violet
+(d) Red colour has greater frequency than
+(d) yellow
+yellow light ..
+(c) green .
+(59) In young's double slit experiment, the condition
+(51) Formation of fringes in Young's double slit
+for constructive intereference (or bright fringes) is:
+experiment is due to:
+(b) dispersion
+(a) interference
+(a) dsinθ=(m+1/2) (b) d sin = ma
+(d) diffraction
+. (c) refraction
+(c) dsing=(m-1/2)) (d) 2d sin 8=m)
+CamScanner
+
+=== PAGE 5 ===
+(60) In Young's double slit experiment, the fringe
+(68)  Tho twinking of stars is due to:
+spacing (or.fringe width) is equal to:
+(a) The fact that stars do not emit light continuously
+(a) d/L
+(b) 2△d/L
+(b) The refractive index of the earth's
+(d) Ad/L
+P/T (0)
+atmosphere fluctuate
+(c) Intermittent absorption of star light by its
+(61) The interference fringe spacing depends on:
+own atmosphere
+(a) The wave length of light used
+(d) None of these
+(b) The distance of screen fiom the coherent sources
+(69) A diffraction grating has 500 lines per mm. Its
+(c) Separation between the sources
+slit spacing (grating element) will be:
+(a) 5 × 10° mm
+(b) 5 × 10-3 mm
+(d) All the three factors
+(c) 2 × 103 mm
+(d) 2 ×10- mm 
+(62) Newton's rings are formed due to:
+(70)  What is the frequency of light whose wavelength
+(a) Diffraction oflight (b) Interference of light
+is 5 × 10- m?
+(c) Polarisation of light (d) Reflection of light
+(a) 5 × 10-7 Hz
+(b) 3 × 108 Hz
+(63) In the diffraction of X-rays from crystals by
+(c) 6 × 10~ Hz
+(d) 6 × 1014 Hz
+Bragg's law, the condition for constructive
+(71) How many fringes will pass a reference point if
+interference is given by:
+themoveablemirrorofaMichelson's
+(a) d sin = na
+(b) d sin @ = 2n2
+interferometeris, moved 0.06 mm? The
+(c) 2d sin 0 = n2
+wavelength of light used is 5,89 × 10-3 mm.
+(d) 2d sin @=n/>
+(a) 200
+(b) 300
+(64)
+ Which one of the following cannot be polarized:
+(c) 20.4
+(d) 2.3
+(a) Radio waves
+(b) Ultraviolet rays
+(72) Two waves originating from sources St and S2
+(c) X-rays
+(d) Sound waves
+having zero phase difference and common
+(65) The distance between two consecutive wave
+wavelength  will show completely destructive
+fronts is called:
+interference at a point P if S,P - S,P is:
+(a) 52
+(b) Frequency
+(a) Time period'
+(b) 3/4
+(c) 22
+(d)  Displacement
+(c) Wavelength
+(d) 11N/2
+(73) Two coherent sources of wavelength 6.2 × 10-7
+(66)  The central part of Newton's rings is dark due to
+m produce interference. The path difference
+the reason that:
+corresponding to 1oth order maximum will be:
+(a) The' part of the ray reflected from upper
+(a) 12.4 × 10-° m(b) 6.2 × 10-° m
+surface of plane convex lens undergoes a
+(c) 3.1 × 10-° m 
+phase shift of 180°
+(d) 1.5 × 10~° m
+(b) The reflection from the upper surface of air
+(74) Light appears to travel in straight lines since:
+film undergoes a phase shift of 180°
+(a) It is not absorbed by the atmosphere
+(c) The reflection from the lower surface of air
+(b) It is reflected by the atmosphere
+film undergoes a phase shift of 180°
+(c) Its wavelength is very small
+(d) None of the above 
+(d) Its velocity is very large
+(67) One cannot see through fog because:
+(75) If yellow light emitted by sodium lamp in
+Young's double slit experiment is replaced by "
+(a) Fog absorbs light
+monochromatic blue light of the same intensity:
+(b) The refractive index of fog is infinity
+(a) Fringe width will decrease
+(c) Light suffers total reflection at the droplet in
+(b) Fringe width will increase
+a fog
+(c) The fringe width will remain unchanged
+(d) Light is scattered by the droplets in fog
+(d), Fringes will become less interse
+CamScanner
+
+=== PAGE 6 ===
+130
+Physlcal Optics
+SOLUTIONS /HINTS
+ANSWERS
+31.
+(b)
+61.
+(d)
+(c)
+69.
+1.
+Grating element -- d
+62.
+32.
+(a)
+(8)
+(b)
+63.
+33.
+(b)
+(a8)
+3.
+(c)
+70.
+34.
+(d)
+64.
+(8)
+4.
+(d)
+35.
+(b)
+5.
+(0)
+65.
+(0)
+36.
+6.
+(b)
+(8)
+66.
+(0)
+71.
+7.
+37.
+(b)
+67.
+(a)
+(d)
+8.
+(a)
+38.
+(b)
+68.
+(b)
+72.
+For destructive interference:
+9.
+(0)
+39,
+69.
+(0)
+(p)
+32
+10.
+(d)
+40.
+(b)
+70.
+(d)
+11.
+(0)
+41.
+(0)
+71.
+(0)
+12.
+(d)
+42.
+(b)
+72.
+(d)
+73. For constructive interference:
+13.
+43.
+(b)
+73.
+(c)
+(b)
+Path.difference- n2
+14.
+44.
+(a)
+74.
+(d)
+(0)
+(Here n = 10)
+15.
+45.
+(d)
+(c)
+75.
+(a)
+16.
+46.
+(c)
+(c)
+74.  Because of short wavelength it bends only
+very very small obstacles or apertures.
+17.
+47.
+(d)
+(b)
+18.
+(c)
+48.
+(c)
+75. Fringe widthoc. 2
+19.
+(b)
+49.
+.The wavelength of blue light is less than t
+20.
+(b)
+50.
+(a)
+of yellow light.
+21.
+(b)
+51.
+(a)
+22.
+(c)
+52.
+(a)
+23.
+(c)
+53.
+(0)
+24.
+(6)
+54.
+(b)
+25.
+(a)
+55.
+(d)
+26.
+(d)
+56.
+(0)
+27.
+(d)
+57.
+(0)
+28.
+(d)
+58.
+(0)
+29.
+(0)
+59.
+(b)
+30.
+(a)
+60.
+(c)
+cs
+CamScanner
+

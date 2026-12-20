@@ -1,0 +1,592 @@
+=== PAGE 1 ===
+MCQS
+An atmosphere:
+()
+(1)
+A cylinder is filled with a non-viscous liquid of
+(a) is a unit of pressure
+density d to a height ho and a hole is made at a
+height h, from the bottom of the cylinder. The
+(b) is a unit of force
+velocity of the liquid issuing out of the hole is:
+(c) gives us an idea of composition of air
+(a) 2gho
+(b) dgho
+(d) is the height above which there is no
+(c) Vdgh
+atmosphere
+(d) 2g(ho - h)
+(2)
+Two light balls are suspended as shown. in the
+(8)
+The velocity of flow of a liquid through an
+figure. When a stream of air passes through the
+orifice at the bottom of a tank depends on the:
+space between them, the distance between the
+(a) density of the liquid
+balls will:
+(b) area of the cross-section of the orifice
+(c) height of the liquid above the orifice
+(d) height of the orifice from the ground
+(9)
+When the terminal velocity is reached, the
+acceleration of a body moving through a viscous
+medium is:
+(a) increase
+(a) zero
+(b) decrease
+(b) positive
+(c) remain the same
+(d) may increase or decrease depending on the
+(c) negative
+speed of air
+(d) depends upon other factor
+(3)
+When a fluid passes through the constricted part
+(10) The velocity of rain drop attains constant value
+of a pipe, its:
+because of:
+(a) velocity and pressure,decreases
+(a) surface tension
+(b) velocity and pressure increases
+(b) upthrust of air
+(c) velocity decreases and pressure increases
+(c) viscous force exerted by air
+(d) velocity increases and pressure decreases
+(d) air currents
+(4) . The rate of leak from a hole in a tank is:
+(il) Rain drops are spherical because of:
+(a), independent of its height from the bottom
+(a) gravitational force
+(b) more if situated near the bottom
+(b) surface tension
+(c) more if situated near its top
+(c) low viscosity of water
+(d) more at midway between top and bottom
+(5)  An ideal liquid flows through a horizontal tube
+(d) air resistance
+ of variable diameter. The pressure is lowest
+(12) Stoke's law holds for:
+where the:
+(a) cubical bodies
+(b) cylindrical bodies
+(a) velocity is highest  (b) veiocity is lowest
+(c). spherical bodies
+. (d) elliptical bodies
+(c) diameter is largest  (d) all of these
+(13) According to Stoke's law drag force depends on:
+(6)
+Bernoulli's equation is applicable in the.case of:
+(a) .coefficient of viscosity
+(a) streamlined flow of compressible fluids
+.(b) streamlined flow of incompressible flaids
+(b) radius of the spherical body
+(c) turbulent flow of compressible fluids
+(c) terminal velocity of the body
+(d) turbulent flow of incompressible fluids
+(d) all of these
+CamScanner
+
+=== PAGE 2 ===
+Fluid Dynamics
+86
+(14) Two boats moving parallel in a river:
+(24)  The blood pressure of about 80 torr is called:
+(a) are pulled towards each other due to less
+(a) systolic pressure
+pressure in berween them
+(b) diastolic pressure
+(b) get part due to increase in pressure in
+(c) minimum systolic pressure
+betwcenthem
+(d) maximum systolic pressure
+(c) remain always parallel as there is no change
+in pressure
+(25) The maximum drag force on a falling sphere is
+(d) none ofthese
+9.8 N, its weight is:
+(a) 1 N
+(b) 5 N
+(15) In the formula for velocity ofemux v 2gh, h
+(c) 9.8 kg
+is the:
+(d) 9.8 N
+(26)
+(a)height of liquid column
+Which is the equation of continuity:
+(b) height of orifice from the bottom of the
+(a) piA,Vi = piA2V2 (b) A/V2 = A2Vi
+vessel
+(c) piA2Vi= p2A,vi(d) none of these
+(c)height of liquid column above the orifice
+(27)
+When the velocity of an object moving through
+(d) height of the vessel
+a fluid becomes maximum it is called:
+(16)  The drag force increases as the speed of the object:
+(a) initial velocity (b) final velocity
+(a)increases
+(b) decreases
+(c) terminal velocity  (d) variable velocity
+(c) remains constant(d) none of these
+(17) When the velocity ofa liquid flowing steadily in
+(28) With increase in temperature the viscosity qf:
+a tube increases, its pressure:
+(a) a gas decreases and liquid increases
+(a) increases
+(b) decreases
+(b) a gas increases and a.liquid decreases
+(c) remains constant (d) becomes zero
+(c) both gases and liquids decreases
+(18) According to Bermoulli's theorem velocity and
+(d) both gases and liquids increases
+pressure:
+(29) Bernoulli's equation is based upon:
+(a) are directly proportional
+(a) law of conservation of mass
+(b) are inversely proportional
+(b) law of conservation of momentum
+(c) have no relation
+(c) law of conservation of energy
+(d) are equal
+(d) law of conservation of charge
+(19) Density of blood is:
+(30) Two water pipes of diameter 2 cm and 4 cm are
+(a) equal to water
+(b) greater than water
+connected with main supply line. The velocity
+(c) lesser than water
+(d) zero
+of flow of water in the pip 2 cm diameter is:
+(20)  Viscosity of liquids with rise in temperature:
+(b) times
+(a)remains constant
+(b) increases
+(a) 4 times
+(c) decreases
+(d) none of these
+(d) ±times
+(21) The terminal velocity of a drop of water of
+(c) 2 times
+radius 1 × 10 m moving through air is:
+(31) A small and a iarge rain drops are falling
+(Given that n = 19 × 10~ kgm'sl)
+through air:
+(a) 114.6 ms-
+(b) 114.6 kms-l
+(a) the large drop moves faster
+(c) 11.46 ms*l
+(d) 1.146 ms-l
+(b) the small drop moves faster
+(22) One torr in Nm- is expressed as:
+(c) .both move with the same speed
+(a) 1 torr = 133.3 Nm² (b) 1 torr = 1.33 Nm-2
+(d) no conclusion can be drawn
+(c) 1 torr = 133.3 Nm-2 (d) 1 torr = 13.33 Nm-
+(32) As 'the speed of the object moving through a
+(23) The blood pressure of about 120.torr is called the:
+fluid, increases, the upward drag force
+(a) diastolic pressure
+experienced by it:
+(b) systolic pressure
+(a) decreases 
+(b) increases
+(c)minimum diastolicpressure
+(c) remains constant
+(d) becomes zero
+(d) dangerous blood pressure
+cs
+CamScanner
+
+=== PAGE 3 ===
+The net force acting on the droplet moving
+(43) Dimensions of pressure are same as that of:
+(33)
+through the fluid is:
+(a) Force per unit area
+(a) F = weight - drag force
+(b) P.E. per unit volume
+(b) F = weight + drag force
+(c) K.E. per unit volume
+(c) F = drag force - weight 
+(d) All of these
+(d) F = zero
+(44) Dimensions ofcoefficient of viscosity are:
+(a) ML'T-?
+(b) ML"T-*
+(a) pressure and speed of fluid
+(b) pressure and height of fluid
+(c) ML'T-!
+(d) ML"T
+(c) pressure speed and height of fluid
+(45) If air blows from place A to place B: 
+(d) pressure and mass of fluid
+(a) temperature is higher at place B
+(35)
+ As compared to external atmospheric pressure
+(b) temperature is higher at place A
+the pressure of blood inside vessels is:
+(a) greater
+(c) temperature is same at both places
+(b) lesser
+(d) none of these
+(c) zero
+(d) none of these 
+The terminal velocity of a tiny droplet of radius
+(46) Maximum drag force on a body falling in a
+(36)
+‘r' falling vertically downward through air is
+viscous medium is 19.6 N. Its mass is:
+given as:
+(a) 1 kg
+(b) 2 kg
+(a) V,αr
+(b) yrα?
+(c) 3.5 kg
+(d) 4 kg
+(d) Vα
+(c) vrαr
+(47) Pressure on the upper side of the wing of an
+aeroplane:
+(37) If the radius of the sphere falling vertically is
+(a) is greater than that on its underside
+doubled, its terminal velocity:
+(b) is the same as that on its underside
+(a) becomes double 
+(b) becomes four times
+(c) is less than that on its underside
+(c) becomes zero
+(d) becomes half
+(d) none of these
+(38) An object moving through a fluid experiences a
+retarding force known as:
+(48) The viscous drag on a small spherical body
+moving with a speed v is proportional to:
+(a) centripetal force  (b) drag force
+(c) accelerating force (d) gravitational force
+(a) v
+(b) V
+(39) When, a fog droplet moves vertically downward, it
+(d) v2
+is subjected to:
+(a) force of gravity only
+(49) Bernoulli's theorem is applicable to:
+(b) drag force only
+(a) flow of liquids
+(b) viscosity
+(c) both force of gravity and drag
+. (c) surface tension
+(d) non-viscous static
+(d) none force at all
+(50) Water is flowing through a pipe of uniform cross
+(40)  An object moving through a fluid experiences:
+section under constant pressure, at some place
+(a) no force
+(b) a retarding force
+the pipe becomes narrow, the pressure of water
+(c) an accelerating force (d) none of these
+at this place:
+(41) Drag force between two layers depends upon:
+(a) depends on several factor
+(a) surface area of layer
+(b) increases
+(b) distance between the two layers
+(c) decreases
+(c) relative velocity between two layers
+(d) remain unchanged
+(d) all of these
+(51) What makes the hair shaving brush cling
+(42) If the area of the pipe decrease, the speed of
+together when taken out of water:
+fluid must increases according.to:
+(a) viscosity
+(a) Bernoulli's equation
+(b) Torricelli's equation
+(b) attraction between the hair
+(c) venturi relation
+(c) gravity
+(d) equation of continuity
+(d) surface tension
+cs
+CamScanner
+
+=== PAGE 4 ===
+Fluld Dynamics
+88
+(52) The viscous forcc acting on a body falling under
+(61) High concentration of red blood cells increases
+gravity in a viscous fluid will be:
+the viscosity of blood from:
+(a) 2 - 3 times that of water
+(a)
+(b) 7
+6nn
+(b) 3 -- 4 times that of water
+(d) 6nnrv
+(c)
+(c) 3 -- 5 times that water
+(d) 4 - 5 times that water
+(53) Why are the aeroplanes made to run on the
+runway before take off:
+(62) The working of carburetor of a car uses:
+(a) it decreases atomospheric pressure
+(a) equation of continuity
+(b) it decreases friction
+(b) gravitational law
+(c) it provides required lift to the aeroplanc
+(c) Bernoulli's theorem
+(d) it decreases viscous drag of the air
+(d) Stoke's theorem
+(54)
+When the temperature increases, the viscosity:
+(63) In the equation of continuity, pAv 
+(a)remains constant
+(b) decreases
+(a) mass / time
+(b) density / time
+(c) increases
+(d) becomes double
+(c) volume / time
+(d) density × time
+(55)  Dragforcebetween
+layers
+two
+under
+(64) If a raindrop with a mass of 0.05 g falls with
+consideration depends on:
+constant velocity, the retarding force of
+(a) distance between the layers
+atmospheric friction is (neglect density of air):
+(b) surface area of layer
+(a) zero
+(b) 49 dynes
+(c) relative velocity between them
+(c) 490 N
+(d) 49 N
+(d) all of the above
+(65) A two meter high tank is filled with water. If a
+(56) A fog droplet falls vertically through air with an
+hole appears at its middle then the speed of
+acceleration:
+efflux is:
+(a) less than g
+(b) greater than g
+(a) 5.6 ms-l
+(b) 9.8 ms-1
+(c) equal to g
+(d) equal to zero
+(c) 4.42 ms-l
+(d) zero
+(57) The product of cross-sectional area of the pipe
+and the fluid velocity at any point along the pipe is:
+(66) A incompressible fluid flows steadily through a
+cylindrical pipe which has a radius 2r at a point
+(a) zero
+(b) variable
+A and radius r at B farther along the flow
+(c) flow rate.
+(d) none of the above
+direction. If the velocity at point A is V, the
+velocity at point B will be:
+(58) The SI units of flow rate are:
+(a) 4v
+(b) m’s-?
+(b) v
+(a) m’s-1
+(d) m's-?
+(c) m's-!
+(c) 2v
+(59)  Velocity of efflux is measured by the relation:
+(67) The velocity of falling raindrops attains limited
+(a) Vgh
+(b) Vgh/2
+value because of:
+(c) V2gh
+8 Et (p)
+(a) Up thrust of air
+(60)  At high altitude, the blood flows out of nose and
+(b) Viscous force exerted by air
+ear because:
+(c) Surface tension effect
+(a) the blood pressure increases at high altitudes
+(d) Air currents atmosphere
+(b) the percentage of oxygen in the air increases
+(3s)  Ballpen functions on the principle of.:
+(c) the atmospheric pressure decreases there
+(b) Boyle's law
+(a) Viscosity
+(d) the density of blood decreases at high
+altitudes
+(c) Gravitational force (d),Surface tension
+cs
+CamScanner
+
+=== PAGE 5 ===
+ANSWERS
+SOLUTIONSIHINTS
+64.$
+(a)
+31.
+Since the raindrop is falling with constant
+1.
+(a)
+61.
+(c)
+velocity, the retarding upward force is equal to
+(b)
+32.
+2.
+(b)
+62.
+(c)
+its weight in magnitude
+(d)
+3.
+33.
+= 0.05 × 980 = 49 dynes
+(a)
+63.
+(a)
+(b)
+4.
+34.
+(c)
+64.
+(b)
+65.
+V2gh
+(where h = 1m).
+(a)
+35.
+(a)
+65.
+(c)
+6.
+(b)
+36.
+(b)
+66.
+(a)
+66. 'Using equation of continuity:
+7.
+(d)
+37.
+(b)
+67.
+(a)
+AlV1 = A2V2
+(c)
+8.
+38.
+(b)
+or (πr1")vi = (πr2)v2
+68.
+(a)
+Here,
+9.
+(a)
+39.
+(c)
+. 2r
+10.
+(c)
+40.
+(b)
+12
+11.
+(b)
+41.
+(d)
+and vi
+12.
+(c)
+42.
+V2
+(c)
+Therefore
+13.
+(d)
+43.
+(d)
+π4r = 
+14.
+(a)
+44.
+(c)
+[4v - v]
+15.
+(c)
+45.
+(a)
+16.
+46.
+(a)
+(b)
+67.
+When' raindrop 'moves through air, a drag
+47.
+()
+(b)
+17.
+upward force acts 'on it. This upward force
+depends on velocity of the raindrop. After
+(b)
+18.
+48.
+(a)
+certain time, this upward force becomes equal to
+the weight of the raindrop.
+19.
+49.
+(a)
+(a)
+50.
+20.
+(()
+(c)
+68.
+Viscosity of the thick ink in the ballpoint
+51.
+(d)
+21.
+(a)
+prevents it to flow fast through the tip.
+52.
+22.
+(c)
+(d)
+53.
+23.
+(b)
+(c)
+54.
+24.
+(b)
+(b)
+55.
+25.
+(d)
+(d)
+56.
+26.
+(a)
+(d)
+57.
+27.
+(c)
+(c)
+28.
+58.
+(b)
+(c)
+29.
+(0)
+59.
+(c)
+30.
+(a)
+60.
+(c)
+cs
+CamScanner
+

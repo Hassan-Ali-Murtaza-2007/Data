@@ -1,0 +1,752 @@
+=== PAGE 1 ===
+McQs
+(1)
+Mechanical waves:
+(8)
+The ripple tank is used to study various featyres of:
+(a) are longitudinal only
+(a)particlephenomenon
+(b) are transverse only
+(b)wavephenomenon
+(c) can be both transverse and longitudinal
+(c)light phenomenon
+(d) require no medium for propagation
+(d) solids
+(2)
+The speed of sound waves having a frequency of
+(9)
+256 Hz, compared with the speed of sound
+Laplace's correction in the formula for the speed
+waves having a frequency of 512 Hz is:
+of sound given by Newton was needed because
+sound waves:
+(a) half as great
+(b) twice as great
+(c) four times as great (d) same
+(a) are longitudinal
+The formula for speed of wave. on a string is
+(3)
+(b)propagate isothermally
+(c)propagate adiabatically
+given by v =
+(d) have long wavelengths
+(a) mass of the string
+(10) With the rise of temperature, the speed of sound
+(b) mass of the rigid body
+in a gas:
+(c) length of the string
+(a) increases
+(d) mass per unit length of the string
+.: (b) decreases
+(4)
+Choose the correct statement:
+(c) remains constant
+(a) sound waves are transverse waves
+(d) may increase or decrease depending on the
+(b) sound travels fastest through vacuum
+corresponding change in pressure
+(c) sound travels faster in solids than in gases
+(11) The speed of sound in air at S.T.P is 300 ms'. If
+(d) sound travels faster in gases than in liquids
+the air pressure becomes double, the temperature
+Transverse waves can propagate:
+(5)
+remaining the same, the speed of sound would
+(a) both in a gas and in a metal
+become:
+(a) 1200 ms-l
+(b) in a gas but not in a metal
+(b) 600 ms-l
+(c) not in a gas but in a metal
+(c) 300/2 ms-1
+(d) 300 ms-l
+(d) neither in a gas nor in a metal
+(12) When a source of sound is in motion towards a
+(6)
+The diagram shows the profile of a wave. Which
+stationary observer, the effect observed is:
+of the following pairs of points are in phase?
+(a) increase in the velocity of sound only
+(b) decrease in the velocity of sound only
+(c) increase in frequency of sound only
+(d) increase in both the velocity and the frequency
+(13) The velocity of sound is generally greater in
+solids than in gases because:
+(a) A, B
+(b) B, C
+(a) the density of solids is high and the elasticity
+(c) B, D
+(d) B, E
+is low
+(7)
+Ultrasonic waves are those waves which:
+(b) both the density and the elasticity of solids
+(a) human beings cannot hear
+areverylow
+(b) human beings can hear
+(c) the density of solids is low and the elasticity
+(c) have high velocity
+is high
+(d) have large amplitude
+(d) the elasticity of solids is very high
+cs
+CamScanner
+
+=== PAGE 2 ===
+112
+Waves
+(14) As a wave strikes against a wall:
+(20) The frequency of the fundamental note emitted
+by a string of length e, clamped at both ends is
+(a) its phase changes by 180°, but velocity does
+(v is he velocity of waves in the string)
+not change
+(b) its phase does not change, but velocity
+(b)
+changes
+(c) its velocity changes and phase two changes
+(c) :
+(d)
+by 180°
+(21) A string of length e, fixed at both ends, is
+(d) nothing can be predicted about changes in its
+vibrating in two segments. The wave length of
+velocity and phase
+the corresponding wave is:
+(15)  The Doppler effect is applicable for:
+(0)
+(a) 本
+(a) light waves
+(b) sound waves
+(c) space waves
+(d) both (a) and (b)
+(c) 0
+(d) 2e
+(16) velocity of sound in air:
+(22)
+Passage of waves from one medium into another
+(i) increases with temperature
+is called:
+(a) reflection
+(b) refraction
+(i) decreases with temperature
+(c) transmission
+(d) diffraction
+(ii) increases with pressure
+(23) Mark the correct statement:
+(iv) is independent of pressure
+(a) Apparent, frequency increases  when
+the
+(v) decreases with pressure
+source approaches the observer at rest
+(vi) is independent of temperature
+(b) Apparent frequency increases when the
+listener approaches the source at rest
+Choose the correct answer:
+(c) No change in. frequency occurs if both
+(a) only (i) and (ii) are true
+source and listerer are moving with the
+(b) only (i) and (iii) are true
+same speed
+(d) all of them
+(c) only (i) and (v) are true
+(24) In the relation for overtones produced by an
+(d) only (i) and (iv) are true
+open-end organ pipe fn = 
+the value of
+(17) The speed of 'sound in air is 350 ms-l. The
+frequency of the fundamental note emitted by a
+integer n are:
+tube of length 50cm open at both end is:
+(a) 1, 2, 3, ...
+(b) -1, -2, -3, .....
+(a) 50 Hz
+(b) 175 Hz
+13 5
+(c) 0, 1, 2, 3, ..
+(d) 22.2. 
+(c) 350 Hz
+(d) 700 Hz
+(18) If the speed of sound is y, then the frequency of
+(25) Overtones produced by a closed-end organ pipe
+the fundamental note emitted of a closed pipe of
+are:
+length l is:
+(a) f, 3f, Sf, ...
+(b) 2f, 3f, 4f, .....
+(c) 3f, f, 7f, ..
+(d) f, 2f, 3f, ...
+(a)
+(b)
+(26) In a 'longitudinal wave the distance between
+adjacent compression and adjacent rarefaction is:
+(c)
+(d)
+(a) 
+(b) 42
+(a) 
+(19) The velocity of sound in air'is 330 ms-'. The
+fundamental frequency of an organ pipe, open at
+both ends and of length 0.3m, will be:
+(27)  The expression v = fa is valid for all types of:
+(a) linear motion
+(b) 550 Hz
+(a) 200 Hz
+(b) angular motion
+(c) rotatory motion
+(d) 275 Hz
+(c) 300 Hz
+(d) wave motion
+cs
+CamScanner
+
+=== PAGE 3 ===
+(28)  Path difference for constructive interference is:
+(36) If a wave oscillator vibrates 10 times in one
+second with a speed of 10 ms-l. Then the correct
+(b) As =
+(a) △s = n)
+wavelength of the wave is:
+(a) 1 m
+(b) 30 m
+(c) △s =
+(d) As =
+(c) 50 m
+(d) 10 m
+When a sound source
+towards
+moves
+(29)
+(37) The amplitude of a wave indicates the:
+stationary observer there is:
+(a) height of crest 
+(b) depth of trough
+(a) an apparent increase in wavelength
+(c) intensity of a wave (d) all of the above
+(b) an apparent increase in frequency
+(38)  The fundamental frequency of stationary wave is:
+(c) an apparent decrease in frequency
+(a) the maximum frequency
+(d) a decrease in pitch
+(b) the minimum frequency
+(30)
+Which of the following statements is correct?
+(c) the average frequency
+(a) both sound and light waves in air are
+longitudinal
+(d) all of the above
+(b) both sound and light waves in air are
+(39) If the number of loops of a stationary wave are
+transverse
+increasing then:
+(c) sound waves in air are transverse and light
+(a) wavelength gets higher
+waves are longitudinal
+(b) wavelength gets shorter
+(d) sound waves in air are longitudinal and light.
+(c) wavelength becomes constant 
+waves are transverse
+(d) none of the above
+(31) The speed of sound wave in a medium depends
+(40)
+In order to produce beats, the two waves must
+:uodn
+have:
+(a) elasticity of medium
+(a) similar frequency
+(b) density of medium
+(b) similar amplitude
+(c) amplitude of particle in medium
+(c) slightly different frequency
+(d) both density and elasticity of medium
+(32) Velocity of sound in vacuum is:
+(d) slightly different amplitude
+(b) zero
+(41) An aeroplane is heading. towards airport, its
+(a) 332 ms-l 
+frequency picked at 'the radar:
+(c) 320 ms-l
+(d) 322 ms-l
+(a) decreases
+(33) It is a common characteristics of all types of
+wave motion that:
+(b) increases
+(a) particles move up and down
+(c) may increase or decrease
+(b) particles move back and forth
+(d) remain unchanged
+(c) energy is transferred without the transport of
+(42) Which one of the following is carried
+particles :
+(transported) from one place to the other by the
+(d) energy is transferred with the transport of
+waves?
+particles
+(a) mass
+(b) momentum
+(34) When two identical traveling 
+waves
+are
+(c) weight
+(d) energy
+superposed, the velocity of the resultant wave:
+(43)  Which of the following are longitudinal waves?
+(a) decreases
+(b) increases
+(a) light waves
+(b) stationary waves
+(c) remains same
+(d) becomes zero
+(c) X-rays
+(d) sound waves
+(35) Identify the waves, which do not need any
+(44)  Sound waves in air are produced as a result of:
+medium for its propagation:
+(a) electromagnetic waves
+(a) reflection and refraction
+(b) water waves.
+(b) up and down motion of air particles
+(c) sound waves
+(c) compressions and rarefactions
+(d) waves on string of guitar
+(d) electromagnetic waves
+cs
+CamScanner
+
+=== PAGE 4 ===
+Waves
+114
+(45). The speed of sound waves in a medium depends
+(52) Doppler shift in' frequency does not depend upon:
+:uodn
+(a) the actual frequency of the wave
+(a) elastic modulus of medium only
+(b) the distance of the source from the listener
+(b) density of medium only
+(c) the velocity of the source
+(c), both elastic modulus and density
+(d) the velocity of the observer
+(d) pressure
+(53)If the velocity of sound in air is 340 ms'l, a person
+(46) A silence zone occurs due to:
+singing a note of frequency 250 Hz is producing
+(a) resonance 
+ sound waves with a wavelength of:
+(a) 0.7 m
+(b) polarization
+(b) 1.36 cm
+(c) constructive interference
+(c) 1.36 m
+(d) 85 km
+(d)'destructive interference
+(54) A whistle giving out 450 Hz approaches a
+(47) Which of the following employs the Doppler effect?
+stationary observer at a speed of 33 msl. The
+frequency heared by the observer in Hz is:
+(a) monitoring of blood flow through arteries
+(a) 409
+(b) 429
+(b) determination of speed of satellites
+(c) 517
+(d) 500
+(c) detection and location of submarines
+(55) . If F is.restoring force, k is force constant and y
+(d) all of the above
+is. displacement, which of the following
+(48) The amplitude and frequency of a sound wave
+expressions represent the equation of simple
+are both increased. How are .the loudness and
+harmonic motion?
+pitch of the sound affected?
+(a) F = -ky
+(b) F = Vky
+(a) loudness is increased and pitch is raised
+(c) F =ky
+(d) none of these
+(b) loudness is increased and pitch is lowered
+(56) The number, of beats produced per second by
+(c) loudness is decreased and pitch is lowered
+two tuning forks when sounded together is 4.
+(d) loudness is decreased and pitch is raised
+One of them has a frequency of 250 Hz. The
+(49) A guitar string is made to vibrate. What would
+frequency of the other cannot be less than:
+make the pitch of the note rise?
+(a) 254 Hz
+(b) 252 Hz.
+(a) a decrease in the amplitude-of vibration
+(c) 248 Hz
+(d) 246 Hz
+(b) an increase in the amplitude of vibration
+(57) The first resonance length in a closed organ pipe
+(c) a decrease in the frequency of vibration
+is 50 cm. Then the second resonance length will be:
+(d) an increase in the frequency of vibration
+(a) 50 cm
+(b) 100 cm
+(c) 150 cm
+(50) Doppler effect can be applied to:
+(d) 200 cm
+(a) light waves only
+(58)  The waves which do not require any medium for
+(b) sound waves only
+their propagation are called:
+(c) both light and sound waves
+(a) Mechanical waves
+(d) neither light nor sound waves
+(b) Matter waves
+(51) An engine is moving on a circular track with a
+(c) Electromagnetic waves
+constant speed. It is blowing whistle of frequency
+(d) Compressional waves
+500 Hz. The frequency received by an observer
+(59)  Mechanical waves are those which:
+standing stationary at the center of the track is:
+(a) 500 Hz
+(a) Do not need medium
+(b) Need medium but do not carry energy from
+(b) more than 500 Hz
+one place to the other
+(c) less than 500 Hz
+(c) Need medium
+(d) more or less than 500 Hz depending on the
+(d) Carry energy but do not need medium
+actual speed of the engine
+cs
+CamScanner
+
+=== PAGE 5 ===
+(60) When the amplitude of a wave become double,
+(70) Which one of the following properties of sound
+its energy becomes:
+is affected by change in air temperature:
+(a) Double
+(b) Four times
+(a) Frequency
+(c) One half
+(d) Nine times
+(b) Amplitude.
+(61) When two identical traveling waves are
+(c) Intensity
+superposed, the velocity of the resultant wave:
+(d) Wave-length and velocity
+(a) Decreases
+(b) Increases
+(71) Beats are the results of:
+(c) Remains unchanged(d) Becomes zero
+(a) Diffraction of sound waves
+(62)  The distance between two consecutive antinodes is:
+(b) Constructive and destructive interference
+(a) /4
+(b) 2/2
+(c) Polarization
+(c) 入
+(d) 22
+(d) Destructive interference
+(63)  A stationary wave is'set up in the air column of a
+(72) Doppler's effect applies to:
+closed pipe. At the closed end of the pipe:
+(a) Sound waves only
+(a) Always a node is formed
+(b) Light wave only
+(b) Always an antinode is formed
+(c) Both sound and light waves
+(c) Neither node nor antinode is formed
+(d) Neither sound nor light waves
+(d) Sometimes 'a node and sometimes
+an
+(73) The number of nodes between two consecutive
+antinode is formed
+antinodes is:
+(64) In a stationary wave, the particle velocity at the
+(a) Zero
+(b) 3
+node is:
+(c) 2 .
+(d) 1
+(a) Maximum
+(b) Minimum
+(74). The path difference is an odd integral multiple
+(c) Zero
+(d) Constant
+of half the wave length in:
+(65)  The velocity of a transverse waves along a string
+(a) Constructive interference
+of mass per unit length m and stretched with
+(b) Destructive interference
+tension F is:
+(c) Constructive and destructive interference
+(a) v= F/m
+(b) v= m/F
+(d) Only interference
+(c) v= F(m)2
+(d) v=VF/m
+(75) Path difference for constructive interference is
+(66) A set of frequencies which are multiples of the
+given by:
+fundamental frequency are called:
+(a) △s =(2n + 1)2/2 
+(b) As = n入
+(a) Doppler frequencies (b) Nodal frequencies
+(c) △s = n/>
+(d) △s = n/2
+(c) Beat frequencies (d) Harmonics
+(76) If an aeroplane approaches towards the radar,
+(67) Sound waves do not travel in vacuum because:
+then the wavelength of the wave reflected from
+(a) They are transverse waves
+aeroplane would be:
+(a) Shorter
+(b) They are stationary waves
+(b) Larger
+(c) The same
+(c) They require material medium for propagation
+(d) None of the above
+(d) They do not have enough energy
+(77) Detection and location of submarines can be
+detected by:
+(68). The velocity of sound in air at 0°C is:
+(a) Bernoulli's effect (b) Photoelectric effect
+(a) 224 ms-l
+(b) 322 ms-l
+(c) Compton effect 
+(d) Doppler effect
+(c) 300 ms-l
+(d) 332 ms-l
+(78) When sound waves travel from air to water
+(69) . Velocity of sound in vacuum is:
+which of these remains constant:
+(a) 332 ms-l
+(b) 320 ms-l
+(a)  Velocity
+(b) Frequency
+(c) Zero
+(d) 224 ms-l
+(c) Wavelength
+(d) All the above
+CamScanner
+
+=== PAGE 6 ===
+Waves
+116
+(79)For production of beats the two sources must have:
+ANSWERS
+(a) Different frequencies and same amplitude
+(b)Different frequencies
+(c) Different frequencies, same amplitude and
+1.
+31.
+(d)
+(c)
+61.
+(c)
+same phase
+32.
+(b)
+62.
+2.
+(d)
+(d) Different frequencies and same phase
+(b)
+(80) The temperature at which the speed of sound in
+(d)
+33.
+(c)
+63.
+3.
+(a)
+air becomes double its value at o°C is:
+64.
+34.
+(c)
+4.
+(c)
+(a) 1092°C
+(b) 819 K
+65.
+35.
+(a)
+5.
+(c)
+(d)
+(c) 819°℃
+(d) 546°℃
+66.
+36.
+(a)
+(d)
+(d)
+(81) The frequency of the whistle of an engine is 600
+Hz. It is moving with a speed of 30 ms-' towards
+67.
+37.
+(d)
+(a)
+(c)
+a stationary observer. The apparent frequency is
+68.
+38.
+(b)
+(b)
+8.
+(d)
+(speed of sound = 330 ms-l):
+69.
+39.
+(b)
+9.
+(0)
+(a) 630 Hz
+(b) 660 Hz
+(c)
+(c) 570 Hz
+70.
+(d) 540 Hz
+10.
+40.
+(c)
+(a)
+(d)
+(82) A stretched string of length 1m has mass per unit
+(b)
+71.
+41.
+11.
+(d)
+(b)
+length 0.5g. The tension in the string is 20N. If it
+42.
+(d)
+72.
+12.
+(c)
+is plucked at a distance of 25cm from one end,
+(c)
+the frequency of vibration will be:
+13.
+43.
+(d)
+73.
+(d)
+(d)
+(a) 100 Hz
+(b) 200 Hz
+44.
+74.
+14.
+(a)
+(c)
+(b)
+(c) 300 Hz
+(d) 400, Hz
+15.
+45.
+(d)
+(c)
+75.
+(83) A stretched string of length 2m vibrates in 4
+(b)
+segments. The distance between consecutive
+46.
+16.
+(d)
+(d)
+76.
+(a)
+nodes is:
+17.
+47.
+(c)
+(d)
+77.
+(d)
+(a) 0.5 m
+(b) 0.25 m
+18.
+(c)
+48.
+(a)
+78.
+(d) 0.75 m
+(b)
+(c) 1.0 m
+(b)
+49.
+19.
+(d)
+79.
+(84)  An air column in a pipe, which is closed at one end,
+(b)
+will be in resonance with a vibrating tuning fork of
+20.
+(c)
+50.
+80.
+(c)
+(c)
+frequency 256 Hz, if the length of the column in
+21.
+(c)
+51.
+(a)
+81.
+cm is (velocity of sound in air = 340 ms'):
+(b)
+(a) 21.25
+(b) 125
+22.
+(c)
+52.
+(b)
+82.
+(b)
+(c) 62.50
+(d) 33.2
+23.
+53.
+(d)
+(c)
+83.
+(a)
+(85) The distance between two consecutive antinodes
+24.
+54.
+(d)
+84.
+(a)
+(d)
+is 0.5 m. The distance traveled by the wave in
+half the time period is:
+25.
+55.
+85.
+(a)
+(a)
+(c)
+(a) 2 m
+(b) 1 m
+26.
+56.
+(a)
+(d)
+(c) 0.5 m
+(d) 0.25 m
+27.
+(d)
+57.
+(c)
+28.
+58.
+(a)
+(c)
+29.
+59.
+(b)
+(c)
+30.
+60.
+(d)
+(b)
+cs
+CamScanner
+

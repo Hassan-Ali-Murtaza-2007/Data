@@ -1,0 +1,630 @@
+=== PAGE 1 ===
+X RayS & LASER
+1. LASER means:
+A. Light amplification by simple energy radiation
+B. Light amplification by stimulated emission of radiation
+C. Light amplification by slow energy radiation
+D. Light amplification by special energy radiation
+2. A LASER provides:
+A.An intense beam of photons
+B.A coherent beam of photons
+C. A mono chromatic beam of photons
+D. All of the above
+3. A LASER can be sharply focused because it is:
+A. Circularly polarized
+B. Intense
+C. Highly directional
+D. Highly coherent
+4. In laser production, the state in which more atoms are in the upper state than in the lower
+one is called
+A.Metalstable state
+B. Normal state
+C.PopulationInversion
+D. All the above
+5. Reflecting mirrors in LASERis used to
+A. Further stimulation
+B. Lasing more
+C. For producing more energetic lasers
+D. All the above
+6.LASERSareclassifiedinto
+A. Solid laser
+B. Liquid laser
+C. gas laser
+D. Solid, liquid and Gas laser
+7. LASERaction can't be achieved without
+A. Population Inversion
+B. Induced Emission
+C. Spontaneous Emission
+D. All of them
+8. The residing time of atoms in meta stable state in case of LASER action is:
+A. 10-4 s
+B. 10-5 s
+C. 10-8 s
+D. 10-3 s
+9. Excited atoms return to their ground state in
+A. 10-10 s
+B. 10-8 s
+C. 10-6 s
+D. 10-9 s
+10.The duration of a laser pulse is 10-8 sec. The uncertainty in its energy will be:
+A.6.625×10-26J
+C. 61.050×10-26 J
+B.6.625×10-28J
+D.10.5000×10-26J
+11.Operation ofa LASER depends upon:
+A.theexistence ofatoms in excited state
+B.theexistence ofatoms inmetastable state
+C. the existence ofatoms in ground state
+D. spontaneous emission ofradiation
+12.Generation of LASER is due to de-excitation of an atom by:
+A. Incident electron with the emission of secondary electron
+B. Incident photon with the emission of secondary photon
+C. Incident proton with the emission of secondary proton
+D. Incident neutron with the emission of secondary neutron
+13.Red light emitted in Helium-Neon laser is of wavelength
+A. 500 nm
+B. 632.8 nm
+C. 750 nm
+D.550nm
+14. The light amplifying gas used in solid lasers is:
+A. carbon dioxide gas
+B. Helium-Neon gas
+C. Argon ion gas
+D. All of these
+CamScanner
+
+=== PAGE 2 ===
+15. The incident photon absorbed by an atom in the ground state E, thereby leaving the atom
+in the excited state Ez is called:
+A.induced emission
+B. spontaneous emission
+C. induced absorption
+D. spontaneous absorption
+16.Thevelocity of LASERlight is
+A. Less than ordinary light.
+B. More than ordinary light
+C. Equal to ordinary light
+D. Different for different colors or frequency
+17.The ratio of life time ofmetastable state to the normal excited state is
+A. 1:105
+B. 1:104
+C. 105:1
+D. 1:106
+18.Who discovered X-rays?
+A. Roentgen
+B. Marie curie
+C. Rutherford
+D. All
+19.X-rays are:
+A. Longitudinal waves
+B.Matter waves
+C. Electromagnetic waves
+D. None of these
+20.X-rays are:
+A. high energy electrons
+B. high energy photons
+C. high energy protons
+D.of unknown nature
+21.X-rays exhibits the phenomenon of:
+A. Diffraction
+B. Interference
+C. Polarization
+D. All of the above
+22.The potential difference applied to an X-ray tube is increased. As a result, in the emitted
+radiations,
+A.Theintensity increases
+B.The minimum wavelength increases
+C.Theintensitydecreases
+D. The minimum wavelength decreases
+23.The reverse process of photo-electric effect is called:
+A. Pair production
+C. Annihilation of matter
+B. Compton effect
+D.Production of X-rays
+24.The penetrating power of X-rays is increased by:
+A.Decreasing their intensity
+B. Increasing their intensity
+C. Increasing their velocity
+D. None of these.
+25.X-rays are not affected by:
+A. Electronic field
+B. Magnetic field
+C. Both A& B
+D. None of these
+26.X-rays travel with the speed of
+A. beta rays
+B. alpha rays
+C. cathode rays
+D. light
+27.The wavelength of X-rays is of the order of:
+A. centimeter
+B. micron
+C. angstrom
+D. meter
+28.X-rays are similar in nature to:
+A. Cathode rays
+B. Positive rays
+C. Alpha rays
+D. Y- rays
+29.The shortest wavelength of X-rays emitted from an X-ray tube depends on the:
+A. current in the tube
+B. voltage applied to the tube
+C. nature of the gas in the tube
+D.atomic number of the target material
+cs
+CamScanner
+
+=== PAGE 3 ===
+30.UV radiation can be produced by
+A. Heating the filament
+B. Electron excitation in the gas
+C. lonization of atoms
+D. All the above
+31. The energy in monochromatic X-rays of wavelength 1 A is roughly equal to
+A. 2 x 10-15 J
+B. 2 x 10-16 J
+C. 2 x 10-17 J
+D. 2 x 10-18 J
+32.In an X-ray tube, electrons accelerated through a very high potential difference strike a
+metal target. If the potential difference is increased, the speed of the emitted X-rays.
+A. Increases
+B. Decreases
+C. First increases then decrease
+D. Is always equal to 3 x 108 ms-1
+33.The minimum wavelength of X-rays produced in an X-ray tube is  when the operating
+voltage is V. What is the minimum wavelength of the X-rays when the operating voltage is
+V/2?
+A. 2
+B. 入
+C. 2 入
+D. 4 入
+34. The largest distance between the inter-atomic places of a crystal is 10A. The upper limit for
+the wavelength of X-rays which can be studied with this crystal is:
+A. 1A
+B.5A
+C.10A
+D. 20A
+35.X-rays photons cannot produce pair production because:
+A. Their rest mass is zero
+B. They are electromagneticwaves
+C. Their energy is less than the rest mass energy of the pair, 2moc2 = 1.02 MeV
+D. They are chargeless
+36.The transition of inner shell electron in heavy atoms give rise to the emission of:
+A. Gamma rays
+B. X-rays
+C. Beta rays
+D. None of these
+37.When the accelerating voltage applied on the electrons, in an X-ray tube, is increased
+beyond a critical value.
+A.The spectrum of whiteradiation unaffected
+B. Only the intensities ofvarious wavelength are increased
+C. Only the wavelength of characteristic radiation is affected
+D. The intensities of characteristic lines relative to the white spectrum are increased but there is
+no change in wavelength
+equal to:
+A. The energy of all the electrons in a target atom
+B. The rest energy, moc2, of an electron
+C. The kinetic energy of an incident-beam electron
+D. The kinetic energy of a K-electron in the target atom
+39.In the continuous part of the spectrum of X-rays the limiting frequency is.
+A. Inversely proportional to the potential through which electrons have been accelerated
+B. Is directly proportional to the accelerating potential
+C. Not dependent upon the accelerating potential
+D. Is dependent upon the nature of the target material
+40.Radiation emitted from TV picture tube is
+A. y-rays
+B. X-rays
+C. Far infrared
+D. Infrared
+CamScanner
+
+=== PAGE 4 ===
+41.X-rays are used to take x-rays picture of human body to locate fractures etc., because:
+A. None of these
+B. They are highly penetrating
+C. They are EM Waves
+D. They are neutral
+42.The continuous X-rays spectrum produced by an X-ray machine at constant voltage has
+A. A minimum frequency
+B. A single wavelength
+C. A maximum wavelength
+D. A minimum wavelength
+43. The minimum wavelength of X-rays emitted from an X-ray tube operating at a voltage of 104
+volts is roughly equal to
+A. 1.24 A
+B. 1.5 A
+C. 2 A
+D. 2.5 A
+44.X-rays and y-rays both are electromagnetic waves. Which of the following statements is
+correct?
+A. The wavelength of X-rays is less than that of y-rays
+B. The wavelength of X-rays is greater than that of y-rays
+C. The frequency of -rays is less than that of X-rays.
+D. The frequency and wavelength of X-rays are more than those of y-rays.
+45.Kg - characteristic X-rays are produced due to the transition of electrons
+A. From L-shell
+B. From M-shell to L-shell
+C. From M-shell to K-shell
+D. From N-shell to K-shell
+46.Ka characteristics X-rays are produced due to transition of electron:
+A. Form L- shell to K-shell
+B. From M-shell to L-shell
+C. From M-shell to K-shell
+D. From N-shell to K-shell
+47.An X-ray tube operating at 30 kV, will emit X-ray of minimum wavelength
+A. 2840 A
+B. 0.413 A
+C. 2.14 A
+D. 1.78 A
+48.In an X-Rays tube, the intensity of the emitted X-rays beam is increased by
+A. Increasing the target potential
+B. Decreasing the filament current
+C. Increasing the filament current
+D. Decreasing the target potential
+49.The production of characteristic Kg X-rays, the electron transition is
+A.n=3ton=1
+B. n=3 to n=2
+C. n=4 to n=2
+D. n=2 to n=1
+50.The wavelength of X-rays decreases, when
+A. Temperature of target is increased
+B. Intensity of electron beam ins increased
+C. K.E of electrons striking the target is increased
+D: K.E of electrons striking the target is decreased
+51.The target in an X-rays unit is given a
+A. Zero potential
+B. Low negative
+C. High positive potential
+D. High negative potential
+52.What is the effect of electric and magnetic fields on X-rays?
+A. X-rays deflected
+B.X-rays are not deflected
+C. X-rays are sometimes deflected and sometimes not
+D. Nothing can be said
+CamScanner
+
+=== PAGE 5 ===
+53.In the X-ray tube before striking the target we accelerate the electrons through a potential
+difference of V volt. For which of the following value of V, we will have X-rays of largest
+wavelength?
+A. 10 kV
+B. 20 kV
+C. 30 kV
+D.40kV
+54.The shortest wavelength of X-rays emitted from an X-ray tube depends upon
+A. Current in the tube
+B. Voltage applied to tube
+C. Nature of gas in tube
+D. Atomic number of target material
+55.X-rays are not used for radar purpose because
+A. They are not reflected by target
+B. They are electromagnetic wave
+C. They are completely absorbed by air
+D. They sometimes damage the target
+56.The minimum wavelength of X-rays can further be reduced by.
+A. Reducing the pressure or cooling the target
+B. Increasing the temperature of the filament
+C. Using the target element of higher atomic number
+D. Increasing the potential difference between the cathode and the target
+57.The characteristic X-rays spectrum is due to
+A. The illumination of the target metal by ultra-violet radiation
+B. The bombardment of the target by protons
+C. The bombardment of target by electrons
+D. The absorption of y radiation by the target metal
+58.What determines the hardness of the X-rays (Penetrating Power) obtained from the
+Coolidge tube
+A. Current in the filament
+B. Pressure of air in the tube
+C. Nature of target
+D. Potential difference between cathode and target
+59.When an electron strikes the target in a Coolidge tube, its entire K. E
+A. Is converted into photon
+B. May be converted into photon
+C. May be converted into heat
+D. Both B and C
+60. The penetrating power of X-rays depends on their.
+A. Applied voltage
+B. Filament current
+C. Source
+D. All of the above
+61.In an X-ray tube, electrons each of charge e are accelerated through V potential difference
+allowed to hit a metal target. The wavelength of the X-rays emitted is .
+A. hc/ev
+B. h/Ve
+C. eV/h
+D. Impossible to predict
+62.Maximum frequency in the spectrum from X-ray tube is directly proportional to the 
+A. Number of incident electrons i.e., filament current
+B. The kinetic energy of the incident electron i.e., the potential difference through which they are
+accelerated
+C. The soft target which can easily emit electrons
+D. All of above are correct
+63.X-rays are diffracted by a crystal but not by a diffraction grating because.
+A. The ions in a crystal are well arranged
+B. The lines in a diffraction grating cannot reflect X-rays.
+C. The penetration power of X-rays is high in a diffraction grating
+D. The wavelengths of X-rays are of the same order of magnitude as the separation between atoms
+in the crystal
+CamScanner
+
+=== PAGE 6 ===
+64. Which of the following shows the best relation between wavelength and intensity?
+A.
+B.
+C.
+D.
+65.Hydrogen atom does not emit X-rays because.
+A. Its energy levels are too close to each other
+B. Its energy levels are too far apart
+C. It is too small in size
+D. It has a single electron
+66.Consider a photon of continuous X-rays coming from a Coolidge tube. Its energy comes from
+A. K.E of the striking electron
+B. K.E of free electron of the target
+C. K.E of the ions of target
+D.An atomic transition in thetarget
+67.Which of the following is correct option?
+A. Eα>Eβ > E
+B. Eβ >Eα> E
+C. Ey>Eβ > Eα
+D. Eα = Eβ = Ey
+68.The electromagnetic waves that have highest wavelength is
+A. X-rays
+B. Ultraviolet rays
+C. Infrared rays
+D. Microwaves
+69.Which x-ray photon will have longest wavelength?
+A. Kα
+C. Ky
+B. Kβ
+D. Mα
+70.Protons are accelerated from rest by a potential difference 4 kV and strike a metal target. If
+a proton produces one photon on impact of minimum wavelength Arand similarly an
+electron accelerated to 4 kV strikes the target and produces a minimum wavelength A2 then
+A. 入1 < 入2
+B. 入1 > 入2
+C. 入1 = 入2
+D. No such relation can be established
+71.Target material in X-ray tube should be of
+A.Lowatomicnumberand lowmeltingpoint
+B. Low atomic number and high melting point
+C. High atomic number and low melting point
+D. High atomic number and high melting point
+72.
+Thepenetratingpowerof X-rays doesnotdepend on:
+A.Potentialdifference ofX-ray tube
+B. Wavelength of X-rays
+C. Energy of X-rays
+D.Current infilament
+cS
+CamScanner
+
+=== PAGE 7 ===
+73.
+Which of the following graphs about characteristics X-rays is correct?
+A.
+B.
+C.
+D.
+74.
+For X-rays, which of the following is not correct:
+A. Cause ionization in airwhen they pass through it
+B. Can be used to detect flaws in metal castings
+C. Travel with the speed of light
+D. Can be deflected by electric and magnetic field
+A. Kα
+B. Lα C. Kβ
+D. Lβ
+75.
+The energy of a photon of characteristic x-ray comes from:
+A. KE of striking electrons
+B.Electronic transition of targetatoms
+C.KE of filamentelectrons
+D. KE of ions of target atoms
+76.
+Minimum wavelength of x-rays is related to applied potential as shown by graph:
+Amin
+入min
+A.
+B.
+Amin
+C.
+D.
+77.
+The X-ray cannot be diffracted by means of an ordinary grating due to:
+A. Short wavelength
+B. High speed
+C. Large wavelength
+D. All of these
+78.
+X-rays are widely used as a diagnostic tool in medicine because of its:
+A. Particle property
+B. Cost of x-ray unit is low
+C. High penetrating power
+D. It is not electromagnetic waves
+79.
+Soft x-rays have
+A. High energy
+B. Low energy
+C. High frequency
+D. Refracted by heavy atom
+80.
+Bremsstrahlung effectis
+A. Diffraction of x-rays
+B. Absorption of x-rays
+C. Production of x-rays
+D. Production of continuous x-rays
+CS
+CamScanner
+
+=== PAGE 8 ===
+81.
+Lα x-rays are produced by the transition of electrons from
+A. n = 2 to n = 1
+B.n=3ton=2
+C. n = 3 to n = 1
+D. n = 4 to n = 2
+82.
+The maximum frequency of x-ray produced by electrons accelerated through V volt will
+be:
+A. hc/ev
+B. eV
+C. h/eV
+D. eV/h
+83.
+An X-Ray tube is operated at 25 kv. The minimum wavelength produced is
+A. 0.75 A
+B. 0.25 A
+C. 0.5 A
+D. 1A
+84.
+X-ray emission of hydrogen atom is
+A. Possible under high temperature conditions
+B. Not possible under any conditions because there are no discrete energy levels
+C. Not possible under any conditions because its energy levels are too close to each other
+D. None of these
+85.
+The beam of x-ray emitted from a target metal is
+A. Monochromatic
+B.Bothmonochromaticand coherent
+C. Coherent
+D.Neither monochromatic nor coherent
+86.
+X-rays are less energetic than
+A. Gamma rays
+B. Microwaves
+C. Radio waves
+D. None of these
+87.
+The word "CAT" in the CAT-scanning stands out for
+A. Continuously applied to tumors
+B. Computerized Axial Topography
+C. Computerized Axial Tomography
+D. Both B and C
+88.
+Two electronic transitions are occurred in the target atoms of x-ray tube, one from L
+shell to K shell and other from N shell to L shell which emitted x-ray photon has more
+energy?
+A. L shell to K shell
+B. Same in both cases
+C. N shell to L shell
+D. None of these
+89.
+Lg x-rays are produced by transition from
+A. n = 4 to n = 1
+B. n = 3 to n = 1
+C. n = 4 to n = 2
+D. n = 3 to n = 2
+90.
+If potential difference applied becomes doubled then frequency of x-rays photons would
+become
+A. 0.5 times
+B. 2 times
+C. 4times
+D. 1.41 times
+91.
+The ratio of the energy of an x-ray photon of wavelength 1 A to that of visible light of
+wavelength 5000 A is
+A. 1:5000
+B. 1:25 ×106
+C. 5000:1
+D. 25 × 106:1
+92.
+The voltage applied across an x-rays tube is nearly
+A. 10 V
+B.10000 V
+C. 100 V
+D.106V
+93.
+Molybdenum is used as a target element for production of x-rays because it is
+A. A heavy element and can easily absorb high velocity electrons
+B. A heavy element with a high melting point
+C. An element having high thermal conductivity
+D, Heavy and can easily deflect electrons
+cS
+CamScanner
+
+=== PAGE 9 ===
+Answer Keys
+15
+29
+57
+71
+85
+44
+58
+72
+86
+16
+30
+45
+59
+17
+31
+73
+87
+46
+60
+74
+88
+18
+32
+75
+19
+33
+47
+61
+89
+76
+20
+34
+48
+62
+90
+77
+21
+35
+49
+63
+91
+22
+50
+64
+78
+92
+36
+51
+65
+79
+23
+37
+93
+52
+66
+80
+10
+24
+38
+53
+11
+25
+39
+67
+81
+12
+82
+26
+40
+41
+69
+13
+27
+55
+83
+56
+70
+14
+28
+42
+84
+

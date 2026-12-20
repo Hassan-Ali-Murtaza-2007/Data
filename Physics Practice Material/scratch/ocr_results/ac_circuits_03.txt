@@ -1,0 +1,321 @@
+=== PAGE 1 ===
+03.RLCCircuits-Power
+1.
+At resonance the value of the power factor in an L-C-R series circuit is.
+A. Zero
+B. 1
+c. 1
+D. Not definite
+2.
+Dimensions of L/CR is same as that of
+A. L
+B. R
+C. C
+D. None of these
+3.
+The basic circuit elements in A.C circuit are:
+A. Resistor
+B. Inductor
+C. Capacitor
+D. All of the above
+4.
+If in an Ac circuit Xu = Xe then the value of power factor will be
+A. 1
+B. 0
+C. Infinity
+D. 1
+5.
+Natural or resonantfrequency of an RLC circuit is.
+A.
+B. 2πVLC
+4mVL
+D.
+C.
+6.
+An LCR series circuit contains L = 8 H, C = 0.5 μF and R = 10o2. The resonant frequency
+of the circuit is:
+1000 Hz
+500 Hz
+A.
+B.
+125 Hz
+250
+Hz
+C.
+D.
+In RLC series circuit, resonance occurs when:
+A. XL > Xc
+B. XL < Xc
+C. Xt = Xc
+D.None ofthese
+8.
+In R-L-C series circuit, the current at resonance frequency is:
+A. Minimum
+B. Zero
+C. Maximum
+D. Infinite
+9.
+If capacitance of RLC circuit is made four times then resonant frequency of the circuit
+becomes
+A. Twice
+B. One half
+C. Four times
+D. None
+10.
+In an AC circuit with voltage V and current I, the power dissipated is
+A. VI
+B. Depends on the phase between V and I
+D. 1/V2VI
+C. 12 VI
+11.
+The current in resistance 'R' at resonance is
+B. Minimum but infinite
+A. Zero
+D. Infinite
+C. Maximum but finite
+12.
+In an LCR circuit, the energy is dissipated in:
+B. R and L only
+A. R only
+D. R, Land C
+C. R and C only
+cS
+CamScanner
+
+=== PAGE 2 ===
+13.
+In an LCR series circuit, the voltage across R, L and C, at resonance are 40 V, 60 V and 60
+V respectively. The applied voltage is:
+A. 60 V
+B. 40 V
+C. 160 V
+D. /(40)2 + (120)2 v
+14.
+A resistor R, an inductor L, a capacitor C and voltmeters Vi, V2 and V3 are connected to an
+oscillator in the circuit as shown in the following diagram. When the frequency of the
+case of:
+e = eo sinot
+A. Voltmeter Vi
+B.All thethreevoltmeters
+C. Voltmeter V3
+D. Voltmeter V2
+15.
+In the circuit shown here, atresonance:
+A.Thepowerfactoriszero
+B. The current through ac source is minimum
+C. The current through ac source is maximum
+D. Currents through R and L are equal
+16.
+In an L.C.R series circuit, if V is the effective value of the applied voltage, Vr is the voltage
+across R. V, is the effective voltage across L and Vc is the effective voltage across C
+then.
+A. V = Vr + VL+ Vc
+B. V2 = Vr2 + VL2 + Vc2
+C. V2 =Vr2 + (VL - Vc)2
+D. V2 =VL2 + (VR - Vc)2
+17.
+An alternating current I/A varies with time t/s according to the equation I =-
+5 sin(100nt) What is the mean power developed by the current in a resistive load of
+resistance 102
+A. 125 W
+B. 160 W
+C. 250 W
+D. 500 W
+18.
+In RLC series circuit when frequency is increased then
+B. XL will increase
+A. Xc will increase
+D.Zremains constant
+C. R will increase
+19.
+and I = sin (314t + ) ampere. The average power consumed in wattis
+B. 100
+A.20
+D. 50
+C. 200
+cS
+CamScanner
+
+=== PAGE 3 ===
+20.
+A pure capacitor is connected in AC circuit. The power factor of the circuit will be:
+A. 1
+B. Infinity
+C. Zero
+D. 0.5
+21.
+In an LCR circuit off resonance, the current:
+A. Is always in phase with the voltage
+B. Always lags behind the voltage
+C. Always lead the voltage
+D. May lead or lag behind the voltage
+22.
+A circuit has a resistance of 12 ohm and an impedance of 15 ohm. The power factor of
+the circuit will be:
+A. 0.125
+B.1.25
+C. 0.4
+D. 0.8
+23.
+A circuit has a resistance of 12 ohm and an impedance of 15 ohm. Value of Reactance will
+be:
+A. 150hms
+B.120hms
+C. 40hms
+D. 90hms
+24.
+In a series LCR circuit R = 10  and the impedance Z= 202. Then the phase difference
+between the current and the voltage is
+A. 600
+B. 300
+C. 45o
+D. 900
+25.
+When the frequency of the oscillator in a series RLC circuit is doubled
+A. The capacitive reactance is doubled
+B.The capacitivereactanceishalved
+C. The impedance is doubled
+D.The currentamplitudeishalved
+26.
+inductance that the circuit remains in resonance again?
+B. Itimes
+A. 8 times
+C. 2 times
+D. 4 times
+27.
+An alternating emf of angular frequency w is applied across an inductance. The
+instantaneous power developed in the circuit has an angular frequency
+B. 
+C. 2w
+D. 4w
+28.
+In the circuit shown in fig., neglecting source resistance, the voltmeter and ammeter
+reading will respectively be:
+R = 30
+X = 25n
+X = 25n
+240 V, 50 Hz
+A. 0 V, 3A
+B. 150 V, 3 A
+C. 150V,8A
+D. 0 V,8A
+88
+cS
+CamScanner
+
+=== PAGE 4 ===
+29.
+In the given circuit, the phase difference between voltages across R and C is:
+J1T58
+A. Zero
+B. T/2
+C. TT
+D. 3π/2
+30.
+A sinusoidal alternating current flow through a resistor R. If the peak current is Ip, then
+the power dissipated is:
+A. R
+B. R
+c. IR
+D. 11R
+31.
+An ac supply of rms voltage 30 V is fed to a pure resistor of 10 2. The power dissipated
+in:
+A. 45W
+B. 90 W
+C. 90/V2 W
+D. 180 W
+32.
+Power factor ofan AC circuit has:
+A. SI unitampere
+B. SI unit volt
+C. SI unit watt
+D. No unit
+33.
+Power factor of AC circuit can be written as
+R-zX-
+A.
+x-ZZ-R
+B.
+C.
+D.
+34.
+The current and voltage in an AC circuit are respectively given by I = I sin wt and V =-
+V, sin wt.. The power consumed in the circuit is
+A. Volo
+B.
+Volo
+C. Vole
+D. Zero
+V2
+35.
+For L-C parallel resonant circuits, the current at resonance frequency is:
+A. Maximum
+B. Minimum
+C. Infinite
+D. Zero
+36.
+An AC circuit consists of an inductor of inductance 0.5 H and a capacitor of capacitance
+8μF in series. The current in the circuit is maximum when the angular frequency of AC
+source is
+A. 5000 rad s-1
+B. 4000 rad s-1
+C. 2 x 105 rad s-1
+D. 500 rad s -1
+37.
+A capacitor of capacitance C farad is charged by a battery of emf Vo volt. The battery is
+then disconnected and a pure inductor of L henry is connected across it so that Lc
+oscillations are set up. Then the value of the maximum current in the inductor coil is
+B.
+A. V.VLC
+VLC
+D. V
+C.
+38.
+The square root of the product of inductance and capacitance has dimensions of
+A. Length
+B. Mass
+C. Time
+D.Dimensionless
+cS
+CamScanner
+
+=== PAGE 5 ===
+39.
+Radio receivers are usually tuned by adjusting the capacitor of an LC circuit, If C = Ci for
+a frequency of 600 kHz, then for a frequency of 1200 kHz one must adjust C to
+A. C1 / 2
+B. C1 / 4
+C. 2C1
+D. 4C1
+CamScanner
+
+=== PAGE 6 ===
+Answer Keys
+10
+12
+13
+11
+14
+16
+17
+18
+19
+15
+20
+21
+23
+24
+26
+27
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+

@@ -1,0 +1,266 @@
+=== PAGE 1 ===
+# Shce+ 03
+ 1. When the body moves with increasing acceleration, the velocity time graph is:
+c. parabola
+a. straight line
+b. curve
+d. hyperbola
+2. The velocity-time graph of a motion starting from rest with uniform acceleration is a
+straight line:
+a. not passing through origin
+b.parallelto time axis
+c. parallel to velocity axis
+d.passing through the origin
+3. The velocity-time graph ofa motion that starts with a non-zero velocity and continues with
+uniform acceleration is a straight line.
+a.notpassingthroughorigin
+b.parallel to time axis
+c.parallel to velocity axis
+d. passing through the origin
+4. The area between the velocity and time axis in the velocity time graph is numerically equal
+to the:
+a. speed of the object
+b. acceleration of the object
+c.momentum of the object
+d. displacement covered by the object
+5. If the slope ofa velocity time graph gradually decreases then the body is said to be moving
+with:
+a. positive acceleration
+b. negative acceleration
+c. none of these
+d.zero acceleration
+6. When the body moves with constant acceleration, the velocity time graph is:
+b. hyperbola
+c. parabola
+a. straight line
+d. circular
+7. The displacement-time graph of a particle is as shown below. It indicates that:
+Displacement
+Time
+a. The particle starts with a certain velocity, but the motion is retarded and finally the
+particle stops.
+b. The velocity of the particle is constant throughout.
+c. The acceleration of the particle is constant throughout.
+d. The particle starts with a velocity; the motion is accelerated and finally the particle
+moveswitha constantvelocity.
+cs
+CamScanner
+
+=== PAGE 2 ===
+accelerations of the particle during the intervals OA, AB, BC and CD are
+A. 0, 0, +, 0
+B. +, 0, -, +
+C. -, 0, -, -
+D. -, 0, +, 0
+9. The velocity-time graph of a body moving in a straight line is shown below:
+Which one of the following represents its acceleration-time graph?
+a.
+t→
+d.
+b.
+1o.In the diagram given below in which case the acceleration is maximum
+Velocity-TimeGraph
+Case A
+Case B
+Velocity (m/s)
+Veloctty [m/s]
+Time (sec)
+CamScanner
+
+=== PAGE 3 ===
+B.Inbothcases same
+A. Case B
+D. None of these
+C. Case A
+11.A particle moves according to distance-time curve as given in this
+Distance
+figure. The maximum instantaneous velocity of the particle is around
+the point
+B. B
+A. A
+D. D
+C. C
+t Time
+12. The given figure represents the speed-time graph of a body moving in a straight line. How
+much distance does it travel during the last 10 seconds?
+A. 40 m
+20
+B. 80 m
+(s) paods
+C. 100 m
+10
+D. 220 m
+20
+10
+Time (s)
+13. The figure shows the velocity time graph of a one-dimensional motion. Which of the
+following characteristic of the particle is represented by the
+shaded area?
+A. Distance covered
+B. speed
+C. Momentum
+D.Acceleration
+14. Which graph represents the motion of a car that is travelling along a straight road with a
+uniformlyincreasing speed?
+B.
+A.
+acceleration
+acceleration
+time
+time
+displacement
+displacement
+D.
+time
+time
+cS
+CamScanner
+
+=== PAGE 4 ===
+the motion of the particle?
+A.
+B.
+velocity
+distance
+time
+time
+D.
+velocity
+acceleration
+time
+time
+16.In the following graph, distance travelled by the body in meters is:
+a.
+200
+15
+300
+10
+250
+Vm/s
+d.
+400
+10
+20
+40
+Time (t)
+17.If slope of velocity time graph is not constant at different points, then body is moving with
+A. Uniform velocity
+B. Average acceleration
+C.Variableacceleration
+D.Constant acceleration
+18.The slope of velocity-time graph represents
+A. Displacement
+B. Acceleration
+C. Force
+D. Momentum
+19.What is the slope representation of graph of position vs time?
+A. Velocity
+B. Displacement
+C. Distance
+D. Acceleration
+20.If velocity time graph's shape is straight line parallel to Y- axis then its acceleration will be:
+A.Maximum
+B. 0
+C. Infinity
+D. Minimum
+21.What is the shape of velocity time graph for constant acceleration?
+A. Parabola line
+B. Incline curve
+C. Straight line
+D. Decline curve
+cS
+CamScanner
+
+=== PAGE 5 ===
+22.The gradient of velocity time is equal to:
+A.Distance
+B.Force
+C.Acceleration
+D. Speed
+23. Which of the following v-t graph represents the constant accelerations:
+A.
+B.
+D. All oftheses
+24. The velocity-time graph of a body moving in a straight line in the figure. The displacement
+and distance travelled by the body in 6 s are, respectively:
+a.8m,16m
+b.16m,8m
+c. 16m, 16m
+d.8m,8m
+t (s)
+-2
+25.A particle starts from rest at t = 0 and moves in a straight line with an acceleration as shown
+below. The velocity of the particle at t = 3 s is:
+a. 2 m/s
++3
+b.3 m/s
+Acceleration
+c. 4 m/s
+(zs/w)
+d.6 m/s
+Time
+(in seconds)
+CS
+CamScanner
+
+=== PAGE 6 ===
+acceleration of the particle at t = 9 s is:
+15
+(s/w)n
+a.
+10
+Zero
+b.
+5 m/s2
+-5m/s2
+t(s)
+12
+27. The speed-time graph of a particle moving along a straight line is shown below. The distance
+covered by the particle in 10 s is:
+a. 25
+b. 50
+(s/w) paads
+10
+c. 100
+d. 150
+Time (s)
+10
+ 28.If the displacement-time graph of a moving body is a straight line, the body moves with:
+a. Uniform velocity
+b.Uniform acceleration
+c. Non-uniform acceleration
+d. Average velocity
+29.Jerk is
+a. The slope of the v-t graph
+b. The slope of the d-t graph
+c. The slope of the a-t graph
+d. None of the option
+30.Choose the correct answer: In the d-t graph, which is the independent variable
+a.Displacement
+b. Time
+CamScanner
+
+=== PAGE 7 ===
+Answer Keys
+15
+29
+16
+30
+17
+18
+19
+20
+21
+22
+23
+24
+10
+11
+25
+12
+26
+13
+27
+14
+28
+

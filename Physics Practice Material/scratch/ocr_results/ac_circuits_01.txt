@@ -1,0 +1,778 @@
+=== PAGE 1 ===
+O1.Basic Concepts - Pure (R L / C) Circuits
+1.
+At what time instantaneous voltage is half of the maximum voltage (T is time period)
+TINT-
+B.
+A.
+12
+D.
+2.
+The time taken by an AC of the frequency 50 Hz to complete one cycle will be:
+A. 0.002 s
+B. 0.02 s
+C. 0.2 s
+D. 2 s
+3.
+The frequency of A.C mains in Pakistan is:
+A. 30 Hz
+B.50 Hz
+C. 60 Hz
+D.120 Hz
+4.
+The peak value of an AC is 2V2 A. Its rms value will be
+B. V2 A
+A. Zero
+C. 2A
+D. 2V2 A
+5.
+The peak-to peak value of alternating voltage is:
+A. 2E。
+B. Eo/2
+C. Erms
+D. Eo
+6.
+The sum of positive and negative peak values is usually written as:
+A.Peak value
+B. P-P value
+C. Therms value
+D. Average value
+7.
+During each cycle, alternating voltage reaches a peak value
+A. Once
+B. Twice
+C. Thrice
+D. Four times
+8.
+The phase at the negative peak is:
+A. 3/2
+B. TT
+C. T/2
+D. 2
+9.
+The opposition offered by a capacitor to the flow of an AC is called:
+A. Inductance 'L'
+B. Capacitance 'C'
+C. Resistance 'R'
+D. Reactance 'Xc'
+10.
+100 μF capacitor is connected to an alternating voltage of 24 V and frequency 50 Hz. The
+reactance of the capacitor is:
+A. 35 
+B. 40 2
+C. 30.5 M
+D. 31.82
+11.
+The basic circuit element in a DC circuit which controls the current or voltage is:
+A. Inductor
+B. Resistor
+C. Capacitor
+D. All of the above
+12.
+The inductive reactance of a coil is directly proportional to:
+A. Resistance
+B. Inductance
+C. Frequency of AC
+D. Both frequency of AC and inductance
+13.
+At high frequency, the current through a capacitor of AC circuit will be:
+A. Large
+B. Small
+C. Infinite
+D. Zero
+14.
+SI unit of impedance is:
+A. Henry
+B. Hertz
+C. Ampere
+D. Ohms
+CamScanner
+
+=== PAGE 2 ===
+15.
+Which of the following statements is correct for an AC circuit?
+A. The current depends on the component connected in circuit
+B. The current lags the voltage by a phase angle of 90o
+C. The current leads the voltage by a phase angle of 90o
+D. The current and the voltage are in same phase
+16.
+The instantaneous value of AC voltage is given by the relation:
+A. V = V, sin 2πft
+B. V = V。cos2πft
+V.
+C. V =
+D. V = V。tan 2ft
+sin2ft
+17.
+The house supply alternating voltage when measured by a voltmeter comes out to be
+234 V. If the frequency of AC is 50 Hz, then the equation of line voltage will be:
+A. 440 sin(100 πt)
+B. 234 sin(100 t)
+C. 165 sin(100 rt)
+D. 331 sin(100 πt)
+18.
+The usual house supply alternating voltage when measured by a voltmeter comes out to
+be 220 V. If the frequency of AC is 50 Hz, then the equation of line voltage will be:
+A. 440 sin(100 πt)
+B. 220 sin(100 t)
+C. 165 sin(100 πt)
+D. 311 sin(100 πt)
+19.
+Alternating current can induce voltage because it has a:
+A. High peak value
+B. Varying magnetic field
+C. Stronger field than direct current
+D. Constant magnetic field
+20.
+The time interval during which the voltage source changes its polarity once is called:
+A.Periodofresonance
+B.Criticaltime
+C. Period of alternating current
+D. Frequency of AC
+21.
+In an alternating voltage the instantaneous value is equal to -Vo. The phase angle at this
+instant is equal to
+A. 00
+B. 900
+C. 1800
+D. 270o
+22.
+In an alternating voltage the instantaneous value is equal to +Vo. The phase angle at this
+instant is equal to
+A. 00
+B. 900
+C. 1800
+D. 2700
+23.
+In an A.C circuit with capacitor only, the current
+A. Leads the voltage by 90o or t/2
+B. Lags behind voltage by 90o or T/2
+C. In phase with voltage
+D. Cannot flow
+24.
+In a circuit containing an inductance of zero resistance, the current lags behind the
+applied AC voltage by a phase angle equal to:
+A. 900
+B. 450
+C. 300
+D. 00
+25.
+In an A.C circuit average value of
+A. Current is zero
+B. Power dissipation is zero
+C. Square of current is zero
+D. None of these
+26.
+The power dissipated in a pure inductive or capacitance circuit is:
+A. Zero
+B. Maximum
+C. Minimum
+D. Moderate
+27.
+An inductor of inductance 1.0 H in an A.C circuit, has a reactance of 500 2. The frequency
+of A.C will be:
+A.100Hz
+B. 80 Hz
+C. 50 Hz
+D. 120 Hz
+cS
+CamScanner
+
+=== PAGE 3 ===
+28.
+When an AC source is connected across a resistor:
+A.Thecurrentleads thevoltage inphase
+B. The current lags behind the voltage in phase
+C. The current and voltage are in same phase
+D. Any one of the above may be true depending upon the value of the resistance
+29.
+In a purely inductive circuit, on reducing the frequency of applied emf to half, the value
+ofXtwill become:
+A.Eighttimes
+B. Four times
+C. Double
+D. Half
+30.
+An inductor of 1.0 H in an A.C circuit has a reactance of 500 32, the frequency of A.C will
+be:
+A.100Hz
+B. 90 Hz
+C. 80 Hz
+D. 95 Hz
+31.
+In pure inductive circuit, the power is
+A. Infinite
+B. Zero
+C. Maximum
+D. Minimum
+32.
+In an AC circuit with voltage V and current I, the power dissipated is:
+A. VI
+B. VI
+D. Depends on the phase difference between I and V
+33.
+In the equation of Ac I = I, sin wt, the current amplitude and frequency will respectively
+be:
+A. Io, W
+D. lo' 2n
+34.
+The source of frequency for which a 5 μF capacitor has a reactance of 1000  is:
+100 Hz
+B. 1000 Hz
+A. 
+C. 200 Hz
+D.5000Hz
+35.
+Thereactance ofan inductor at 50 Hz is 102.Its reactanceat100Hzis:
+A. 2.5 ^
+B. 5 2
+C. 10 2
+D. 20 2
+36.
+If the frequency of A.C supply across an inductor is doubled then its reactance
+A.Remains same
+B. Is doubled
+C. Halved
+D. Quadrupled
+37.
+value of the current is
+A. V2 A
+B. 2 A
+C. 2V2 A
+D. Zero
+38.
+The phase angle between the voltage and the current in an AC circuit consisting of a
+resistanceis
+A. Zero
+B. 450
+C. 900
+D. 1800
+39.
+The impedance of a circuit consists of 32 resistance and 42 reactance. The power factor
+of the circuit is
+A. 0.4
+B. 0.6
+C. 0.8
+D. 1
+CamScanner
+
+=== PAGE 4 ===
+40.
+An alternating current having rms value of 4.0 A and frequency 50 Hz flows in a circuit
+containing 102 resistor. The peak current is then
+B. 20.66 A
+A. 20A
+D. 5.66 A
+C. 6.66 A
+41.
+An alternating current of rms value of 2 A and a steady direct current I flowing through
+identical resistors dissipate heat at the same rate. What is the current I?
+B. V2 A
+A. 2A
+D. 2V2 A
+C. 1 A
+42.
+An alternating current is represented by the equation I = I, sin w t, which of the
+following equation represents an alternating current of frequency and amplitude twice
+that ofthe above current?
+B. I = 2I。 sin(2wt)
+A. I = 2l。 sin(wt/2)
+D. I = Io sin(2wt)
+C. I = 2I sin wt
+43.
+The capacitive reactance of a capacitor in D.C circuit is
+B. wC
+A. 0
+D. 80
+c. 1
+44.
+When a voltage V = Vo cos wt is applied across a resistor of resistance R, the average
+power dissipated per cycle in the resistor is given by.
+Vo
+B.
+A.
+V2R
+V2R
+D.
+C.
+20R
+2R
+45.
+In pure resistor circuit, the voltage and current are
+B. At 90°phase difference
+A. Lagging each other
+C. Zero phase difference
+D.Nophasedifferences
+46.
+The value of the steady current, which when flowing through the same resistor produces
+heat at the same rate as the mean rate of heat produced by the alternating current, is
+B. Sinusoidal current
+A. Average current
+D. Net current
+C. rms current
+47.
+In an A.C circuit instantaneous current is -lo it is possible when t=?
+B. t =
+3T
+A. t=!
+D. t= T
+C. t =
+48.
+In an A.C circuit, peak value of voltage is 423 volts. Its effective (rms) voltage is
+A. 400 volts
+B. 300 Volts
+C. 323 volts
+D.340volts
+49.
+The peak value of an alternating current is 6 amp. Then rms value of current will be
+A.3V3A
+B. 3 A
+C. 3V2A
+D. 2V3A
+50.
+An electric lamp is connected to 220 V, 50 Hz supply. Then the peak value of voltage is
+A. 311 V
+B. 210 V
+C. 320 V
+D. 211 V
+51.
+The average power dissipation in a pure capacitive circuit is:
+A. ↓cV2
+B. CV2
+C. 2 CV2
+D. Zero
+52.
+The average power dissipation in pure inductive circuit is
+A. LI
+B. 2L12
+D. Zero
+cS
+CamScanner
+
+=== PAGE 5 ===
+53.
+The average power dissipated in a pure inductor L carrying an alternating current of
+rms value Iis:
+A. 1 LI2
+B. L12
+ILI2
+C.
+D. Zero
+54.
+The root-mean-square value of the alternating current is equal to:
+A. Twice the peak value
+B. Half the peak value
+C. (1/V2) times peak value
+D. Equal to peak value
+55.
+An inductive coil (RL Circuit) has a resistance of 10o2. When an AC signal of frequency
+1000 Hz is applied to the coil, the voltage leads the current by 45o. The inductance of the
+coil is:
+B.
+A.
+10元
+20TT
+D.
+40元
+60T
+56.
+The power factor ofan ac circuit has the value
+A. Unity when the circuit contains only an inductance
+B. Unity when the circuit contains only a resistance
+C. Unity when the circuit contains resistance and capacitor
+D. Unity when the circuit contains only a capacitance
+57.
+The reactance of a capacitor at 50 Hz is 10 2. Its reactance at 100 Hz is:
+A. 2.5 2
+B. 5 2
+C. 10 2
+D. 20 2
+58.
+A 100μF capacitor with 12 V source in series having frequency 50 Hz. will offer a
+capacitive reactance ofabout
+A.32
+B. 60 2
+C. 50 2
+D. 100 2
+59.
+The rms value of a sinusoidal current is given by the square root of the mean value of
+A.
+B.6
+C.
+D. I培
+60.
+A sinusoidal current has rms value 10 A. What is the peak value of current?
+A. 14.14 A
+B.0.14A
+C. 1.14 A
+D. 144.1A
+61.
+The peak value of AC is 2v2 ampere. Its effective value will be
+A.1ampere
+B. 2 amperes
+C. 4 ampere
+D. Zero
+62.
+A 220 V main supply is connected to a resistance of 100 k2. The effective current is
+A. 2.2 mA
+B. 2.2V2 mA
+D.None of the above
+63.
+A 220 V main supply is connected to a resistance of 100 k2. The peak value of current is
+A. 2.2 mA
+B. 2.2V2 mA
+D. None of the above
+64.
+Therms value ofan ac circuit is
+A. Its peak value
+B. Is average value
+C. That steady current that produces the same rate of heating in a resistor as the actual
+current
+D. That steady current that will charge a battery at the same rate as the actual current
+CamScanner
+
+=== PAGE 6 ===
+65.
+If Vo is the peak value of A.C voltage, its root mean square (rms) value will be:
+A. Vrms = V2V.
+Yo
+C. Vrms =号
+Vo
+D. Vrms
+66.
+The frequency of an alternating voltage is 50 cycles/sec and its amplitude is 120 V. Then
+thermsvalueofvoltageis
+A.101.3V
+B.84.8V
+C. 70.7 V
+D. 56.5 V
+67.
+In a purely capacitive circuit, the current:
+A. Leads the voltage by one-fourth of a cycle
+B. 15 sec leads the voltage by one-half of a cycle
+C.Lags the voltageby one-fourth ofa cycle
+D. Lags the voltage by one-half of a cycle
+68.
+A 1 μF capacitor is connected across an AC source whose voltage amplitude is 5o V and
+angular frequency is 1o0 rad/s. The current amplitude will be:
+A. 2.5 mA
+B. 5 mA
+C. 10 mA
+D. 15 mA
+69.
+The power dissipated in a resistor is the same for a constant potential difference V as for
+a sinusoidal potential difference with peak value Vo. Which of the following is the correct
+relationshipbetweenVandV.?
+A. V。
+B. V. = V
+C. V。= 
+D. V。= V2V
+70.
+Current in A.C circuit has peak value 2.38 A. The rms current is
+A. 0.2 A
+B.4A
+C. V2 A
+D. 1.68 A
+71.
+Average value of current and voltage over a cycle of AC is
+A. Positive
+B. Negative
+C. Both
+D. Zero
+72.
+A constant current of 2.8 A exists in a resistor. The effective current will be
+A. 2.8A
+B. 1.4 A
+C. About 2 A
+D. Undefined for a direct current
+73.
+The frequency of AC is 5o Hz. How many times the current becomes zero in one second?
+A. 50 times
+B. 100 times
+C. 200times
+D. 25 times
+74.
+The graph shows how the potential difference (in volts) across an alternating supply
+varies with time (in milli seconds).
+110
+-110
+CS
+CamScanner
+
+=== PAGE 7 ===
+supply?
+F/Hz
+Vrms / V
+A.
+40
+156
+B.
+40
+78
+C.
+400
+156
+D.
+400
+78
+75.
+The diagram shows how the e.m.f. of a simple generator varies with time (in milli
+seconds). What is the frequency and the maximum value of the e.m.f.?
+emfv
+Frequency/Hz
+Maximum e.m.f.
+A.
+200
+2.0
+B.
+400
+2.0
+C.
+200
+4.0
+D.
+400
+76.
+In the following circuit diagram if the frequency of the source is doubled then the value
+ofcurrentflowinginRwillbecome
+E= E。sinwt
+A. Double
+B. Remain unchanged
+C. Half
+D. Four times
+77.
+For an AC circuit V = 15 sin wt and I = 20 cos wt the average power consumed in this
+circuit is
+A. Zero
+B. 300 Watt
+C.150Watt
+D. 50 Watt
+78.
+A 10 electric heater is connected to a 240 V, 50 Hz mains supply. what is the peak value
+ofthepotential differenceacross theheater element?
+A. 240 V
+C. 120 V
+D.240V2V
+79.
+A 553-ohm electric heater is connected to a 110 V, 50 Hz mains supply. what is the peak
+value of the potential difference across the heater element?
+A. 100 V
+B. 110/V2 v
+C. 110/2 V
+D. 110V2V
+80.
+A 402 electric heater is connected is 200V, 50 Hz main supply. The peak value of the
+electric current flowing in the circuit is approximately:
+A.2A
+B. 5A
+C. 7 A
+D. 10 A
+cS
+CamScanner
+
+=== PAGE 8 ===
+81.
+A generator produces a voltage that is given by V =- 240 sin 120t, where t is in seconds.
+The frequency and rms voltage are
+A.754 Hz and 70 V
+B.19Hzand120V
+C. 19 Hz and 170 V
+D. 60 Hz and 240 V
+82.
+The peak value of 220 volts A.C mains is
+A. 155.6 Volts
+B.440 Volts
+C. 22.0 Volts
+D. 311.0 Volts
+83.
+A 280 ohm electric bulb is connected to 200 V electric line. The peak value of current in
+the bulb will be:
+A. Zero
+B. About four amperes
+C. About two ampere
+D.About one ampere
+84.
+The rms value of an AC of 50 Hz is 10 amp. The time taken by the alternating current in
+reaching from zero to maximum value and the peak value of current will be
+A. 2 x 10+2 sec and 14.14 amp
+B. 1 x 10-2 sec and 7.07 amp
+C. 5 x 10-3 sec and 7.07 amp
+D. 5 x 10-3 sec and 14.14 amp
+85.
+The rms voltage of domestic electricity supply is 220 V. Electrical appliances should be
+designed to withstand an instantaneous voltage of
+A.220V
+B. 311 V
+C. 330 V
+D.440V
+86.
+If an alternating voltage is represented as  = 141 sin(628t), then the rms value of the
+voltageand thefrequency arerespectively
+A. 100 V, 100 Hz
+B.141V,100Hz
+C. 100 V, 50 Hz
+D.141V,628Hz
+87.
+The maximum value of AC voltage in a circuit is 707 V. Its rms value
+A. 400 V
+B. 500 V
+C. 707 V
+D. 70.7
+88.
+If the instantaneous current in a circuit is given by V = 2 cos(wt + ) ampere, the rms
+value of the voltage is
+A. 2 V
+B. 2V2 V
+C. V2V
+D. Zero
+89.
+The reactance of a capacitor at 50 Hz is 102. Its reactance at 100 Hz is
+A. 2.5 
+B. 5 2
+C. 10 2
+D. 20 2
+90.
+If I id the peak value of A.C current, its average value over the complete cycle is:
+A.
+B. V2 Io
+D. Zero
+C.
+91.
+Alternating current cannot be measured by DC ammeter
+A. AC cannot pass through the ammeter
+B. Average of value of complete cycle is zero
+C. ACis virtual
+D. AC changes its direction
+92.
+ volt, 50 hertz. The value of voltage after ;
+secondfromthestart
+600
+is
+200
+B.
+A. 200 volt
+volt
+C. 100 volt
+D. 50 volt
+cS
+CamScanner
+
+=== PAGE 9 ===
+93.
+A resistor is connected with AC source, which of given graph shown correct relationship
+between rms current and frequency
+A.
+B.
+C.
+D.
+94.
+An alternating emf given by V = V,sin w t has peak value 10 volt and frequency 50 Hz.
+The instantaneous emf att =
+A. 10 V
+B. 5V3 V
+C. 5 V
+D. 1 V
+95.
+Two sinusoidal voltages of the same frequency are shown in fig. Voltage is on Y axis and
+time (inmilliseconds)isonxaxis
+0.4
+10.6
+0.2
+0.8
+What is the frequency and the phase relationship between the voltages?
+Frequency/Hz
+Phaselead ofN over M
+A.
+0.4
+B.
+2.5
+C.
+2.5
+D.
+2.5
+cS
+CamScanner
+
+=== PAGE 10 ===
+Answer Key's
+10
+13
+14
+12
+15
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+34
+35
+36
+37
+38
+40
+41
+42
+43
+44
+45
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+59
+58
+60
+63
+61
+62
+64
+65
+67
+68
+69
+70
+71
+72
+75
+73
+74
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+92
+93
+91
+94
+95
+

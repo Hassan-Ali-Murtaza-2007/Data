@@ -1,0 +1,226 @@
+=== PAGE 1 ===
+PRACTICE SHEET # O2 - A (SCALARS AND VECTORS)
+1. Which of the following is a scalar quantity?
+a. Density
+b. Displacement
+c. Torque
+d. Weight
+2. 
+Which of the following is the only vector quantity?
+a. Temperature b. Energy
+c. Power
+d. Momentum
+Which of the following lists of physical quantities consists only of vectors:
+a. Time, temperature, velocity
+b. Force, volume, momentum
+c. Velocity, acceleration, mass
+d. Force, acceleration, velocity
+4. If the dot product of two non-zero vectors vanishes, the vectors will be:
+a. In the same direction
+b. Opposite to each other
+c. Perpendicular to each other
+d. Zero
+5. The dot product of two vectors is negative when:
+a. They are parallel vectors
+b. They are anti-parallel vectors
+c. They are perpendicular vectors
+d. None of the above is correct
+6. The vector product of two non-zero vectors is zero, when:
+a. They are parallel to each other
+b. They are perpendicular to each other
+c. They are equal vectors
+d. They are inclined at angle of 600
+If (a × b) points along positive z-axis, then the vectors a and b must lie in:
+b. zx-plane
+a. yz-plane
+c. xy-plane
+d. None of the above
+8.
+Identify the vector quantity:
+c. Time
+a. Head
+b. Angular momentum
+d. Work
+9.
+Which of the following quantities is a scalar?
+a. Magnetic moment
+b. Acceleration due to gravity
+c. Electric field
+d. Electrostatic potential
+10. The angle between two vectors -2i + 3j + k and i + 2j - 4k is:
+b. 900
+c. 1800
+a. 00
+d. None of the above
+11. The angle between A and B is  The value of the triple product A. (B × A) is:
+a. A2B
+C. A2B sin 0
+b. Zero
+d. A2B Cos 
+12. The angle between two vectors -2i + 3j + k and -4i + 6j + 2k is:
+b. 900
+a. 00
+c. 1800
+d. None of the above
+13. The angle between two vectors i+ j + k and -i - j - k is:
+a. 00
+b. 900
+c. 1800
+d. None of the above
+14. The angle between two vectors 2i + 3j + 4k and 8i + 12j + 16k is:
+a. 00
+b. 90°
+c. 1800
+d. None of the above
+15. Which of the following is a scalar quantity?
+a. Displacement b. Electric field
+c. Acceleration
+d. Work
+16. Which of the following quantities is a vector?
+b. Temperature
+a. Volume
+c. Displacement
+d. Density
+17. The scalar product of two vectors is 2V3 and the magnitude of their vector product is 2. The angle between
+them is:
+b. 45°
+a. 30°
+c. 60°
+d. 90°
+18. Surface area is:
+a. Scalar
+b. Vector
+c.Neither scalar nor vector
+d. Both scalar and vector
+19. Dot product of two mutual perpendicular vector is:
+a.0
+b.1
+0.8
+d. None of these
+FROM THE DESK OF: ENGR. M. BILAL ZIA
+
+=== PAGE 2 ===
+PRACTICE SHEET # O2 - A (SCALARS AND VECTORS)
+20. Three vectors satisfy the relation A. B and A. C = 0, then A is parallel to:
+a. B×
+b.B.C
+c. 
+d. B
+21. If A × B-  and B× A = Dthen the angle between C and Dis:
+b. T/3
+C. Tr/2
+a. T
+d. π/4
+22. If A = 4i + 3j - 2k and B = 8i + 6j - 4k, the angle between A and B is:
+b. 60°
+a. 45°
+c. 0°
+:06 'p
+23. If A × B = 0 and A ± 0, B ± O then angle between A and B is:
+a. 0°
+b. 180°
+c. 90°
+d. Both (a) and (b)
+24. i-(j×k)=
+b.0
+c. -1
+a. 1
+d. None of these
+25. The magnitude of product vector C i.e. A × B- C is equal to the:
+a. Sum of adjacent sides
+b. Area of parallelogram
+c. Product of the four sides
+d. Parameter of the parallelogram
+26. The process by which a vector can be reconstituted from its components is known as:
+a. Principle of parallelogram
+b. Division of vector
+c. Composition of vector
+d. Factorizations of vector
+27. The scalar product of two vectors is zero, when:
+a. They are equal vector
+b. They are in the same direction
+c. They are at right angles to each other
+d. They are opposites to each other
+28. When we take scalar product of a vector by itself (self-product) the result gives the:
+a. Magnitude of the vector
+b. Square root of the magnitude of the vector
+c. Square of the magnitude of the vector
+d. Same vector
+29. Vector product is:
+a. Commutative
+b. Distributive over addition
+c. None of these
+d.Associative over addition
+30. The component of position vectors are referred as:
+a. Horizontal component
+b. Vertical components
+c. Co-ordinates
+d. Resultant
+31. Vector addition is:
+b. Commutative
+a. Associative
+c. None
+d. both (a) & (b)
+a. Parallel to each other
+b. Anti-parallel to each other
+c. Perpendicular to each other
+d. rotated through 270°
+33. If A = i + j and B =j + k the unit vector parallel to A + B is:
+i+2j+k
+b. i+2j+k
+c.2i+j+k
+a.
+d. None
+34. If A = I + j + k and B = 2i + 2j + 2k are two vectors than they:
+a. are sides of a parallelogram
+b. perpendicular vectors
+c. parallel vectors
+d. anti-parallel vectors
+35. If A = i +j + k and B = 2i + 2j + 2k then projection of B onto the direction of A is:
+a. 2V3
+c. 4v3
+b. 12
+d. V3
+36. If A. B = 4 and A. C = 6 then A . (B+C) =
+a. 6
+b.0
+c. 10
+d. 2
+37. If F = 2i + 2j + k and d =i +j + k then power in 2 sec is:
+b. 10 units
+c. 5.2 units
+a. 2.4 units
+d. 2.5 units
+FROM THE DESK OF: ENGR. M. BILAL ZIA
+
+=== PAGE 3 ===
+Answer Keys
+10
+11
+12
+13
+14
+15
+16
+17
+19
+18
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+32
+33
+34
+35
+36
+31
+37
+

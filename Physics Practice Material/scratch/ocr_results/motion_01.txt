@@ -1,0 +1,381 @@
+=== PAGE 1 ===
+#  
+15ms-1. Its average velocity is
+A. 15 ms-1
+B. 10 ms-1
+C. 7.5 ms-1
+D. 5 ms-1
+2.The decrease in velocity per unit time is called:
+a.acceleration
+b.variableacceleration
+c.average acceleration d.retardation
+3. When the values of average and instantaneous velocities are equal, the body is said to be
+moving with:
+a. uniform speed
+b. uniform acceleration
+c. uniform velocity
+d. average velocity
+4. Acceleration of 1.5ms-2 expressed in kmh-2 is:
+a. 324
+b. 5.4
+c. 5400
+d.19440
+5. The dimension of velocity is:
+a. LT-1
+b. LMT
+C. LMT-1
+d. LM-1T-1
+6. If the velocity of a body is decreasing its acceleration can be:
+a.positive
+b. negative
+c. both a & b
+d. none of these
+7. The change in the magnitude of displacement or direction or both give rise to:
+a. speed
+b. velocity
+c.acceleration
+d. impulse
+8. Which of the following can be zero if the particle is in motion for some time?
+a. speed
+b. displacement
+c.distance covered
+d.none of these
+9. If the distance covered by a particle is zero, then what can we say about its displacement?
+a. it is negative
+b.it may or may not be zero
+c. it must be zero
+d. it cannot be zero
+10.A train takes 1 hour to go from one station to the other. It travels at a speed of 3o kmh-1 for
+the first half hour and at a speed of 5o kmh-1 for the next half hour. The average speed of
+the train is:
+a. 45 km/h
+b. 35 km/h
+c. 40 km/h
+d. none of these
+11.A train covers a total distance of (2S) while traveling from one station to another It moves
+at a speed of 30 km/h for the first half of the distance, and at 50 km/h for the remaining
+half. What is the average speed of the train?
+a. 45 km/h
+b. 40 km/h
+c. 37.5km/h
+d. none of these
+CamScanner
+
+=== PAGE 2 ===
+12.Which of the following four statements is false?
+a. A body can have zero velocity and still be accelerated.
+b. A body can have a constant velocity and still have a varying speed.
+Cc. A body can have a constant speed and still have varying velocity.
+d. The direction of the velocity of a body can change when its acceleration is constant.
+13.A car moves with a speed of 40 kmh-1 for the first half time and with a speed of 60 km/h for
+the second half time. The average speed during the whole journey is:
+a. 45 kmh-1
+b. 48 kmh-1
+c. 50 kmh-1
+d. 50m/s
+14.A car moves with a speed of 40 kmh-1 for the first of total distance and with a speed of 60
+km/h for the remaining distance, The average speed during the whole journey is:
+a. 45 kmh-1
+b. 48 kmh-1
+c. 50 kmh-1
+d. 50m/s
+15.An object with constant speed:
+a. is not accelerated
+b. might be accelerated
+c. is always accelerated
+d. also has a constant velocity
+16.when two bodies move towards each other with constant speeds, the distance between
+them decreases at the rate of 6m/s. if they move is the same direction with the same
+speeds, the distance between them increases at the rate of 4m/s. Then their speeds are:
+a. 5m/s&1m/s
+b.3m/s & 3m/s
+c. 4m/s & 2m/s
+d.none ofthese
+17.When a body is accelerated:
+a. its velocity always changes
+b. its speed always changes
+c. its direction always changes
+d. none of these
+18. When the values of average and instantaneous acceleration are equal, the body is said to be
+moving with:
+a.average acceleration
+b. uniform acceleration
+c. positive acceleration
+d. negative acceleration
+19.Bilal travels 2 m with speed v1 and then 2 m with speed vz his average speed is
+A. Yi+y2
+B. V1V2
+ViV2
+2V1V2
+D.
+V1+V2
+ZA+IA
+20.The displacement X (in meters) of a body varies with time t (in seconds) as
+X=
+A. 8s
+B. 10 s
+C. 12 s
+D. 14 s
+cS
+CamScanner
+
+=== PAGE 3 ===
+with a velocity of 60 kmh-1. What is the average velocity of the body during the whole
+journey?
+A. 50 kmh-1
+B. 48 kmh-1
+C. 55 kmh-1
+D. Zero kmh-1
+22.A body goes from A to B in straight line with a velocity of 40 kmh-1 and returns from B to A
+with a velocity of 6o kmh-1, What is the average speed of the body during the whole
+journey?
+A. 50 kmh-1
+B. 48 kmh-1
+C. 55 kmh-1
+D. Zero kmh-1
+23.The instantaneous acceleration, as limit At -→ 0, is given by
+B. ains= Jim 完
+At=0 4t
+At=0 4t
+4t=04t
+24.A person standing on a horizontal floor feels two forces: the downward pull of gravity and
+the upward supporting force from the floor. These two forces
+A. Have equal magnitudes and from an action/reaction pair
+B. Have equal magnitudes but do not form an action/reaction pair
+C. Have unequal magnitudes and form an action/reaction pair
+D. Have unequal magnitudes and do not form an action/reaction pair
+25.The ratio of distance to displacement if body moves along a semi-
+circleofradiusris
+A. 2
+B. TT
+C. T/2
+D. T/4
+26.In the given diagram, the coach moves from position A to B to C to D. What is the coach's
+resulting displacement and distance of travel?
+t=
+t=
+A. 55 yards right and 95 yards
+10min
+6 min
+0min
+B. 50 yards left and 95 yards
+C. 55 yards left and 95 yards
+20
+30
+40
+-10
+10
+50
+Position (yd)
+D. 45 yards left and 95 yards
+27.A car travels 40 kilometers at an average speed of 80 km/h and then travels 40 kilometers
+at an average speed of 40 km/h. The average speed of the car for this 80-km trip is
+A. 60 km/h
+B. 40 km/h
+C. 80 km/h
+ D. 53 km/h
+CamScanner
+
+=== PAGE 4 ===
+28.When a body moves in a straight line then its displacement coincides with
+A. Distance
+B. Force
+C. Acceleration
+D. Both Aand B
+29.A particle has initial velocity (2i+3i) and acceleration (0.3i + 0.2i). The magnitude of
+velocity after 10 s will be
+A. 10 units
+B. 5V2 units
+C. 9 units
+D. 9V2 units
+30.A man in a car moving with velocity of 36 km/hr His speed with respect to the car is
+A. 10 m/s
+B. 36 m/s
+C. Zero
+D. Infinite
+31.A body moves 6m north. 8m east and 10m vertically upwards, what is its resultant
+displacement from initial
+position
+A. 10V2m
+B.
+10
+C. 10m
+D.10 x 2m
+32.An object is moving with constant velocity of 20ms-1 towards north then its acceleration
+will be:
+A. 5 ms-2
+B. 20 ms-2
+C. 9 ms-2
+D. 0 ms-2
+33.The term deceleration is defined as:
+A.Increaseinvelocityperunittime
+B.Decreaseinvelocityperunittime
+C. Decrease in speed per unit time
+D.Increaseinspeedperunittime
+34.A particle goes from x = -2m, y = 3m, z = 1m to x = 3m, y = -1m, z = 4m. Its displacement is:
+A. (1m)i+ (2m)+ (5m)K
+B. (5m)i- (4m)+ (3m)k
+C. -(5m)i+ (4m)- (3m)K
+D. -(1m)i- (2m)- (5m)K
+35.A particle goes from x = -2m, y = 3m, z = 1m to x = 3m, y = -1m, z = 4m. Magnitude of its
+displacement is:
+A. 5V2m
+B.
+C. 5m
+D. 5 x 2m
+36.The shortest distance between two points is called:
+B. Velocity
+A. Acceleration
+C. Speed
+D. Displacement
+37.Two cars are moving in opposite directions with speed v. What is the magnitude of their
+relative velocity?
+A. 0
+B. v
+c. v/2
+D. 2v
+cS
+CamScanner
+
+=== PAGE 5 ===
+38.Two cars are moving in same directions with speed v. What is the magnitude of their
+relative velocity?
+A. 0
+B. V
+c. v/2
+D. 2v
+39.A body can have constant velocity when it follows a.
+A. Elliptical path
+B. Parabolic path
+C. Circular path
+D. Rectilinearpath
+40.A man leaves his house for a cycle ride. He comes back to his house after half an hour after
+covering a distance of one km. What is his average velocity for the ride?
+A. 2 km per hour
+B. 0
+C. 2 km per hour
+D. J/z km per second
+41.A cyclist moves along a circular path of radius 70m. if he completes one round in 11s,
+calculate the total length of path
+A. 40m
+B.440m
+C. 0m
+D.11m
+42.A particle starts from center O towards A then moves along AB and stop at
+B,ifR=100mthendisplacementoftheparticleis
+A.100 m
+B. 100 V2 m
+100
+D. None
+43.A particle starts from center O towards A then moves along AB and stop at
+B, if R=100m then distance covered by the particle is
+A.50 (2 + π) m
+B. 50π m
+100
+D. None
+44.A particle moves along the straight line. The distance "x" describes in time "t" is given by
+the equation x = t3, the acceleration at t = 1 sec will be (in m/sec2) (Only for Engineering)
+A. 1
+B. 2
+C. 3
+D. 6
+cS
+CamScanner
+
+=== PAGE 6 ===
+45.If the velocity of the body changes by equal amount in equal intervals of time, the body is
+said to have:
+A. Variable acceleration
+B. Uniform velocity
+C. Uniform acceleration
+D. Negative acceleration
+46.if body moves from one point to a diametrically opposite point then the ratio of
+displacement along diameter and total distance along circle will be:
+A. 1 : T
+B. 2 : T
+C. T : 1
+D. Tt : 2
+47.Arshad is driving down 7th street. He drives 150 meter in 18 seconds. Assume he does not
+speed up or slow down. What is his speed?
+A. 0.38 m/s
+B. 8.33 m/s
+C. 126 m/s
+D. 58.33 m/s
+48. The value of ratio of displacement to distance is:
+A. Always one
+B. More than one
+C. Always less than one
+D. Equal or less than one
+49.The magnitude of displacement is
+A. Size of object A
+B. Straight line distance between initial and final position
+C. Size of object B
+D. Any distance between initial and final position
+50.If the total displacement = 15m and time = 10 seconds the average velocity is
+A. 12.5 m/s
+B. 1.5 m/s
+C. 2.5 m/s
+D. 3 m/s
+51.An object is accelerating
+A. Only when its speed changes
+B. Only when its direction changes
+C. When its speed or direction changes
+D. If its velocity is large
+52. Which of the following is the correct definition of variable velocity?
+A.Unequal distances are covered in equal intervals oftime
+B. Equal displacements are made in unequal intervals of time
+C. Unequal displacements are made in equal intervals of time
+C.Equal intervals of time
+53) Two cars travelling on straight road in opposite direction with speed 70 kmh-1 and 60 kmh-
+1, their relative velocity will be:
+A. 10 kmh-1
+B. 130 kmh-1
+C. 65 kmh-1
+D. 5 kmh-1
+CamScanner
+
+=== PAGE 7 ===
+Answer Keys
+15
+43
+16
+30
+44
+17
+31
+45
+18
+46
+33
+47
+19
+20
+34
+48
+21
+35
+49
+22
+36
+50
+23
+37
+51
+10
+24
+38
+52
+11
+25
+39
+53
+26
+12
+40
+13
+27
+41
+14
+28
+42
+

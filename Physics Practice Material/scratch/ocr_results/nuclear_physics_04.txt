@@ -1,0 +1,157 @@
+=== PAGE 1 ===
+04: Mass Defect | Binding Energy
+1. The sum of masses of constituent protons and neutrons is:
+A. Less than the mass of nucleus
+C. Equal to the mass of nucleus
+B. Greater than the mass of nucleus
+D. None of these
+2. Mass defect per nucleon is.
+A. Binding energy of nucleus
+B. Packing fraction
+C. Average energy of nucleus
+D. All of above are one and same thing
+3. The energy equivalent to the mass reduced in the formation of a nucleus is called:
+A. Nuclear energy
+C. Fusion energy
+B. Potential energy
+D. Binding energy
+4. Mass defect ofan atom refers to:
+A. Inaccurate measurement of mass of nucleons
+B. Mass annihilated to produce energy to bind the nucleus
+C. Packing fraction
+D. Difference in the number of neutrons and protons in the nucleus
+5. The amount of energy required to break the nucleus is called:
+A. Nuclear
+C. Potential energy
+B. Kinetic energy
+D. Binding energy
+6. Mass defect is given by Am which is equal to:
+A. Zmp - (A -Z)mn -mnucleus
+B. Zmp + (A -Z)mn - mnucleus
+C. Zmp + (A + Z)mn - mnucleus
+D. Zmp + (A -Z)mn + mnucleus
+7. The mass of a neutron is unified mass scale is:
+A. 0.00090 u
+C. 1.00898 u
+B. 1.00040 u
+D. 1.007275u
+8. The binding energy per nucleon is maximum for
+A. 26Fe56
+C. 45Ba141
+B. 92U235
+D. 2He4
+9. The average binding energy of a nucleon inside an atomic nucleus is about:
+A. 8eV
+C. 8J
+B. 8MeV
+D. 8ergs
+10.y-rays can cause photoelectric effect emission when their energy is:
+A.less than 0.1 MeV
+C. Equal to 0.1 MeV
+B. greater than 0.1 MeV
+D. less than 0.1 eV
+11.If M is the mass of nucleus and A is its Mass Number, then (M - A)/A is called its:
+A. binding energy
+C. mass defect
+B. Fermienergy
+D. packing fraction
+12.For an exothermic reaction the Q value (Energy of the system) is:
+A.Positive
+C. Infinite
+B. Negative
+D. Zero
+CamScanner
+
+=== PAGE 2 ===
+13.If the total binding energies of 2H, He, 29Fe and 235U nuclei are 2.22, 28.3, 492 and 1786
+MeV respectively, identify the most stable nucleus out of the following:
+A. Fe
+C. 235U
+B. 2H
+D. 2He
+14.Binding energy of a nucleus is:
+A. The amount of energy required to split a nucleus into its constituent nucleons:
+B. The energy released when nucleons of a given nucleus are fused together
+C. According to Einstein's special theory of relativity it is the energy which corresponding
+to mass defect of the nucleus
+D. All of these
+A.
+C.
+A = 56
+A= 124
+B.
+BN
+D.
+A= 96
+A = 96
+16.Anatomicnucleus hasmass:
+A. Less than the total mass of their constituent protons and neutrons
+B. Equal to the total mass of their constituent protons and neutrons
+C.Morethan the total mass oftheir constituentprotons and neutrons
+D. Sometimes more and sometimes less than the total mass of their constituent protons
+and neutrons
+17.1 amu is equal to:
+A. 1.66x10-24 kg
+C. 1.66x10-34 kg
+B. 1.66×10-19 kg
+D. 1.66x10-27 kg
+18.One jouleofenergyabsorbedperkilogramof bodyis:
+A. Rem
+C. Grey
+B. Roentgens
+D. Becquerel
+19.When the mass equal to 1 amu is converted completely into energy, then produced
+energy is:
+A.1.5×10-18J
+C. 1.5×10-14J
+B.1.5×10-10J
+D.1.5×10-12J
+20.0ne amu is equal to:
+A. 931.0 MeV
+C. 93.1 MeV
+B. 9.31 MeV
+D. 0.931 MeV
+21.0ne atomic mass unitis equal to:
+A. mass of one atom of hydrogen
+B. mass of one atom of 6C12
+C. 1/12th of the mass of one atom of 6C12
+D. 10-27 Kg
+CamScanner
+
+=== PAGE 3 ===
+22.One microgram of matter converted into energy will give
+A.90J
+C. 9x 107J
+B. 9x103J
+D. 9 x 105J
+23.1Gy is equal to:
+A. 1 Jkg
+C. 1J-1kg
+B. 1Jkg1
+D. J-1kg1
+24.When an electron-positron pair annihilates, the energy released is
+(Electron'sMass=9x10-31kg,c=3x108m/s)
+A.1.6×10-13J
+C. 0.8x10-13J
+B. 3.2×10-13 J
+D. 4.0×10-13J
+CamScanner
+
+=== PAGE 4 ===
+Answer Keys
+10
+13
+11
+12
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+

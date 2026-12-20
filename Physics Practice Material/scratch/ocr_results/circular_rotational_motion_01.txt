@@ -1,0 +1,423 @@
+=== PAGE 1 ===
+CIRCULAR MOTION
+Chapter
+PRACTICE EXERCISE
+(1)
+The rotational K.E of hoop is
+(a) Equal to its translational K.E
+(b) Half than its translational K.E
+(c) Double than its translational K.E
+(d) Four times than its translational K.E
+(2)
+ratio of the angular speed of the first car to that of the second car is
+(a) ml : m2
+(b) r:r2
+(c) 1:1
+(d) m rr :m2r2
+(3)
+The angular velocity of the minute hand of a clock is
+2元
+(a)
+rads-!
+(b)
+rads-!
+60
+24
+2元
+(c)
+rads-!
+(d)
+3600
+I-spp.
+3600
+(4)
+If a wheel turns with constant angular speed then:
+(a) Each point on its rim moves with constant velocity
+(b) Each point on its rim moves with constant acceleration
+(c) The angle through which the wheel turns in each second decreases as time goes on
+(d) The wheel turns through equal angles in equal times
+(5)
+A boy suddenly comes and sit on the circular rotating table. What will remain conscrved
+(a) Angular momentum
+(b) Linear velocity
+(c) Kinetic energy
+(d) None of these
+(6)
+A wheel rotates about an axis passing through the center and perpendicular to the plane
+with slowly increasing angular speed. Then it has
+(a) Radial velocity and radial acceleration
+(b) Tangential velocity and radial acceleration
+(c) Tangential velocity and tangential acceleration
+(d) Tangential velocity but acceleration having both comnponents
+(7)
+Ten scconds after an electric fan is turned on, the fan rotates at 300rev/min. Its average
+angular acceleration is
+(a) 30 rad/s2
+(b) 3.14rad/s
+(c) 30 rev/s?
+(8)
+(d) 500 rev/s2
+(a) Its mass is
+and its weight is
+(b) Its mass is
+and its weight is -
+(c) Its mass is m and its weight is
+(d) Its mass is m and its weight is
+(9)
+along
+(a) The radius
+(c)A line at an angle of45°to the plane of rotation (d) The axis of rotation
+(b) The tangent to the orbit
+(10)
+is always
+(a) 1800
+(c) 900
+(b) 00
+(d) 45a
+cS
+CamScanner
+
+=== PAGE 2 ===
+Chapter-5
+Circular Motion
+(11)
+An arc of length equal to the circumference of circle subtends an angle
+(a) 元 radian
+(b) 2元 radian
+(c) 元/2 radian
+(d) 4元 radian
+(12)
+A mass slides down on an inclined plane and reach the bottom with velocity v. if the
+same mass were in term of a ring which rolls down this plane, its linear spced at the
+bottom would be
+(a) v
+(b)
+(c) V2v
+(d) 2v
+(13)
+When a body is whirled in a horizontal circle by means of a string the centripetal force
+is supplied by
+(a) Mass of a body
+(b) Velocity of body
+(c) Tension in the string
+(d) Centripetal acceleration
+(14)
+What remains constant when the carth revolve around the sun
+(a) Linear momentum
+(b) Lincar K.E
+(c) Angular K.E
+(d) Angular momentum
+(15)
+A satellite is currently orbiting Earth in a circular orbit of radius R; its kinetic energy
+is Ki. If the satellite is moved and enters a new circular orbit of radius 2R, what will be
+its kinetic energy?
+(a)
+(b)
+(c) Ki
+(d) 2Kl
+(16)
+A stone is whirled in a vertical circle at the end of a string. When the stone is at the
+highest position the tension in the string is
+(a) Maximum
+(b) Zero
+(c) Equal to the weight of the stone
+(d) Less than the weight of the stone
+(17)
+The angular speed of hour's hand of mechanical watch is ---
+-- radian per hours
+(a) 元/6
+(b) 元/4
+(c) π/12
+(d) 元/8
+(18)
+t = lα for an object rotating about a fixed axis, where t is the net torque acting on it, I is
+its rotationalinertia, and a is its angular acceleration. This expression:
+(a) Follows directly from Newton's second law
+(b) Isthedefinitionofangularacceleration
+(c) Is thedefinition of rotational inertia
+(d) Is the definition oftorque
+(61)
+If a car moves with a uniform speed of 2 ms' in a circle of radius 0.4m. Its angular speed is
+(a) 4 rad. s-l
+(b) 5 rad. s-I
+(c) 1.6 rad. s-l
+(d) 2.8 ms-l
+(20)
+The mean distance from Saturn to the sun is 9 times greater than the mean distance
+from Earth to the sun. How long is a Saturn year?
+(a) 18 Earth years
+(b) 27 Earth years
+(c) 81 Earth years
+(d) 243 Earth years
+(21)
+A body moving along the circumference of a circle, completes two revolutions. If the
+radius of the circular path is R, total angular displacement covered is
+(a) n R
+(b) 2元R
+(c) Zero
+(d) 4元
+cS
+CamScanner
+
+=== PAGE 3 ===
+Circular Motion
+Chapter-5
+(22)
+mark. What should he conclude?
+(a) The lift was in constant motion upwards
+(b) The lift was in constant motion downward
+(c) The lift while in motion downwards suddenly stopped
+(d) The lift while in motion upwards suddenly stopped
+(23)
+Time taken by geostationary satellite to complete one rotation around earth is
+(b) 1 day
+(a) 1 year
+(c) 1 hour
+(d) 84 min
+(24)
+What wil be duration of day and night if earth shrinks to half the present radius
+(a) 24 hrs
+(b) 6 hrs
+(c) 12 hrs
+(d) 3 hrs
+(25)
+point on its rim moves is
+(a)
+(b)
+-3
+(c)
+(d)
+30
+180
+(26)
+In angular motion, Newton's second law of motion is
+(a) F=ma
+(b) F=△p/△t
+(c)t= lα
+(d) All of above
+(27)
+Angular speed of second's hand of a watch in rads-l is
+(a) 元
+(b)
+(c)
+(d)
+30
+180
+(28)
+The angle subtended by an arc equal to radius is
+(a) 1 rad
+(b) One degree
+(c) 1 Revolution
+(d) All
+(29)
+What is outward force acting on a mass of 10kg when rotating at one end of an inelastic
+string 10m long at speed of 1m/s?
+(a) IN
+(b) 10N
+(c) 2N
+(d) 100N
+(30)
+If we whirl a stone at the end of a string in the vertical circle, it is likely to break when
+the stone is
+(a) At the highest point
+(b) At the lowest point
+(c) At any point during motion
+(d).At the point where gravity is not acting
+(31)
+Global positioning system consists of how many satellites?
+(a) 24 Natural satellites
+(b) 24 artificial satellites
+(c) 3 synchronous satellites
+(d) Both "b" and "c"
+(32)
+The apparent weight of the man is
+(a) mg
+(b) ma - mg
+(c) mg + ma
+(d) mg -- ma
+cS
+CamScanner
+
+=== PAGE 4 ===
+Chapter-5
+Circular Motion
+A body moving in a circular path of radius r has tangential acceleration a, and
+(33)
+centripetal acceleration q.. If the body is moving at constant speed v, what are the
+magnitudes of a, anda,?
+Tangentialacceleration,at
+Centripetal acceleration,ac
+(a)
+rv?
+Ph.pt/c 8-A
+(b)
+(c)
+v2/r
+(d)
+(34)
+An object of mass of 2 kg rotates at constant speed in a horizontal circle of radius 5 m.
+The time for one complete revolution is 3 s. What is the magnitude of the resultant force
+acting on the objcct?
+4元²
+40元²
+(b)
+(a)
+100元²
+400元²
+(d)
+(c)
+(35)
+A moon of Jupiter has a nearly circular orbit of radius R and an orbit period of T.
+Which of the following expressions gives the mass of Jupiter?
+2元R
+2元'R
+(a)
+(b)
+4元'R3
+2元R3
+(d)
+(c)
+(GT-)
+GT?
+work done in onc complete revolution is
+(b) Zero
+(a) 10.3 rads-l
+(d) 0.5 rads!
+(c) 100 rads-l
+(37)
+A monkey sits on the pan of a spring scale kept in an elevator. The reading of the spring
+scale will be maximum when the elevator
+(b) Accelerates downwards
+(a) Is stationary
+(c) Cable brakes and it falls fireely towards the carth (d) Accelerates upwards
+(38)
+Which of the following is the correct vector form of centripetal force
+(b) mo"F
+(a) mor
+mo?
+(d) -mo"r
+(c)
+(39)
+A particlc is moved in a circle with a constant angular velocity. Its angular momentum is
+L. If the radius of the circle is halved keeping the angular velocity same, the angular
+momentum of the particle will become
+(b) L/2
+(a) L/4
+(d) 2L
+(c) L
+(40)
+In the solar eclipse of 1919 A.D., bending of starlight was measured to be
+(b) 1.745 minute
+(a) 1.745 degree
+(d) 1.745 radian
+(c) 1.745 seconds
+cS
+CamScanner
+
+=== PAGE 5 ===
+Chapter-5
+Circular Motion
+(41)
+An oscillating pendulum bob of mass m and weight w is supported by a string of iength
+r. What is the relationship between w and the tension T in the string at the instant when
+the string is vertical and the bob is moving with spced v?
+(a) T=W
+(b) T
+(c) T-W =m-
+(d) W-T=m-
+(42)
+The angular momentum of a rotating body changes from A, to 4A,in 4 seconds. The
+torque acting on the body is
+(a) 二A)
+(b) 4A,
+(c) 3A
+(43)
+A cable is wrapped several times around a uniform solid cylinder that can rotate about
+its axis. The cylinder has diameter 12cm and mass 50kg. The cable is pulled with a force
+9N. Assuming cable unwinds without stretching or slipping, find its acceleration
+(a) 0.3ms-2
+(b) 0.32 ms:2
+(c) 0.36ms-2
+(d) 0.4ms-2
+(44)
+The period of a circular motion is given by
+(a) T= rv
+(b) T = w 
+(c) T = 2元 0)
+(d) T = 2元/0)
+(45)
+A satellitc moves at constant spced in a circular orbit about the Earth. Which statement
+about the momentum and kinetic energy of the satellite is correct?
+Momentum
+Kinetic energy
+(a)
+Constant
+Changing
+(b)
+Constant
+Constant
+Changing
+(c)
+Changing
+(d)
+Changing
+Constant
+(46)
+A ball of steel rolls down an incline of inclination 6. Find the ratio of rotational K.E to
+linear K.E.
+(c) 2
+(a)
+(b)
+(d)
+(47) - Two rotating bodics have samc angular momentum but their moments of inertia are /t
+and 2 respectively (/, ≥ /). Which body will have higher kinetic energy of rotation?
+(a) First
+(b) Second
+(c) Both will have same kinetic energy
+(d) Not possible to predict
+cS
+CamScanner
+
+=== PAGE 6 ===
+Circular Motion
+Chapter-5
+Two particle of cqual masses arc revolving in circular paths of radius ri and r2,
+(48)
+respectively with the same speed. The ratio of their centripetal force is
+(a)
+(b)
+(c)
+(d)
+(49)
+A satellite moving round the carth constittes
+(a) An inertial frame of reference
+(b)Noninertialframe
+(c) Neither inertial nor non inertial
+(d) Both inertial and non-inertial
+(50)
+The average angular velocity is defined by the relation
+(a) n
+(b) (0)..
+A0
+(d) 0. = A0× N
+(c)
+ANSWER KEY
+26
+36
+16
+27
+28
+18
+38
+48
+19
+39
+49
+29
+40
+20
+30
+50
+CS
+CamScanner
+

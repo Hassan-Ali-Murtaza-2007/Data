@@ -1,0 +1,589 @@
+=== PAGE 1 ===
+Hydrogen Spectrum
+B. Absorb energy
+A. Emit energy
+C. neither emit nor absorb energy
+D. both emit and absorb energy
+A. Visible
+B. Infrared
+C. of X-rays
+D. Ultraviolet
+3. The prominent lines of the Balmer series lie in
+A. Visible
+B. Infrared
+C. Ultraviolet
+D. Red
+4. The radiations emitted from hydrogen filled discharge tube show.
+A. Band spectrum
+B. Line spectrum
+C. Continuous spectrum
+D. None
+5. When electron jumps from nth to the pth orbit in a hydrogen atom then the wavelength of
+the emitted radiation is given by
+1[1
+A =R-动
+B. 
+R [p2
+1[1
+1=RH-7
+D.
+p2
+RH [42
+6. Lyman series in mathematical form can be written as:
+1= RH
+[1
+1[1-
+C.
+A.
+[22
+n2
+RH [12 -
+D.
+B.
+7. In emission spectrum of hydrogen atom, Paschen series is
+B.
+A.
+(12
+(1
+D.
+42
+n2
+8.
+in this relation P = 1, 2, 3 .... and n will be:
+A. P, P+ 1, P+ 2....
+C. P, P- 1, P- 2...
+B. P+ 1, P+ 2....
+D. P- 1, P- 2....
+9. In hydrogen spectrum, which one of the following series lies in the ultraviolet region:
+A. Balmer series
+B. Bracket series
+C. Pfund series
+D. Lyman series
+1o.Which of the following is not the spectral series of hydrogen atom?
+A. Paschen series
+B. Lyman series
+C. Balmer series
+D. None of these
+11.Paschen series is obtained when the transition of the electron is terminated on:
+A. 3rd orbit
+B. 2nd orbit
+C. 1st orbit
+D. 4th orbit
+12.The series spectral lines in the ultraviolet region of the hydrogen spectrum are called:
+A. Balmer series
+B.Brackett series
+C.Paschen series
+D. Lyman series
+13.The Balmer series is obtained when an electron in hydrogen atom jumps from higher
+orbit to an orbit where n is equal to:
+A.1
+B.2
+C. 3
+D. 4
+14.The ratio of the longest and shortest wavelength of the Lyman series is approximately:
+A.4/3
+B.9/4
+C. 9/5
+D. 16/7
+
+=== PAGE 2 ===
+15.The ratio of the longest and shortest wavelength of the Balmer series is approximately:
+A.4/3
+B.9/4
+C. 9/5
+D. 16/7
+16.According to Bohr's theory, a line in the Balmer series arises when the electron jumps
+from any of the higher orbits to the orbit with quantum number:
+A. 1
+B. 2
+C.3
+D. 4
+17.Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines
+emitted is called:
+A. Lyman
+B. Blamer
+C. Paschen
+D. Brackett
+18. Which of the following transitions in hydrogen atom emits the photon of highest
+frequency:
+A.n = 1 to n= 3
+B. n = 2 to n = 1
+C. n = 2 to n = 8
+D.n=6ton=2
+19.The shortest wavelength of Lyman series is (RH = Rydberg Constant):
+A. RH
+C. 3RH
+B. 1/RH
+D. 5/RH
+20.The shortest wavelength of Balmer series is (RH = Rydberg Constant):
+4/RH
+3RH
+5/RH
+21.The longest wavelength observed in Balmer series is:
+A.36/5R
+C. 36/11R
+B.36/7R
+D.36/13R
+22.The longest wavelength observed in Paschen series is:
+A 144/7R
+C 36/11R
+B 36/7R
+D 36/13R
+23.if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the
+emitted radiation has wavelength (R is the Rydberg's constant)
+A.
+36
+B. SR
+5R
+D.
+5R
+24.when an electron jumps from higher orbit to lower orbit it emits photon of energy equal
+to.
+A. Difference of the energies in the two orbits.
+B. Sum of the energies in the two orbits.
+C. The energy of the higher orbit
+D. None of these
+25.The shortest possible wavelength is associated with:
+A. Lyman Series
+C. Paschen Series
+B. Balmer Series
+D. Brackett Series
+26.Radiation with wavelength longer than red light is called:
+A.Ultravioletradiation
+B. Gamma radiation
+C. Infra-red radiation
+D.Visible radiation
+
+=== PAGE 3 ===
+excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+emitted by hydrogen atoms according to Bohr's theory will be
+A. Four
+B. Two
+C. Three
+D. One
+excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+emitted by hydrogen atoms according to Bohr's theory will be
+A. Four
+B. Two
+C. Three
+D. One
+excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+A. Four
+B. Two
+C. Three
+D. Six
+30.Bracket series is obtained when all transitions of electron terminate on
+A. 4th orbit
+B. 5th orbit
+C. 3rd orbit
+D. 2nd orbit
+31.In an electronic transition, hydrogen atom cannot emit
+A. y-rays
+B. Infrared radiation
+C. Visible light
+D. Ultraviolet rays
+32.Which is an example of continuous spectra?
+A. Black body radiation
+B. Molecular spectra
+C. Atomic spectra
+D. None of these
+33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+A. A higher orbit to the first orbit
+B. A higher orbit to the second orbit
+C. The first orbit to a higher orbit
+D. The second orbit to a higher orbit
+34.Which of the following is true?
+A. Lyman series is a continuous spectrum
+B. Paschen series is a line spectrum in the infra-red
+C. Ballmer series is a line spectrum in the ultraviolet
+D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+35.Photon of highest frequency will be absorbed when transition takes place from
+A. 1st to 5th orbit
+B. 2nd to 5th orbit
+C. 3rd to 5th orbit
+D. 4th to 5th orbit
+36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+A. R
+B. r2
+D.
+R2
+37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+then number of lines observed in emission spectrum will be
+A. 6
+B. 4
+C. 3
+D. 2
+38.The energy required to move an electron from ground state to higher energy state is
+called:
+B.lonization Energy
+A.Excitation Potential
+C.Electron Affinity
+D. Excitation Potential Energy
+39.The first excitation energy of H-atom will be:
+A. 10.2 eV
+B. 3.4 eV
+C. 137.0 eV
+D. 9.4 eV
+
+=== PAGE 4 ===
+the natural atom is:
+A. Excitation potential
+B. lonization energy
+C. Threshold energy
+D. Potential energy
+A. Excitation potential
+B. Ionization potential
+C. Critical potential
+D. Absolute potential
+A. 13.6 V
+B. 136.0 V
+C.3.4 V
+D. none of them
+43.With increasing quantum number the energy difference between adjacent levels in
+atoms
+A. Decreases
+B. Increases
+C. Decreases for low Z and increase for high Z atoms
+D. Remains constant
+44.Four lowest energy levels of H atoms are shown in the figure. The number of possible
+emission lines would be
+n=4
+n=3
+n=2
+n=1
+A. 3
+B. 4
+C. 5
+D. 6
+45.Certain hydrogen atoms are being excited to the stationary state designated by the
+principal quantum number n = 4. The number of maximum spectral lines observed will
+be:
+A. 2
+c. 3
+B. 4
+D. 6
+46.The relation for Pfund series is given as:
+A.
+RH
+C.
+RH
+22
+n2
+RH
+B.
+D.
+=RH
+42
+n2
+47.Photon of highest frequency emitted in Lyman series is given as:
+A.
+C. f= RHC
+RH
+D. f=:
+RH
+B.
+RHC
+48.To find longest wavelength radiation in Balmer series, the value of ni used is:
+A. 2
+c. 4
+B. 3
+D. 80
+49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+hydrogen spectrum is:
+A. 27:5
+c. 4:1
+B. 5:27
+D. 1:4
+50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+series is:
+A.6563A
+B.6563nm
+C. 6563 micro meter
+D.6563 fermi
+
+=== PAGE 5 ===
+ 5'1. The electron in the hydrogen atom makes a transition from n = 2 energy state to the
+ground state n = 1. The wavelength of emitted photon is:
+3R
+C.
+A.
+3R
+D.
+B.
+52.Photon of highest frequency will be absorbed when transition takes place from:
+A. 1st to 6th orbit
+C. 3rd to 5th orbit
+B. 5th to 1st orbit
+D. 4th to 5th orbit
+53.Which of the following is true for number of spectral lines in going from Lyman series to
+P-fund series?
+A. Increases
+C. Unchanged
+B. Decreases
+D.May decreases orincreases
+54.Number of spectral lines in hydrogen atom is:
+A.3
+C. 15
+B. 6
+D. Infinite
+55.The maximum wavelength of Lyman series is .
+C-R1-
+A.
+C.
+3R
+B.
+D.
+R2
+RC
+56.An atom is excited to an energy level E1 from its ground state energy level Eo. The
+wavelength oftheradiation emitted is:
+Eo-E1
+Ei_ Eo
+A.
+B.
+hc
+hchc
+E1-Eo
+D.
+hc
+E1-Eo
+57.For the hydrogen atom the transition n = 2 -→ n = 3 represents:
+A.anemissionlineofthePaschenseries
+B.anabsorptionlineofthePaschenseries
+C. an emission line of the Balmer series
+D. an absorption line of the Balmer series
+58. Which of the transitions in hydrogen atom emits a photon of lowest frequency?
+(n = quantum number):
+A.n=2ton=1
+C. n=3ton=1
+B. n= 4 to n = 3
+D. n=4ton=2
+59.The line spectrum of hydrogen atom contains the spectral lines in the region of:
+A. Ultraviolet
+C. Visible
+B. Infrared
+D. All of these
+6o.Rutherford concluded that the nucleus which is the central part of the atom is:
+A.Positively charged
+B. Negatively charged
+C. Electrically neutral
+D. None of these
+61.Radiation with wavelength shorter than violet light is called:
+A. Infra-red radiation
+B. X-rays
+C.Radar waves
+D.Ultraviolet radiation
+62.During the transition of electron of hydrogen atom from higher orbit to a third orbit, a
+photon of:
+A.Paschenseriesisemitted
+C. Balmer series is emitted
+B. Lyman series is emitted
+D.Brackett seriesisemitted
+
+=== PAGE 6 ===
+63.An electron jumps from the 4th orbit to the 2nd orbit of hydrogen atom. Given the
+Rydberg's constant R = 103 cm-1. The frequency in Hz of the emitted radiation will be:
+二× 105
+× 1013
+A.
+C.
+16
+× 1013
+B.
+D.
+16
+16
+64.The following fig indicates the energy levels of a certain atom. When electron moves
+from 2 E level to E a photon of wavelength  is emitted. The wavelength of photon
+produced during its transition from level 4E/3 to level E is.
+2E
+4/3E
+A.
+B.
+C.
+D. 3入
+65.An atom X excited to an energy state E2 from the ground state E. by collision with an
+atom, which of thefollowing statements is correct
+(l) The electron in X lose energy just after collision
+(Il) The excited atom X emits a photon given by hf=Eo - E2
+(lll) The colliding atom lost energy to excite X
+A. All are correct
+B. II and III
+C. I and III
+D. III only
+66.The energy levels of the hydrogen spectrum are shown in figure. There are some
+transitions A, B, C, D and E. Transition A, B and C respectively represent:
+n =00
+-0.00 eV
+n=6
+-0.36 eV
+n=5
+-0.54 eV
+n=4-
+-0.85 eV
+n=3.
+-1.51 ev
+n=2
+-3.39 ev
+-13.5 eV
+A. Series limit of Lyman series, third spectral line of Balmer series and second spectral line of
+Paschen series
+B. Ionization potential of hydrogen, second spectral line of Balmer series and third spectral
+line of Paschen series
+C. First member of Lyman series, third spectral line of Balmer series and the second spectral
+line of Paschen series
+D. Series limit of Lyman series, second spectral line of Balmer series and the third spectral line
+ofPaschen series
+
+=== PAGE 7 ===
+ 67.Figure shows the energy levels P, Q, R, S and G of an atom where G is the ground state. A
+red line in the emission spectrum of the atom can be obtained by an energy level change
+from Q to S. A blue line can be obtained by following energy level change:
+A. RtoS
+C. RtoG
+B. Qto R
+D. P to Q
+68.Bracket series is obtained when all the transition of electron terminate at:
+A. First Orbit
+C. Second Orbit
+B. Third Orbit
+D. Fourth Orbit
+69. A stream of electrons accelerated from rest through a potential difference of 12.75 V is
+bombarded on monoatomic hydrogen gas. In the emission spectrum one cannot observe any
+line of:
+A. Lyman series
+B. Balmer series
+C. Paschen series
+D.Pfund series
+70. When the electron in the hydrogen atom jumps from 2nd orbit to 1st orbit, the wavelength of
+emitted radiation is 2. When an electron jumps from 3rd orbit to 1st orbit, the wavelength of
+emittedradiationis:
+251
+A. 入
+B.
+C.
+D.
+27
+25
+71. The diagram shown represent energy levels of a certain atom. when electron moves from '4E'
+energy level to 'E' energy level a photon of wavelength '2'is emitted. what will be wavelength of
+4E
+B.
+C.
+D.
+72.which of the following has longest wavelength?
+A. X-rays
+B. Visible radiations
+C. Ultraviolet light
+D.Infrared radiations
+73. When an electron drops from any higher orbit i.e., n ≥ 3 to the second orbit n = 2, the spectral
+lines produced fall in the region:
+A. visible
+B. Ultraviolet
+C. Infrared
+D. X-rays
+
+=== PAGE 8 ===
+74.The shortest wavelength ofradiation in Paschen series is:
+A. RH/9
+B. 9/RH
+C. RH
+D. 9 +RH
+75. which of the following correctly represents the lowest state and all the possible excited state for
+Brackett series of the hydrogen atom?
+A. n=1,n=2to oo
+B. n = 3, n = 4 to oo
+C. n = 2, n = 3 to 00
+D. n = 4, n = 5 to 0o
+76. An electron in hydrogen atom jumps from 5th orbit to 1st orbit. The wavelength of emitted
+radiation is:
+25
+25
+RH
+B.
+5RH
+25
+25
+C.
+24RH
+7RH
+77.The Lyman transition involve:
+A. Largest changes of potential energy
+B. Smallest changes of total energy
+C. Smallest changes of potential energy
+D. Largest changes of total energy
+and Paschen.Whichofthefollowing iscorrect?
+A. Paschen series is in visible region
+B.Brackettseriesisininfraredregion
+C. Pfund series is in ultraviolet region
+D. Balmer series is in x-ray region
+
+=== PAGE 9 ===
+Answer Keys
+43
+15
+57
+71
+44
+58
+72
+16
+30
+45
+59
+17
+31
+73
+46
+60
+18
+32
+74
+19
+75
+47
+61
+34
+20
+48
+62
+76
+35
+49
+21
+63
+22
+36
+50
+64
+78
+23
+37
+51
+65
+52
+66
+24
+38
+10
+25
+39
+53
+67
+11
+12
+26
+40
+54
+68
+55
+13
+27
+41
+69
+56
+14
+28
+42
+70
+

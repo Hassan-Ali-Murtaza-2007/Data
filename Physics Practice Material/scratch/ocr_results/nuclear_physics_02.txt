@@ -1,0 +1,501 @@
+=== PAGE 1 ===
+02: Radioactive Emissions
+1. The phenomenon of radioactivity is associated with
+A. Fission of nuclei
+B. Emission of spectral lines
+C. Disintegration of nuclei
+D. Spontaneous disintegration of nucleolus of atoms
+A.Beta Particles
+C. Alpha Particles
+B. Gamma Particles
+D. X Rays
+A. the same mass number but a greater atomic number
+B. the same mass number but a smaller atomic number
+C. a smaller mass number but the same atomic number
+D. a greater mass number but the same atomic number
+E. None of the above
+4. The reaction 85At218 -> 83Bi214 is an example of what type of radioactive decay?
+A. alpha
+D. electron capture
+B. β-
+E. gamma
+C. β+
+5. Emission of y - rays from radioactive element result into:
+A. Increase of charge number 1
+C. Decrease of mass number by 1
+B. No change in the charge number
+D. Decrease charge number by 1
+6. When a helium atom loses an electron, it becomes:
+A. An alpha particle
+C. Proton
+B. A positive helium ion
+D. A negative helium ion
+7. Which of the reaction equations shows the emission of alpha particles?
+A. zXA - Z+1YA + 2He
+C. zXA → z-1YA-4 + 2He
+B. zXA -→ z-2YA-4 + He
+D. zXA -→ z-2YA-1 + He
+8. A radioactive element zxA emits an α particle and changes to:
+A. z+2Y
+C.
+A-Y
+B. z-Y
+D.
+9. An α-particle can produce fluorescence in
+A.ZnS
+C. Sodium iodide
+B. Barium platinocyanide
+D. All ofabove
+10.U32° nucleus emits two α - particle and two β - particles and transform into a thorium
+nucleus. Which of the following is the mass number and atomic number of the thorium
+nucleus so produced?
+A.230,90
+C. 234, 90
+B. 230,88
+D. 234,88
+11.In which radioactive disintegration neutron dissociates into proton and electron?
+A. α-emission
+C. -emission
+B. β-emission
+D. None of these
+12.Beta ray emitted by a radioactive substance is:
+A.Anelectron which was existing outside thenucleus
+B.An electron emitted bythenucleus as aresult of thedecay of neutron inside the nucleus
+C.An electron which was existing inside the nucleus
+D. A pulse of electromagnetic wave
+CamScanner
+
+=== PAGE 2 ===
+13.When a radioactive nucleus emits a gamma radiation than the mass number of atom
+A.Remainsame
+C. Decreased by a factor 1
+B. Increased by a factor 2
+D. Increased by a factor 1
+14.Nuclide 9ox225 decays to nuclide Y with the emission of two α-particles and one β-
+particle. What is the composition of Y?
+A. 89Y221
+C. 87Y217
+B. 85Y217
+D. 86Y216
+15.A naturally occurring radioactive element decays two alpha particles. Which one of the
+following represents the status of daughter element with respect to mass number A and
+charge number 2?
+A. Z decreases by 4 and A decreases by 2
+B. Z decreases by 4 and A decreases by 8
+C. Z decreases by 2 and A decreases by 4
+D. Z decreases by 8 and A decreases by 4
+16.α, β and y-rays from a radioactive source are passed through 0.5 mm thick aluminum
+sheet. The transmitted radiations consist of:
+A. α,βand y-rays
+C. -rays only
+B. β and y-rays
+D. α-rays only
+17.Radioactivity is a
+(1I) Chemical property
+()spontaneousactivity
+(lll) Self disintegration property
+Which of the above statement is/are correct?
+A. I&II
+C. III&I
+B. II & III
+D. I, II & III
+18.According to the equation x -→ Y + 3α particles, what are the atomic and mass numbers
+of'y'?
+A. Z- 6,A-12
+C. Z-2,A-4
+B. Z+ 1,A
+D. Z + 3,A
+19.A certain radioactive nuclide of mass number 'x' decay by β - emission and α - emission
+to a second nuclide of mass number 't', which of the following correctly relates 'x' and 't'?
+A. x=t-4
+C. x=t+4
+B. X+3=t
+D. x-1=t
+20.In a given reaction XA → Y+1 → BA-4 → BA-4
+Radioactive radiations are emitted in the sequence.
+A. ,β,α
+C. Y,α,β
+D. α,Y,β
+B. β,α,
+21.In the nuclear decay
+z-AY
+Theparticleemitted in the sequence are
+C. ,β,α
+A. α,β,
+B. β,α,Y
+D. β,,α
+22. Which of the following is in the increasing order for penetrating power?
+A. ,β,α
+C. C. β,α,Y
+D. D. α,β,Y
+B.
+Y,α,β
+CamScanner
+
+=== PAGE 3 ===
+23.β particle ionizes an atom:
+A. Due to electrostatic force of attraction
+B. Due to electrostatic force of repulsion
+C. Due to direct collision
+D. Due to gravitational force
+24.β particle has penetration power:
+A. 100 times more than that of an α particle
+B. 100 times less than that of an α particle
+C. 1000 times less than that of an α particle
+D. 10 times more than that of an α particle
+25. The penetrating power of β-particles is
+A. Less than α-particles
+C. Equal to α particles
+B. Greater than α-particles
+D. None of these
+26.Gamma-rays are
+A. Electromagnetic waves
+C. Having high penetrating power
+B. High energy photons
+D. All of the above
+27.The ionization produces by beta particles are compared to alpha particle is:
+A. Very large
+C. Small
+B. Large
+D. None
+28. When the alpha particle passes through a gas, it produces:
+A.Photoelectric effect
+C. X-rays
+B. lonization
+D. None
+29.Gamma rays lose energy as they penetrate materials by the process of:
+A. Compton effect
+C. Pair-production
+B. Photoelectric effect
+D. All
+30.α-radiations are used for the treatment of skin of patient due to:
+A. Highly ionizing power
+C. Positively charged particles
+B. Low penetration power
+D. Helium nuclei
+31.Among the three types of radioactive radiation, which have strongest penetration
+power?
+A. Alpha
+C. Gamma
+B. Beta
+D.α,βandhave samepenetration
+32.A radioactive nuclide decays by emitting an α - Particle and a y -ray photon, the change
+in the nucleon number will be:
+A. -4
+C. -2
+B. -2
+D. -3
+33.lonizing capability of gamma rays is:
+A.Equal to alphaand betaparticle
+B. Less than both alpha and beta particle
+C. Less than alpha but greater than beta particles
+D. Less than beta but greater than alpha particles
+34.Two radioactive samples, S1 and Sz have half live 3 hours and 7 hours respectively. If they
+have the same activity at certain instant t, what is the ratio of the number of atoms of Si
+to S2 at instant t?
+A. 9:49
+C. 3:7
+B. 49:9
+D. 7:3
+cS
+CamScanner
+
+=== PAGE 4 ===
+35.A nucleus nXm emits one α and one β-particles. The resulting nucleus is
+A. n-4Zm-4
+C. nXm-4
+B. n-2Ym-4
+D. n-1Zm-4
+four β - particles are emitted, what is the atomic number 'Z' and mass number 'A' of the
+stable isotopes:
+A. Z = 70,A= 220
+C. Z= 78, A = 212
+B. Z =82,A= 212
+D. Z= 82, A= 208
+37.In alpha decay, the ratio of decrease in proton number to the decrease in neutron
+numberis:
+A. 2: 1
+C. 1:2
+B. 1:1
+D. 4:1
+38.Thorium is transformed after the emission of β - particles into:
+A. Bismuth
+C. Protactinium
+B. Polonium
+D. Palladium
+39.A nucleus with Z = 92 emits the following in a sequence:
+α,β-,β-,α,α,α,α,α,β-,β-,α,β+,β+,α
+The Z of the resulting nucleus is
+A. 74
+C. 76
+B. 78
+D. 82
+40.In the given nuclear reaction, A, B, C, D, E represents
+92U238-
+→ BThA-
++ Pac-
+→ 92U234
+A. A = 234, B=90, C=234, D=93, E=α
+B. A = 238, B=93, C=234, D=91, E=β
+C. A = 234, B=90, C=238, D=94, E=α
+D. A= 234, B=90, C=234, D=91, E=β
+41.The correct order of ionizing capacity of a, β and y-rays is
+A. α>>β
+C. α>β>
+B. α<β<
+D. α>β>
+42.A radioactive nucleus 92X235 decays to 91Y231. Which of the following particles are
+emitted?
+A. Two deuterons and one positron
+B. One alpha and one electron
+C. One alpha and one proton
+D. One proton and four neutrons
+43.Innuclearreactions,wehavetheconservationof
+A. Mass only
+C. Momentum only
+B. Energy only
+D. Mass, energy and momentum
+44.A neutron during β decay changes to
+A.oneP,onev,onee-
+C. one P,onee-,onev
+B. oneet,onee-onev
+D. All of the above
+45.A nucleus of atomic mass A and atomic number Z emits 'β' particles. The atomic mass
+and atomic number of the resulting nucleus are
+A. A,Z+1
+C. A-4,Z-2
+B. A+1,Z
+D. A,Z
+CamScanner
+
+=== PAGE 5 ===
+A. 225Ra88
+C. 225Rn86
+B. 234Pa88
+D. 229Th90
+deviation of α?
+Eloctrlc Fleld
+A. α is a lighter particle
+B. α is a heavier particle
+C. α is a very fast-moving particle
+D. None of these
+eadBox
+48.Emission of radiation from radioactive substance is:
+A. Dependent on both temperature and pressure
+B. Independent of both temperature and pressure
+C. Independent of temperature but dependent on pressure
+D. Independent of pressure but dependent on temperature
+49.A uranium isotope 232U undergoes one α - decay and one -iβ decay. What is the atomic
+number of the final product?
+A.90
+C. 91
+B. 89
+D. 88
+50.In the nuclear reaction, 7N14 + 2He4 → :017 +
+,themissingparticleis:
+A. Proton
+C. Electron
+B. α- Particle
+D. Positron
+E. Neutron
+51.3gsr decays to 3gy by
+A. Emission of α-particles
+B. Emission of β-particles
+C. Emission of 1 α and 2 β-particles
+D. Absorption ofelectrons
+52.In the following nuclear reaction, how many α and β particles are emitted?
+20z4z8  58zx26
+A. 3 α-particles and 2 β-particles
+B. 7 α-particles and 4 β-particles
+C. 6 α-particles and 2 β-particles
+D. 4 α-particles and 2 β-particles
+53.The nuclei of which one of the following pairs of nuclei are isotones?
+A. 34Se74, 31Ga71
+C. 42Mo92, 40Zr92
+B. 20Ca40, 16S32
+D. 38Sr84, 38Sr86
+CamScanner
+
+=== PAGE 6 ===
+A. 6 α, 3β
+C. 4 α, 3β
+B. 3 α, 4 β
+D. 3 α,6β
+55.Which of the following cannot be emitted by radioactive substance during their decay?
+A.Electrons
+C. Neutrinos
+B. Protons
+D.Helium nuclei
+56.Specify the parent, daughter nuclei and emitted particle in given reaction:
+146=n
+144=n
+2=n
+92=P
+90=P
+2=P
+Parent
+Daughter
+Emitted
+Nucleus
+Nucleus
+Particle
+A.
+Thorium
+Uranium
+Neutron
+B.
+Uranium
+Thorium
+Neutron
+Thorium
+Uranium
+Alpha
+D. Uranium
+Thorium
+Alpha
+57.The decay of a nucleus is accompanied by the emission of two β - particles and
+α - radiation. What effect (if any) does this decay have on the proton number and the
+nucleon number of the nucleus.
+Proton
+Nucleon
+Number
+Number
+A. Increases
+Decreases
+B. Decreases
+Increases
+C. Unchanged
+Decreases
+D. Decreases
+Unchanged
+58.Radon - 220 is radioactive and decays to Polonium 216 with the emission of an α -
+How many neutrons are in the radon and polonium nuclei?
+Rn
+Po
+A.86
+84
+B.134
+132
+C. 220
+212
+D.220
+216
+59.A beta particle is a fast-moving electron. During a β - decay how the atomic number and
+mass number ofa nucleus change?
+Atomic
+Mass
+Number
+Number
+A.
+Remainsthesame
+Increases by one
+Increases by one
+B.
+Remainsthesame
+C.
+Increases by one
+Decreases by two
+Decreases bytwo
+D.
+Decreases byfour
+cS
+CamScanner
+
+=== PAGE 7 ===
+daughternucleus?
+Mass number
+Atomic number
+224
+A.
+86
+B.
+220
+80
+C.
+222
+86
+D.
+226
+87
+nucleus of radon. How many α and β particles are emitted?
+α- Particle
+β - Particles
+A.1
+B. 2
+c. 1
+D. 2
+62.Emission of alpha decay from a radioactive substance cause:
+A. Decrease in 'z' by 4 and decrease in 'A' by 2
+B. Decrease in'Z' by 1 and 'A'remains same
+C. Decrease 'A' by 1 and'Z'remains same
+D. Decrease in'A'by 4 and decrease in'Z'by 2
+63.Which of the following effect is observed due to emission of β during the phenomenon of
+radioactivity?
+A. A increases by 1 and Z remains same
+C. Zincreases by 1andAremains same
+B. Z decreases by 1 and A remains same
+D. A decrease by 1 and Z remains same
+64.A radioactive isotope W decay to X which decay to Y and Y decays to Z as represented by
+the figure below.
+What is the change in the atomic number from W to z?
+A. Increases by 3
+B. Decreases by 3
+C. Increases by 5
+D. Decreases by 5
+CamScanner
+
+=== PAGE 8 ===
+Answer Keys
+10
+11
+12
+14
+15
+16
+13
+17
+19
+20
+21
+22
+23
+24
+25
+26
+28
+29
+30
+35
+36
+31
+32
+33
+34
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+54
+53
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+

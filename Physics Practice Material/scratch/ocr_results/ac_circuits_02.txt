@@ -1,0 +1,105 @@
+=== PAGE 1 ===
+02.RL& RC Circuits
+1.
+An A.C. series circuit contain 42 resistance and 3inductive reactance. The impedance of
+the circuit is
+A. 12
+B. 5 2
+D.
+C. 72
+2.
+A resistor R and capacitor C are connected in series across an AC source of rms voltage 5
+V.If the rms voltage across Cis 3V then that across R is:
+A. 1 V
+B. 2 V
+C. 3 V
+D. 4 V
+3.
+The same alternating current is flowing in two circuits A and B. A contains only capacitor,
+B contains only inductor. If the frequency of the supply is increased in both, the current
+A. Increases in both
+B.Decreasesinboth
+C.IncreasesinAdecreasesinB
+D. Decreases in A increases in B
+4.
+The impedance of a series circuit containing inductance L and resistance R is given by:
+A. LR
+B. L/R
+C. VR2 + w2L2
+D. V02R2 + L2
+5.
+In the L-C parallel circuit, the capacitor draws a:
+A. Main current
+B. Lagging current
+C. Leading current
+D. Zero current
+6.
+In the given LR circuit, the source has angular frequency w. The power factor of the
+circuit is
+L-RR-
+A.
+B.
+VR2+ w2L2
+D. R + wL
+For an R-C series circuit, current leads the voltage by a phase angle:
+A. θ = tan-1(wcR)
+B.  = tan-1(wc/R)
+C.  = tan-1(R/wc)
+D. 0 = tan-1(1/wcR)
+8.
+A wire of resistance R is coiled inductively so that its inductance is L. The impedance of
+the coil at a frequency of fis
+A. (R + 2πfL)1/2
+B.R+ 1/2元fL
+C. (R2 + f2L2)1/2
+D. (R2 + 42f2L2)1/2
+9.
+A circuit has an inductance of 10 mH and a resistance of 10 2. It is connected to a DC
+source of emf 1oo V.the value of steady current is:
+A. 0
+B. 0.1 A
+C. 10 A
+D. 104 A
+10.
+When a pure inductor ofinductance L, and a pure capacitor of capacitance C are
+connected in parallel to a sinusoidal potential difference V, the potential difference
+across both L & C will be
+A. Same
+B. Different
+C. At L will be more than at C
+D.At Lwill beless thanat C
+11.
+In an AC circuit, a resistance R is connected in series with an inductance L. If the phase
+angle between voltage and current be 45o, the value of inductive reactance will be:
+A. R
+B, R
+C. R
+D. Cannot be found with the given data
+cS
+CamScanner
+
+=== PAGE 2 ===
+12.
+An alternating voltage V = 200v2 sin 100 t, where V is in volt and t seconds, is
+connected to a series combinationof1 μF capacitor and 1o k2 resistor through an Ac
+ammeter, thereading oftheammeterwillbe:
+A. 2mA
+B.10V2mA
+C. 2 mA
+D.20mA
+13.
+The inductive reactance of a choke coil of - mHenry in an AC circuit of 50 Hz, will be
+4元
+A.0.025 ohm
+B.0.25ohm
+C. 2.5 ohm
+D. 2.5 ohm
+CamScanner
+
+=== PAGE 3 ===
+Answer Key's
+10
+11
+12
+13
+

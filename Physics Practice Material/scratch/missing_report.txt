@@ -1,0 +1,3227 @@
+=== atomic-physics_1 ===
+Parsed 68 / 74 questions
+Missing: [2, 4, 12, 25, 39, 57]
+  Q2: image is atomic_physics_01_page1.png to atomic_physics_01_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      Bohr's Theory & Results
+      1. The angular momentum of electron in nth orbit is given by
+      A. h/2n
+      B. n²h/2π
+      C. nh/2
+      D. nh
+      A. 2nr = +
+      nh
+      B.mvr =
+      nh
+      D.mvr =
+      nh
+      3. To explain his theory, Bohr used the concept of
+      A.Conservation of energy
+      B. Conservation of quantum frequency
+      C. Conservation of linear momentum
+      D. Conservation of angular momentum
+      second orbit is:
+      A.0.5
+      B.2
+      C.1
+      D.none of them
+      5. Bohr's atomic model:
+      A. Assumes that electrons have wave properties
+      B. Assumes only certain values of angular momenta to be possible for orbital electrons
+      C. Has an origin from the theory of relativity
+      D. Assumes that an electron in an atom can never radiate.
+      6. The difference in angular momentum associated with the electron in the two successive
+      orbits ofhydrogen atom is
+      A.
+      B. h
+      C.
+      D. (n - 1)
+      7. The orbital speed of the electron in the nth orbit is:
+      2元
+      A.Vn
+      nh
+      B. Vn = 2nmrn
+      2mrn
+      nh
+      C. Vn :
+      nh
+      Tmrn
+      D.Vn= 23m/s
+      8. The Rydberg constant'R' in per meter is
+      A.1.0274x107
+      B.1.04274x107
+      C. 1.0674 x 107
+      D. 1.0974 x 107
+      9. SI unit of Rydberg constant is:
+      A. m-2
+      B. m-s
+      C. m-1
+      D. ms-1
+      10.According to Bohr's atomic model, the energy is radiated in the form of a photon by an
+      atom,whenever:
+      A.One ofitselectrons jumpsfrom ahigherenergy orbittolower energyorbit
+      B. One ofits electrons speed up in its orbit
+      C. One of its electrons speed down in its orbit
+      D. One of its electrons jumps from a lower energy to a higher energy orbit
+      11.Which of the following statements about the Bohr model of the hydrogen atom is false
+      A. Acceleration of electron in n=2 orbit is less than that in n=1 orbit
+      B. Angular momentum of electron in n=2 orbit is more than that in n=1 orbit
+      C.Kinetic energy ofelectron in n=2 orbit is less than thatin n=1orbit
+      D. Potential energy of electron in n=2 orbit is less than that in n=1 orbit
+      cS
+      CamScanner
+  Q4: image is atomic_physics_01_page1.png to atomic_physics_01_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      Bohr's Theory & Results
+      1. The angular momentum of electron in nth orbit is given by
+      A. h/2n
+      B. n²h/2π
+      C. nh/2
+      D. nh
+      A. 2nr = +
+      nh
+      B.mvr =
+      nh
+      D.mvr =
+      nh
+      3. To explain his theory, Bohr used the concept of
+      A.Conservation of energy
+      B. Conservation of quantum frequency
+      C. Conservation of linear momentum
+      D. Conservation of angular momentum
+      second orbit is:
+      A.0.5
+      B.2
+      C.1
+      D.none of them
+      5. Bohr's atomic model:
+      A. Assumes that electrons have wave properties
+      B. Assumes only certain values of angular momenta to be possible for orbital electrons
+      C. Has an origin from the theory of relativity
+      D. Assumes that an electron in an atom can never radiate.
+      6. The difference in angular momentum associated with the electron in the two successive
+      orbits ofhydrogen atom is
+      A.
+      B. h
+      C.
+      D. (n - 1)
+      7. The orbital speed of the electron in the nth orbit is:
+      2元
+      A.Vn
+      nh
+      B. Vn = 2nmrn
+      2mrn
+      nh
+      C. Vn :
+      nh
+      Tmrn
+      D.Vn= 23m/s
+      8. The Rydberg constant'R' in per meter is
+      A.1.0274x107
+      B.1.04274x107
+      C. 1.0674 x 107
+      D. 1.0974 x 107
+      9. SI unit of Rydberg constant is:
+      A. m-2
+      B. m-s
+      C. m-1
+      D. ms-1
+      10.According to Bohr's atomic model, the energy is radiated in the form of a photon by an
+      atom,whenever:
+      A.One ofitselectrons jumpsfrom ahigherenergy orbittolower energyorbit
+      B. One ofits electrons speed up in its orbit
+      C. One of its electrons speed down in its orbit
+      D. One of its electrons jumps from a lower energy to a higher energy orbit
+      11.Which of the following statements about the Bohr model of the hydrogen atom is false
+      A. Acceleration of electron in n=2 orbit is less than that in n=1 orbit
+      B. Angular momentum of electron in n=2 orbit is more than that in n=1 orbit
+      C.Kinetic energy ofelectron in n=2 orbit is less than thatin n=1orbit
+      D. Potential energy of electron in n=2 orbit is less than that in n=1 orbit
+      cS
+      CamScanner
+  Q12: image is atomic_physics_01_page1.png to atomic_physics_01_page2.png
+  Raw lines around it:
+    --- Page 1 ---
+      Bohr's Theory & Results
+      1. The angular momentum of electron in nth orbit is given by
+      A. h/2n
+      B. n²h/2π
+      C. nh/2
+      D. nh
+      A. 2nr = +
+      nh
+      B.mvr =
+      nh
+      D.mvr =
+      nh
+      3. To explain his theory, Bohr used the concept of
+      A.Conservation of energy
+      B. Conservation of quantum frequency
+      C. Conservation of linear momentum
+      D. Conservation of angular momentum
+      second orbit is:
+      A.0.5
+      B.2
+      C.1
+      D.none of them
+      5. Bohr's atomic model:
+      A. Assumes that electrons have wave properties
+      B. Assumes only certain values of angular momenta to be possible for orbital electrons
+      C. Has an origin from the theory of relativity
+      D. Assumes that an electron in an atom can never radiate.
+      6. The difference in angular momentum associated with the electron in the two successive
+      orbits ofhydrogen atom is
+      A.
+      B. h
+      C.
+      D. (n - 1)
+      7. The orbital speed of the electron in the nth orbit is:
+      2元
+      A.Vn
+      nh
+      B. Vn = 2nmrn
+      2mrn
+      nh
+      C. Vn :
+      nh
+      Tmrn
+      D.Vn= 23m/s
+      8. The Rydberg constant'R' in per meter is
+      A.1.0274x107
+      B.1.04274x107
+      C. 1.0674 x 107
+      D. 1.0974 x 107
+      9. SI unit of Rydberg constant is:
+      A. m-2
+      B. m-s
+      C. m-1
+      D. ms-1
+      10.According to Bohr's atomic model, the energy is radiated in the form of a photon by an
+      atom,whenever:
+      A.One ofitselectrons jumpsfrom ahigherenergy orbittolower energyorbit
+      B. One ofits electrons speed up in its orbit
+      C. One of its electrons speed down in its orbit
+      D. One of its electrons jumps from a lower energy to a higher energy orbit
+      11.Which of the following statements about the Bohr model of the hydrogen atom is false
+      A. Acceleration of electron in n=2 orbit is less than that in n=1 orbit
+      B. Angular momentum of electron in n=2 orbit is more than that in n=1 orbit
+      C.Kinetic energy ofelectron in n=2 orbit is less than thatin n=1orbit
+      D. Potential energy of electron in n=2 orbit is less than that in n=1 orbit
+      cS
+      CamScanner
+    --- Page 2 ---
+      energy required to take electron from first orbit to second orbit will be
+      A. 10.2 e V
+      B. 12.1e V
+      C. 13.6 e V
+      D. 3.4e V
+      13.The radius of the first Bohr orbit in hydrogen atom is:
+      A.8.85×10-12 cm
+      C. 9.11x10-33 cm
+      B.0.53×10-8 cm
+      D.1.6×10-13 cm
+      14.The radius of hydrogen atom is about:
+      A. 5×10-11 m
+      B. 1×10-11 m
+      C. 5×1011 m
+      D. 5×10-11 cm
+      15.The value of first Bohr's orbit radius is:
+      A. 0.053 nm
+      B. 0.53A
+      C. 0.53 nm
+      D. Both (a) & (b)
+      16.In Bohr's model, if the atomic radius of the first orbit is r, then the radius of the fourth
+      orbit is
+      A. r/16
+      B. 4r
+      C. 16r
+      D. r
+      17.The radius of the 2nd orbit in hydrogen atom is:
+      A. Greater than the 1st orbit
+      B. Equal to the 1st orbit
+      C. Less than the 1st orbit.
+      D. None of these.
+      18. The radius of first orbit of hydrogen atom is 0.53A. The radius of fourth orbit is:
+      A.8.48A
+      B.2.12A
+      C. 4.24A
+      D.0.193A
+      19.When hydrogen atom goes from the ground to the first excited level, its radius:
+      A.remainssame
+      C.becomes double
+      B. becomes half
+      D. becomes 4 times
+      20.If the radius of the first orbit of hydrogen atom is 5.29x10-11 m, the radius of the second
+      orbit will be:
+      A.21.16×10-11m
+      B. 15.87x10-11 m
+      C.10.58x10-11m
+      D. 2.64×10-11m
+      21.The speed of the electron in the first Bohr orbit is:
+      A.2.19x106m/s
+      B.1.29x108 m/s
+      C. 2.19×108m2s-1
+      D.0.19x106m/s
+      22.When the hydrogen atom gets to its lowest excited level, its radius is.
+      Bohrradius:
+      A. four times
+      B. half
+      C.same
+      D.twice
+      23.The total energy of electron in an atom:
+      A. Vibrational energy + Rotational energy
+      B. Vibrational energy + K.E
+      C. PE+ K.E
+      D. Rotational energy + K.E
+      24.In Bohr model of hydrogen atom, let P.E represents potential energy and T.E the total
+      energy. In going to a higher level:
+      A. P.E decreases, T.E increases
+      B.P.Eincreases,TEdecreases
+      C.P.Edecreases,TEdecreases
+      D. PE increases, TE increases
+      CamScanner
+  Q25: image is atomic_physics_01_page2.png to atomic_physics_01_page3.png
+  Raw lines around it:
+    --- Page 2 ---
+      energy required to take electron from first orbit to second orbit will be
+      A. 10.2 e V
+      B. 12.1e V
+      C. 13.6 e V
+      D. 3.4e V
+      13.The radius of the first Bohr orbit in hydrogen atom is:
+      A.8.85×10-12 cm
+      C. 9.11x10-33 cm
+      B.0.53×10-8 cm
+      D.1.6×10-13 cm
+      14.The radius of hydrogen atom is about:
+      A. 5×10-11 m
+      B. 1×10-11 m
+      C. 5×1011 m
+      D. 5×10-11 cm
+      15.The value of first Bohr's orbit radius is:
+      A. 0.053 nm
+      B. 0.53A
+      C. 0.53 nm
+      D. Both (a) & (b)
+      16.In Bohr's model, if the atomic radius of the first orbit is r, then the radius of the fourth
+      orbit is
+      A. r/16
+      B. 4r
+      C. 16r
+      D. r
+      17.The radius of the 2nd orbit in hydrogen atom is:
+      A. Greater than the 1st orbit
+      B. Equal to the 1st orbit
+      C. Less than the 1st orbit.
+      D. None of these.
+      18. The radius of first orbit of hydrogen atom is 0.53A. The radius of fourth orbit is:
+      A.8.48A
+      B.2.12A
+      C. 4.24A
+      D.0.193A
+      19.When hydrogen atom goes from the ground to the first excited level, its radius:
+      A.remainssame
+      C.becomes double
+      B. becomes half
+      D. becomes 4 times
+      20.If the radius of the first orbit of hydrogen atom is 5.29x10-11 m, the radius of the second
+      orbit will be:
+      A.21.16×10-11m
+      B. 15.87x10-11 m
+      C.10.58x10-11m
+      D. 2.64×10-11m
+      21.The speed of the electron in the first Bohr orbit is:
+      A.2.19x106m/s
+      B.1.29x108 m/s
+      C. 2.19×108m2s-1
+      D.0.19x106m/s
+      22.When the hydrogen atom gets to its lowest excited level, its radius is.
+      Bohrradius:
+      A. four times
+      B. half
+      C.same
+      D.twice
+      23.The total energy of electron in an atom:
+      A. Vibrational energy + Rotational energy
+      B. Vibrational energy + K.E
+      C. PE+ K.E
+      D. Rotational energy + K.E
+      24.In Bohr model of hydrogen atom, let P.E represents potential energy and T.E the total
+      energy. In going to a higher level:
+      A. P.E decreases, T.E increases
+      B.P.Eincreases,TEdecreases
+      C.P.Edecreases,TEdecreases
+      D. PE increases, TE increases
+      CamScanner
+    --- Page 3 ---
+      A. Both kinetic energy (K.E) and potential energy (P.E) increases
+      B. Both K.E and PE decreases
+      C. PE increases, K.E decreases, TE increases
+      D. PE decreases, K.E increases, TE decreases
+      26.The electric P.E of an electron in an orbit at a distance rn from the positive charge
+      A. Ke2/rn
+      B. Ke2/rn2
+      C. -Ke?/rn
+      D. -Ke2/rn2
+      27.If an electron jumps from 1st orbital to 3rd orbital, then it will
+      A. No gain of energy
+      B. Release energy
+      C. Absorb energy
+      D. None of these
+      28.When an electron is excited from lower to a higher orbit, it will:
+      A. Emit energy
+      B. Absorb energy
+      C. Absorb as well as emit energy
+      D. None of these
+      29.If an electron in an atom makes a transition from higher to a lower orbit, it will:
+      A. Emit energy
+      B. Absorb energy
+      C. Neither emit nor absorb energy.
+      D. Absorb as well as emit energy
+      30.The ground state energy for the hydrogen atom:
+      A.-10.6 eV
+      B.-13.6 eV
+      C. -3.4 eV
+      D. -6.8 eV
+      31.The numerical value of ground state energy is maximum for:
+      A. 1st orbit
+      B. 3rd orbit
+      C. 2nd orbit
+      D. 4th orbit
+      32.A hydrogen atom is in first excited state. To ionize the atom, the minimum energy
+      required is:
+      A. -13.6 eV
+      B. Slightly less than 13.6 eV
+      C. -3.4 eV
+      D. -1.5eV
+      33.The energy of the 4th orbit in hydrogen atom is:
+      A. -2.51eV
+      C. -1360eV
+      B. -3.50eV
+      D. - 0.85eV
+      34.The total energy of an electron in the first excited state of hydrogen atom is about -3.4 ev.
+      Its kinetic energy in this state is:
+      A.3.4eV
+      B. 6.8 eV
+      C. -3.4 eV
+      D. -6.8 eV
+      35.The total energy of an electron in the first excited state of hydrogen atom is about -3.4 eV.
+      Its potential energy in this state is:
+      A. 3.4 eV
+      B. 6.8 eV
+      C. -3.4 eV
+      D. -6.8eV
+      36.What is the energy required to ionize an H-atom from the third excited state, if ground
+      state ionization energy of H-atom is 13.6 ev?
+      A. 0.85 eV
+      C. 13.6eV
+      B. 3.4 eV
+      D. 1.51eV
+      37.The kinetic energy of an electron in first Bohr radius of H-atom is:
+      A.13.6J
+      C. -13.6eV
+      B. 13.6 eV
+      D. 13.6 keV
+      38.The energy of the 4th orbit in hydrogen atom is:
+      A. - 2.51Ev
+      C. -13.60eV
+      B. -3.50eV
+      D. - 0.85eV
+      CamScanner
+  Q39: image is atomic_physics_01_page3.png to atomic_physics_01_page4.png
+  Raw lines around it:
+    --- Page 3 ---
+      A. Both kinetic energy (K.E) and potential energy (P.E) increases
+      B. Both K.E and PE decreases
+      C. PE increases, K.E decreases, TE increases
+      D. PE decreases, K.E increases, TE decreases
+      26.The electric P.E of an electron in an orbit at a distance rn from the positive charge
+      A. Ke2/rn
+      B. Ke2/rn2
+      C. -Ke?/rn
+      D. -Ke2/rn2
+      27.If an electron jumps from 1st orbital to 3rd orbital, then it will
+      A. No gain of energy
+      B. Release energy
+      C. Absorb energy
+      D. None of these
+      28.When an electron is excited from lower to a higher orbit, it will:
+      A. Emit energy
+      B. Absorb energy
+      C. Absorb as well as emit energy
+      D. None of these
+      29.If an electron in an atom makes a transition from higher to a lower orbit, it will:
+      A. Emit energy
+      B. Absorb energy
+      C. Neither emit nor absorb energy.
+      D. Absorb as well as emit energy
+      30.The ground state energy for the hydrogen atom:
+      A.-10.6 eV
+      B.-13.6 eV
+      C. -3.4 eV
+      D. -6.8 eV
+      31.The numerical value of ground state energy is maximum for:
+      A. 1st orbit
+      B. 3rd orbit
+      C. 2nd orbit
+      D. 4th orbit
+      32.A hydrogen atom is in first excited state. To ionize the atom, the minimum energy
+      required is:
+      A. -13.6 eV
+      B. Slightly less than 13.6 eV
+      C. -3.4 eV
+      D. -1.5eV
+      33.The energy of the 4th orbit in hydrogen atom is:
+      A. -2.51eV
+      C. -1360eV
+      B. -3.50eV
+      D. - 0.85eV
+      34.The total energy of an electron in the first excited state of hydrogen atom is about -3.4 ev.
+      Its kinetic energy in this state is:
+      A.3.4eV
+      B. 6.8 eV
+      C. -3.4 eV
+      D. -6.8 eV
+      35.The total energy of an electron in the first excited state of hydrogen atom is about -3.4 eV.
+      Its potential energy in this state is:
+      A. 3.4 eV
+      B. 6.8 eV
+      C. -3.4 eV
+      D. -6.8eV
+      36.What is the energy required to ionize an H-atom from the third excited state, if ground
+      state ionization energy of H-atom is 13.6 ev?
+      A. 0.85 eV
+      C. 13.6eV
+      B. 3.4 eV
+      D. 1.51eV
+      37.The kinetic energy of an electron in first Bohr radius of H-atom is:
+      A.13.6J
+      C. -13.6eV
+      B. 13.6 eV
+      D. 13.6 keV
+      38.The energy of the 4th orbit in hydrogen atom is:
+      A. - 2.51Ev
+      C. -13.60eV
+      B. -3.50eV
+      D. - 0.85eV
+      CamScanner
+    --- Page 4 ---
+      The energy required to take the electron from first orbit to second orbit will be:
+      A. 10.2 eV
+      C. 13.6eV
+      B. 12.1eV
+      D. 3.4eV
+      40.The energy of a hydrogen atom in its ground state is -13.6 ev. The energy of the level
+      correspondingto n = 5 is:
+      A. -0.85eV
+      C. -2.72 eV
+      B. -5.40 eV
+      D. -0.54 eV
+      41. The ratio of the energies of the hydrogen atom in the first and the second excited states
+      is:
+      A 1:4
+      4:9
+      B 4:1
+      9:4
+      42. The amount of energy required to transfer electron from first orbit hydrogen to third
+      orbit is:
+      A. 13.6 eV
+      B.3.4 eV
+      C. 12.09 eV
+      D.1.511 eV
+      43.The energy necessary to remove the electron from n = 10th state in hydrogen atom will
+      be:
+      A.0.136eV
+      B.0.0136 eV
+      C.1.36eV
+      D.13.6eV
+      44.An atom with one electron in its ground state has an ionization energy of 25 ev. How
+      much energy will be released when the electron makes the transition from an excited
+      energy level, where E=-16 eV, to the ground state
+      A. 9eV
+      B. 11 eV
+      C. 16eV
+      D.25eV
+      45.In the Bohr model of the hydrogen atom, the lowest orbit responds to:
+      A. infinite energy
+      B. maximum energy
+      C.minimum energy
+      D.zero energy
+      46.The orbital velocity of electron in the ground state is v. If the electron is excited to energy
+      state-0.54eV,its orbital velocitywillbe
+      A. V
+      B.
+      C. 号
+      D.
+      47.The velocity of an electron in the ground state of a hydrogen atom in m/s is:
+      A.2×105
+      B.2×106
+      C. 2×107
+      D.2×108
+      48.The ratio of speed of an electron in ground state in Bohr's orbit of hydrogen atom to
+      velocityoflightinairis:
+      e?
+      2e’e0
+      B.
+      260hc
+      hc
+      e2
+      D. 260hc
+      Eohc
+      e2
+      49.In excited state the total energy is E, what is K.E with proper sign
+      A.2E
+      B. -E/2
+      C. 2/E
+      D. -E
+      5o.In the state n=co of hydrogen atom, total energy of electron is:
+      A. 5.2eV
+      B.9.8eV
+      C. Zero
+      D. 10.5 eV
+      cS
+      CamScanner
+  Q57: image is atomic_physics_01_page5.png to atomic_physics_01_page5.png
+  Raw lines around it:
+    --- Page 5 ---
+      51.Electron is held in the atom due to
+      A. Weak nuclear forces
+      B.Gravitationalforces
+      C. Nuclear forces
+      D.Coulomb'sforces
+      r.The coulomb forceFbetweenthetwo is:
+      A. Ke?r
+      B. Ke2r
+      r3
+      C. =Ke2r
+      D. Ke2
+      53. What is the ratio of the circumference of the first Bohr Orbit for the electron in the
+      hydrogen atom to the de-Broglie wavelength of electrons having the same velocity as the
+      electron in the first Bohr orbit of the hydrogen atom?
+      A. 1:1
+      B. 1:2
+      C. 1:4
+      D. 2:1
+      54. K2me*,
+      has the dimensions of
+      h2
+      A. Length
+      B.Pressure
+      C. Work
+      D. Time
+      55.The energies required in electron volt to remove an electron from three lowest excited
+      states of hydrogen atom are:
+      A. 13.6, 3.4, 1.5
+      B. 13.6, 6.8, 3.7
+      C. 13.6, 10.2, 3.4
+      D. 3.4, 1.5, 0.85
+      56.As the quantum number increases, the energy difference between consecutive energy
+      levels ofan atom:
+      A. Increases
+      B.Remains same
+      C. Decreases
+      D.Becomesinfinite
+      excited state is:
+      A. -3.40 eV
+      B. -0.85 eV
+      C. -1.51 eV
+      D. -0.54 eV
+      58.According to Bohr's Model of Hydrogen atom:
+      A. The linear velocity of electrons is quantized
+      B.Thetotal linearmomentumofelectronsisquantized
+      C. The angular momentum of electrons is quantized
+      D. The angular velocity electrons is quantized
+      59.The energy of an electron:
+      A.Is greater in outer orbit than in inner orbits
+      B. Is always the same whichever the orbit may be
+      C. Decreases as the quantum number increases
+      D. Is greater in inner orbits than in outer orbits
+      60.It is known that ionization potential of hydrogen is 13.6 ev. When electron jumps from
+      the first excited state to ground state, the emitted photon will have energy of:
+      A. 3.4eV
+      B. 13.6 eV
+      C. 10.2 eV
+      D. 1.51eV
+      CamScanner
+
+=== atomic-physics_2 ===
+Parsed 68 / 78 questions
+Missing: [1, 2, 27, 28, 29, 40, 41, 42, 51, 78]
+  Q1: image is atomic_physics_02_page1.png to atomic_physics_02_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      Hydrogen Spectrum
+      B. Absorb energy
+      A. Emit energy
+      C. neither emit nor absorb energy
+      D. both emit and absorb energy
+      A. Visible
+      B. Infrared
+      C. of X-rays
+      D. Ultraviolet
+      3. The prominent lines of the Balmer series lie in
+      A. Visible
+      B. Infrared
+      C. Ultraviolet
+      D. Red
+      4. The radiations emitted from hydrogen filled discharge tube show.
+      A. Band spectrum
+      B. Line spectrum
+      C. Continuous spectrum
+      D. None
+      5. When electron jumps from nth to the pth orbit in a hydrogen atom then the wavelength of
+      the emitted radiation is given by
+      1[1
+      A =R-动
+      B.
+      R [p2
+      1[1
+      1=RH-7
+      D.
+      p2
+      RH [42
+      6. Lyman series in mathematical form can be written as:
+      1= RH
+      [1
+      1[1-
+      C.
+      A.
+      [22
+      n2
+      RH [12 -
+      D.
+      B.
+      7. In emission spectrum of hydrogen atom, Paschen series is
+      B.
+      A.
+      (12
+      (1
+      D.
+      42
+      n2
+      8.
+      in this relation P = 1, 2, 3 .... and n will be:
+      A. P, P+ 1, P+ 2....
+      C. P, P- 1, P- 2...
+      B. P+ 1, P+ 2....
+      D. P- 1, P- 2....
+      9. In hydrogen spectrum, which one of the following series lies in the ultraviolet region:
+      A. Balmer series
+      B. Bracket series
+      C. Pfund series
+      D. Lyman series
+      1o.Which of the following is not the spectral series of hydrogen atom?
+      A. Paschen series
+      B. Lyman series
+      C. Balmer series
+      D. None of these
+      11.Paschen series is obtained when the transition of the electron is terminated on:
+      A. 3rd orbit
+      B. 2nd orbit
+      C. 1st orbit
+      D. 4th orbit
+      12.The series spectral lines in the ultraviolet region of the hydrogen spectrum are called:
+      A. Balmer series
+      B.Brackett series
+      C.Paschen series
+      D. Lyman series
+      13.The Balmer series is obtained when an electron in hydrogen atom jumps from higher
+      orbit to an orbit where n is equal to:
+      A.1
+      B.2
+      C. 3
+      D. 4
+      14.The ratio of the longest and shortest wavelength of the Lyman series is approximately:
+      A.4/3
+      B.9/4
+      C. 9/5
+      D. 16/7
+  Q2: image is atomic_physics_02_page1.png to atomic_physics_02_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      Hydrogen Spectrum
+      B. Absorb energy
+      A. Emit energy
+      C. neither emit nor absorb energy
+      D. both emit and absorb energy
+      A. Visible
+      B. Infrared
+      C. of X-rays
+      D. Ultraviolet
+      3. The prominent lines of the Balmer series lie in
+      A. Visible
+      B. Infrared
+      C. Ultraviolet
+      D. Red
+      4. The radiations emitted from hydrogen filled discharge tube show.
+      A. Band spectrum
+      B. Line spectrum
+      C. Continuous spectrum
+      D. None
+      5. When electron jumps from nth to the pth orbit in a hydrogen atom then the wavelength of
+      the emitted radiation is given by
+      1[1
+      A =R-动
+      B.
+      R [p2
+      1[1
+      1=RH-7
+      D.
+      p2
+      RH [42
+      6. Lyman series in mathematical form can be written as:
+      1= RH
+      [1
+      1[1-
+      C.
+      A.
+      [22
+      n2
+      RH [12 -
+      D.
+      B.
+      7. In emission spectrum of hydrogen atom, Paschen series is
+      B.
+      A.
+      (12
+      (1
+      D.
+      42
+      n2
+      8.
+      in this relation P = 1, 2, 3 .... and n will be:
+      A. P, P+ 1, P+ 2....
+      C. P, P- 1, P- 2...
+      B. P+ 1, P+ 2....
+      D. P- 1, P- 2....
+      9. In hydrogen spectrum, which one of the following series lies in the ultraviolet region:
+      A. Balmer series
+      B. Bracket series
+      C. Pfund series
+      D. Lyman series
+      1o.Which of the following is not the spectral series of hydrogen atom?
+      A. Paschen series
+      B. Lyman series
+      C. Balmer series
+      D. None of these
+      11.Paschen series is obtained when the transition of the electron is terminated on:
+      A. 3rd orbit
+      B. 2nd orbit
+      C. 1st orbit
+      D. 4th orbit
+      12.The series spectral lines in the ultraviolet region of the hydrogen spectrum are called:
+      A. Balmer series
+      B.Brackett series
+      C.Paschen series
+      D. Lyman series
+      13.The Balmer series is obtained when an electron in hydrogen atom jumps from higher
+      orbit to an orbit where n is equal to:
+      A.1
+      B.2
+      C. 3
+      D. 4
+      14.The ratio of the longest and shortest wavelength of the Lyman series is approximately:
+      A.4/3
+      B.9/4
+      C. 9/5
+      D. 16/7
+  Q27: image is atomic_physics_02_page2.png to atomic_physics_02_page3.png
+  Raw lines around it:
+    --- Page 2 ---
+      15.The ratio of the longest and shortest wavelength of the Balmer series is approximately:
+      A.4/3
+      B.9/4
+      C. 9/5
+      D. 16/7
+      16.According to Bohr's theory, a line in the Balmer series arises when the electron jumps
+      from any of the higher orbits to the orbit with quantum number:
+      A. 1
+      B. 2
+      C.3
+      D. 4
+      17.Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines
+      emitted is called:
+      A. Lyman
+      B. Blamer
+      C. Paschen
+      D. Brackett
+      18. Which of the following transitions in hydrogen atom emits the photon of highest
+      frequency:
+      A.n = 1 to n= 3
+      B. n = 2 to n = 1
+      C. n = 2 to n = 8
+      D.n=6ton=2
+      19.The shortest wavelength of Lyman series is (RH = Rydberg Constant):
+      A. RH
+      C. 3RH
+      B. 1/RH
+      D. 5/RH
+      20.The shortest wavelength of Balmer series is (RH = Rydberg Constant):
+      4/RH
+      3RH
+      5/RH
+      21.The longest wavelength observed in Balmer series is:
+      A.36/5R
+      C. 36/11R
+      B.36/7R
+      D.36/13R
+      22.The longest wavelength observed in Paschen series is:
+      A 144/7R
+      C 36/11R
+      B 36/7R
+      D 36/13R
+      23.if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the
+      emitted radiation has wavelength (R is the Rydberg's constant)
+      A.
+      36
+      B. SR
+      5R
+      D.
+      5R
+      24.when an electron jumps from higher orbit to lower orbit it emits photon of energy equal
+      to.
+      A. Difference of the energies in the two orbits.
+      B. Sum of the energies in the two orbits.
+      C. The energy of the higher orbit
+      D. None of these
+      25.The shortest possible wavelength is associated with:
+      A. Lyman Series
+      C. Paschen Series
+      B. Balmer Series
+      D. Brackett Series
+      26.Radiation with wavelength longer than red light is called:
+      A.Ultravioletradiation
+      B. Gamma radiation
+      C. Infra-red radiation
+      D.Visible radiation
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+  Q28: image is atomic_physics_02_page2.png to atomic_physics_02_page3.png
+  Raw lines around it:
+    --- Page 2 ---
+      15.The ratio of the longest and shortest wavelength of the Balmer series is approximately:
+      A.4/3
+      B.9/4
+      C. 9/5
+      D. 16/7
+      16.According to Bohr's theory, a line in the Balmer series arises when the electron jumps
+      from any of the higher orbits to the orbit with quantum number:
+      A. 1
+      B. 2
+      C.3
+      D. 4
+      17.Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines
+      emitted is called:
+      A. Lyman
+      B. Blamer
+      C. Paschen
+      D. Brackett
+      18. Which of the following transitions in hydrogen atom emits the photon of highest
+      frequency:
+      A.n = 1 to n= 3
+      B. n = 2 to n = 1
+      C. n = 2 to n = 8
+      D.n=6ton=2
+      19.The shortest wavelength of Lyman series is (RH = Rydberg Constant):
+      A. RH
+      C. 3RH
+      B. 1/RH
+      D. 5/RH
+      20.The shortest wavelength of Balmer series is (RH = Rydberg Constant):
+      4/RH
+      3RH
+      5/RH
+      21.The longest wavelength observed in Balmer series is:
+      A.36/5R
+      C. 36/11R
+      B.36/7R
+      D.36/13R
+      22.The longest wavelength observed in Paschen series is:
+      A 144/7R
+      C 36/11R
+      B 36/7R
+      D 36/13R
+      23.if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the
+      emitted radiation has wavelength (R is the Rydberg's constant)
+      A.
+      36
+      B. SR
+      5R
+      D.
+      5R
+      24.when an electron jumps from higher orbit to lower orbit it emits photon of energy equal
+      to.
+      A. Difference of the energies in the two orbits.
+      B. Sum of the energies in the two orbits.
+      C. The energy of the higher orbit
+      D. None of these
+      25.The shortest possible wavelength is associated with:
+      A. Lyman Series
+      C. Paschen Series
+      B. Balmer Series
+      D. Brackett Series
+      26.Radiation with wavelength longer than red light is called:
+      A.Ultravioletradiation
+      B. Gamma radiation
+      C. Infra-red radiation
+      D.Visible radiation
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+  Q29: image is atomic_physics_02_page2.png to atomic_physics_02_page3.png
+  Raw lines around it:
+    --- Page 2 ---
+      15.The ratio of the longest and shortest wavelength of the Balmer series is approximately:
+      A.4/3
+      B.9/4
+      C. 9/5
+      D. 16/7
+      16.According to Bohr's theory, a line in the Balmer series arises when the electron jumps
+      from any of the higher orbits to the orbit with quantum number:
+      A. 1
+      B. 2
+      C.3
+      D. 4
+      17.Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines
+      emitted is called:
+      A. Lyman
+      B. Blamer
+      C. Paschen
+      D. Brackett
+      18. Which of the following transitions in hydrogen atom emits the photon of highest
+      frequency:
+      A.n = 1 to n= 3
+      B. n = 2 to n = 1
+      C. n = 2 to n = 8
+      D.n=6ton=2
+      19.The shortest wavelength of Lyman series is (RH = Rydberg Constant):
+      A. RH
+      C. 3RH
+      B. 1/RH
+      D. 5/RH
+      20.The shortest wavelength of Balmer series is (RH = Rydberg Constant):
+      4/RH
+      3RH
+      5/RH
+      21.The longest wavelength observed in Balmer series is:
+      A.36/5R
+      C. 36/11R
+      B.36/7R
+      D.36/13R
+      22.The longest wavelength observed in Paschen series is:
+      A 144/7R
+      C 36/11R
+      B 36/7R
+      D 36/13R
+      23.if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the
+      emitted radiation has wavelength (R is the Rydberg's constant)
+      A.
+      36
+      B. SR
+      5R
+      D.
+      5R
+      24.when an electron jumps from higher orbit to lower orbit it emits photon of energy equal
+      to.
+      A. Difference of the energies in the two orbits.
+      B. Sum of the energies in the two orbits.
+      C. The energy of the higher orbit
+      D. None of these
+      25.The shortest possible wavelength is associated with:
+      A. Lyman Series
+      C. Paschen Series
+      B. Balmer Series
+      D. Brackett Series
+      26.Radiation with wavelength longer than red light is called:
+      A.Ultravioletradiation
+      B. Gamma radiation
+      C. Infra-red radiation
+      D.Visible radiation
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+  Q40: image is atomic_physics_02_page3.png to atomic_physics_02_page4.png
+  Raw lines around it:
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+    --- Page 4 ---
+      the natural atom is:
+      A. Excitation potential
+      B. lonization energy
+      C. Threshold energy
+      D. Potential energy
+      A. Excitation potential
+      B. Ionization potential
+      C. Critical potential
+      D. Absolute potential
+      A. 13.6 V
+      B. 136.0 V
+      C.3.4 V
+      D. none of them
+      43.With increasing quantum number the energy difference between adjacent levels in
+      atoms
+      A. Decreases
+      B. Increases
+      C. Decreases for low Z and increase for high Z atoms
+      D. Remains constant
+      44.Four lowest energy levels of H atoms are shown in the figure. The number of possible
+      emission lines would be
+      n=4
+      n=3
+      n=2
+      n=1
+      A. 3
+      B. 4
+      C. 5
+      D. 6
+      45.Certain hydrogen atoms are being excited to the stationary state designated by the
+      principal quantum number n = 4. The number of maximum spectral lines observed will
+      be:
+      A. 2
+      c. 3
+      B. 4
+      D. 6
+      46.The relation for Pfund series is given as:
+      A.
+      RH
+      C.
+      RH
+      22
+      n2
+      RH
+      B.
+      D.
+      =RH
+      42
+      n2
+      47.Photon of highest frequency emitted in Lyman series is given as:
+      A.
+      C. f= RHC
+      RH
+      D. f=:
+      RH
+      B.
+      RHC
+      48.To find longest wavelength radiation in Balmer series, the value of ni used is:
+      A. 2
+      c. 4
+      B. 3
+      D. 80
+      49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+      hydrogen spectrum is:
+      A. 27:5
+      c. 4:1
+      B. 5:27
+      D. 1:4
+      50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+      series is:
+      A.6563A
+      B.6563nm
+      C. 6563 micro meter
+      D.6563 fermi
+  Q41: image is atomic_physics_02_page3.png to atomic_physics_02_page4.png
+  Raw lines around it:
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+    --- Page 4 ---
+      the natural atom is:
+      A. Excitation potential
+      B. lonization energy
+      C. Threshold energy
+      D. Potential energy
+      A. Excitation potential
+      B. Ionization potential
+      C. Critical potential
+      D. Absolute potential
+      A. 13.6 V
+      B. 136.0 V
+      C.3.4 V
+      D. none of them
+      43.With increasing quantum number the energy difference between adjacent levels in
+      atoms
+      A. Decreases
+      B. Increases
+      C. Decreases for low Z and increase for high Z atoms
+      D. Remains constant
+      44.Four lowest energy levels of H atoms are shown in the figure. The number of possible
+      emission lines would be
+      n=4
+      n=3
+      n=2
+      n=1
+      A. 3
+      B. 4
+      C. 5
+      D. 6
+      45.Certain hydrogen atoms are being excited to the stationary state designated by the
+      principal quantum number n = 4. The number of maximum spectral lines observed will
+      be:
+      A. 2
+      c. 3
+      B. 4
+      D. 6
+      46.The relation for Pfund series is given as:
+      A.
+      RH
+      C.
+      RH
+      22
+      n2
+      RH
+      B.
+      D.
+      =RH
+      42
+      n2
+      47.Photon of highest frequency emitted in Lyman series is given as:
+      A.
+      C. f= RHC
+      RH
+      D. f=:
+      RH
+      B.
+      RHC
+      48.To find longest wavelength radiation in Balmer series, the value of ni used is:
+      A. 2
+      c. 4
+      B. 3
+      D. 80
+      49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+      hydrogen spectrum is:
+      A. 27:5
+      c. 4:1
+      B. 5:27
+      D. 1:4
+      50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+      series is:
+      A.6563A
+      B.6563nm
+      C. 6563 micro meter
+      D.6563 fermi
+  Q42: image is atomic_physics_02_page3.png to atomic_physics_02_page4.png
+  Raw lines around it:
+    --- Page 3 ---
+      excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines
+      emitted by hydrogen atoms according to Bohr's theory will be
+      A. Four
+      B. Two
+      C. Three
+      D. One
+      excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines
+      A. Four
+      B. Two
+      C. Three
+      D. Six
+      30.Bracket series is obtained when all transitions of electron terminate on
+      A. 4th orbit
+      B. 5th orbit
+      C. 3rd orbit
+      D. 2nd orbit
+      31.In an electronic transition, hydrogen atom cannot emit
+      A. y-rays
+      B. Infrared radiation
+      C. Visible light
+      D. Ultraviolet rays
+      32.Which is an example of continuous spectra?
+      A. Black body radiation
+      B. Molecular spectra
+      C. Atomic spectra
+      D. None of these
+      33.A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from
+      A. A higher orbit to the first orbit
+      B. A higher orbit to the second orbit
+      C. The first orbit to a higher orbit
+      D. The second orbit to a higher orbit
+      34.Which of the following is true?
+      A. Lyman series is a continuous spectrum
+      B. Paschen series is a line spectrum in the infra-red
+      C. Ballmer series is a line spectrum in the ultraviolet
+      D. The spectral series formula can be derived from the Rutherford model of the hydrogen atom
+      35.Photon of highest frequency will be absorbed when transition takes place from
+      A. 1st to 5th orbit
+      B. 2nd to 5th orbit
+      C. 3rd to 5th orbit
+      D. 4th to 5th orbit
+      36.The wavelength of last spectral line in Lyman series in of Rydberg constant is
+      A. R
+      B. r2
+      D.
+      R2
+      37.The photons of energy 12.75 eV are passed through hydrogen gas in its ground state
+      then number of lines observed in emission spectrum will be
+      A. 6
+      B. 4
+      C. 3
+      D. 2
+      38.The energy required to move an electron from ground state to higher energy state is
+      called:
+      B.lonization Energy
+      A.Excitation Potential
+      C.Electron Affinity
+      D. Excitation Potential Energy
+      39.The first excitation energy of H-atom will be:
+      A. 10.2 eV
+      B. 3.4 eV
+      C. 137.0 eV
+      D. 9.4 eV
+    --- Page 4 ---
+      the natural atom is:
+      A. Excitation potential
+      B. lonization energy
+      C. Threshold energy
+      D. Potential energy
+      A. Excitation potential
+      B. Ionization potential
+      C. Critical potential
+      D. Absolute potential
+      A. 13.6 V
+      B. 136.0 V
+      C.3.4 V
+      D. none of them
+      43.With increasing quantum number the energy difference between adjacent levels in
+      atoms
+      A. Decreases
+      B. Increases
+      C. Decreases for low Z and increase for high Z atoms
+      D. Remains constant
+      44.Four lowest energy levels of H atoms are shown in the figure. The number of possible
+      emission lines would be
+      n=4
+      n=3
+      n=2
+      n=1
+      A. 3
+      B. 4
+      C. 5
+      D. 6
+      45.Certain hydrogen atoms are being excited to the stationary state designated by the
+      principal quantum number n = 4. The number of maximum spectral lines observed will
+      be:
+      A. 2
+      c. 3
+      B. 4
+      D. 6
+      46.The relation for Pfund series is given as:
+      A.
+      RH
+      C.
+      RH
+      22
+      n2
+      RH
+      B.
+      D.
+      =RH
+      42
+      n2
+      47.Photon of highest frequency emitted in Lyman series is given as:
+      A.
+      C. f= RHC
+      RH
+      D. f=:
+      RH
+      B.
+      RHC
+      48.To find longest wavelength radiation in Balmer series, the value of ni used is:
+      A. 2
+      c. 4
+      B. 3
+      D. 80
+      49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+      hydrogen spectrum is:
+      A. 27:5
+      c. 4:1
+      B. 5:27
+      D. 1:4
+      50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+      series is:
+      A.6563A
+      B.6563nm
+      C. 6563 micro meter
+      D.6563 fermi
+  Q51: image is atomic_physics_02_page4.png to atomic_physics_02_page5.png
+  Raw lines around it:
+    --- Page 4 ---
+      the natural atom is:
+      A. Excitation potential
+      B. lonization energy
+      C. Threshold energy
+      D. Potential energy
+      A. Excitation potential
+      B. Ionization potential
+      C. Critical potential
+      D. Absolute potential
+      A. 13.6 V
+      B. 136.0 V
+      C.3.4 V
+      D. none of them
+      43.With increasing quantum number the energy difference between adjacent levels in
+      atoms
+      A. Decreases
+      B. Increases
+      C. Decreases for low Z and increase for high Z atoms
+      D. Remains constant
+      44.Four lowest energy levels of H atoms are shown in the figure. The number of possible
+      emission lines would be
+      n=4
+      n=3
+      n=2
+      n=1
+      A. 3
+      B. 4
+      C. 5
+      D. 6
+      45.Certain hydrogen atoms are being excited to the stationary state designated by the
+      principal quantum number n = 4. The number of maximum spectral lines observed will
+      be:
+      A. 2
+      c. 3
+      B. 4
+      D. 6
+      46.The relation for Pfund series is given as:
+      A.
+      RH
+      C.
+      RH
+      22
+      n2
+      RH
+      B.
+      D.
+      =RH
+      42
+      n2
+      47.Photon of highest frequency emitted in Lyman series is given as:
+      A.
+      C. f= RHC
+      RH
+      D. f=:
+      RH
+      B.
+      RHC
+      48.To find longest wavelength radiation in Balmer series, the value of ni used is:
+      A. 2
+      c. 4
+      B. 3
+      D. 80
+      49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+      hydrogen spectrum is:
+      A. 27:5
+      c. 4:1
+      B. 5:27
+      D. 1:4
+      50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+      series is:
+      A.6563A
+      B.6563nm
+      C. 6563 micro meter
+      D.6563 fermi
+    --- Page 5 ---
+      5'1. The electron in the hydrogen atom makes a transition from n = 2 energy state to the
+      ground state n = 1. The wavelength of emitted photon is:
+      3R
+      C.
+      A.
+      3R
+      D.
+      B.
+      52.Photon of highest frequency will be absorbed when transition takes place from:
+      A. 1st to 6th orbit
+      C. 3rd to 5th orbit
+      B. 5th to 1st orbit
+      D. 4th to 5th orbit
+      53.Which of the following is true for number of spectral lines in going from Lyman series to
+      P-fund series?
+      A. Increases
+      C. Unchanged
+      B. Decreases
+      D.May decreases orincreases
+      54.Number of spectral lines in hydrogen atom is:
+      A.3
+      C. 15
+      B. 6
+      D. Infinite
+      55.The maximum wavelength of Lyman series is .
+      C-R1-
+      A.
+      C.
+      3R
+      B.
+      D.
+      R2
+      RC
+      56.An atom is excited to an energy level E1 from its ground state energy level Eo. The
+      wavelength oftheradiation emitted is:
+      Eo-E1
+      Ei_ Eo
+      A.
+      B.
+      hc
+      hchc
+      E1-Eo
+      D.
+      hc
+      E1-Eo
+      57.For the hydrogen atom the transition n = 2 -→ n = 3 represents:
+      A.anemissionlineofthePaschenseries
+      B.anabsorptionlineofthePaschenseries
+      C. an emission line of the Balmer series
+      D. an absorption line of the Balmer series
+      58. Which of the transitions in hydrogen atom emits a photon of lowest frequency?
+      (n = quantum number):
+      A.n=2ton=1
+      C. n=3ton=1
+      B. n= 4 to n = 3
+      D. n=4ton=2
+      59.The line spectrum of hydrogen atom contains the spectral lines in the region of:
+      A. Ultraviolet
+      C. Visible
+      B. Infrared
+      D. All of these
+      6o.Rutherford concluded that the nucleus which is the central part of the atom is:
+      A.Positively charged
+      B. Negatively charged
+      C. Electrically neutral
+      D. None of these
+      61.Radiation with wavelength shorter than violet light is called:
+      A. Infra-red radiation
+      B. X-rays
+      C.Radar waves
+      D.Ultraviolet radiation
+      62.During the transition of electron of hydrogen atom from higher orbit to a third orbit, a
+      photon of:
+      A.Paschenseriesisemitted
+      C. Balmer series is emitted
+      B. Lyman series is emitted
+      D.Brackett seriesisemitted
+  Q78: image is atomic_physics_02_page8.png to atomic_physics_02_page9.png
+  Raw lines around it:
+    --- Page 8 ---
+      74.The shortest wavelength ofradiation in Paschen series is:
+      A. RH/9
+      B. 9/RH
+      C. RH
+      D. 9 +RH
+      75. which of the following correctly represents the lowest state and all the possible excited state for
+      Brackett series of the hydrogen atom?
+      A. n=1,n=2to oo
+      B. n = 3, n = 4 to oo
+      C. n = 2, n = 3 to 00
+      D. n = 4, n = 5 to 0o
+      76. An electron in hydrogen atom jumps from 5th orbit to 1st orbit. The wavelength of emitted
+      radiation is:
+      25
+      25
+      RH
+      B.
+      5RH
+      25
+      25
+      C.
+      24RH
+      7RH
+      77.The Lyman transition involve:
+      A. Largest changes of potential energy
+      B. Smallest changes of total energy
+      C. Smallest changes of potential energy
+      D. Largest changes of total energy
+      and Paschen.Whichofthefollowing iscorrect?
+      A. Paschen series is in visible region
+      B.Brackettseriesisininfraredregion
+      C. Pfund series is in ultraviolet region
+      D. Balmer series is in x-ray region
+    --- Page 9 ---
+      Answer Keys
+      43
+      15
+      57
+      71
+      44
+      58
+      72
+      16
+      30
+      45
+      59
+      17
+      31
+      73
+      46
+      60
+      18
+      32
+      74
+      19
+      75
+      47
+      61
+      34
+      20
+      48
+      62
+      76
+      35
+      49
+      21
+      63
+      22
+      36
+      50
+      64
+      78
+      23
+      37
+      51
+      65
+      52
+      66
+      24
+      38
+      10
+      25
+      39
+      53
+      67
+      11
+      12
+      26
+      40
+      54
+      68
+      55
+      13
+      27
+      41
+      69
+      56
+      14
+      28
+      42
+      70
+
+=== atomic-physics_3 ===
+Parsed 92 / 93 questions
+Missing: [38]
+  Q38: image is atomic_physics_03_page3.png to atomic_physics_03_page3.png
+  Raw lines around it:
+    --- Page 3 ---
+      30.UV radiation can be produced by
+      A. Heating the filament
+      B. Electron excitation in the gas
+      C. lonization of atoms
+      D. All the above
+      31. The energy in monochromatic X-rays of wavelength 1 A is roughly equal to
+      A. 2 x 10-15 J
+      B. 2 x 10-16 J
+      C. 2 x 10-17 J
+      D. 2 x 10-18 J
+      32.In an X-ray tube, electrons accelerated through a very high potential difference strike a
+      metal target. If the potential difference is increased, the speed of the emitted X-rays.
+      A. Increases
+      B. Decreases
+      C. First increases then decrease
+      D. Is always equal to 3 x 108 ms-1
+      33.The minimum wavelength of X-rays produced in an X-ray tube is  when the operating
+      voltage is V. What is the minimum wavelength of the X-rays when the operating voltage is
+      V/2?
+      A. 2
+      B. 入
+      C. 2 入
+      D. 4 入
+      34. The largest distance between the inter-atomic places of a crystal is 10A. The upper limit for
+      the wavelength of X-rays which can be studied with this crystal is:
+      A. 1A
+      B.5A
+      C.10A
+      D. 20A
+      35.X-rays photons cannot produce pair production because:
+      A. Their rest mass is zero
+      B. They are electromagneticwaves
+      C. Their energy is less than the rest mass energy of the pair, 2moc2 = 1.02 MeV
+      D. They are chargeless
+      36.The transition of inner shell electron in heavy atoms give rise to the emission of:
+      A. Gamma rays
+      B. X-rays
+      C. Beta rays
+      D. None of these
+      37.When the accelerating voltage applied on the electrons, in an X-ray tube, is increased
+      beyond a critical value.
+      A.The spectrum of whiteradiation unaffected
+      B. Only the intensities ofvarious wavelength are increased
+      C. Only the wavelength of characteristic radiation is affected
+      D. The intensities of characteristic lines relative to the white spectrum are increased but there is
+      no change in wavelength
+      equal to:
+      A. The energy of all the electrons in a target atom
+      B. The rest energy, moc2, of an electron
+      C. The kinetic energy of an incident-beam electron
+      D. The kinetic energy of a K-electron in the target atom
+      39.In the continuous part of the spectrum of X-rays the limiting frequency is.
+      A. Inversely proportional to the potential through which electrons have been accelerated
+      B. Is directly proportional to the accelerating potential
+      C. Not dependent upon the accelerating potential
+      D. Is dependent upon the nature of the target material
+      40.Radiation emitted from TV picture tube is
+      A. y-rays
+      B. X-rays
+      C. Far infrared
+      D. Infrared
+      CamScanner
+
+=== nuclear-physics_1 ===
+Parsed 60 / 61 questions
+Missing: [60]
+  Q60: image is nuclear_physics_01_page5.png to nuclear_physics_01_page5.png
+  Raw lines around it:
+    --- Page 5 ---
+      52.What is the charge on alpha particles emitted during the phenomenon of radioactivity?
+      A. +e
+      c. -e
+      D. +2e
+      B. -2e
+      53. Which type of decay would cause the number of neutrons in the nucleus to decrease by
+      1?
+      A. Alpha decay
+      B. β-decay
+      C. β+ decay
+      D.Gammadecay
+      54.$ particle have been identified as electron, their energy:
+      A. Is less as compared to the ordinary electrons
+      B. is greater as compared to the ordinary electrons
+      C. is same as compared to the ordinary electrons
+      D. Is zero
+      55.In which type of decay is the identity of the nucleus unchanged?
+      A. Alpha decay
+      B. β-decay
+      C. β+decay
+      D. Electron capture
+      E. Gamma decay
+      56. Which type of decay ejects the heaviest particle?
+      A. Alpha decay
+      B. β-decay
+      C. β+ decay
+      D. Electron capture
+      E. Gamma decay
+      57.Which type of decay would cause the atomic number of the nucleus to increase?
+      A. Alpha decay
+      B. β-decay
+      C. β+decay
+      D.Electron capture
+      E.Gammadecay
+      58.Nuclei which have same number of protons but different number of neutrons are known
+      as
+      A. Isotopes
+      C. Isobars
+      B. Isomers
+      D. None of these
+      59.The nucleus 14cd, after two successive β-, decays will give:
+      C. 149In
+      A.
+      ust
+      D. 1415Pd
+      B.
+      emitted are, respectively:
+      C. 6, 0
+      A. 3,3
+      B. 6, 4
+      D. 4,6
+      61.Which two nuclei contain the samenumber of neutrons?
+      C. 15N AND 150
+      A. 1C AND 1C
+      D. si AND P
+      B. Na AND Mg
+      CamScanner
+
+=== nuclear-physics_2 ===
+Parsed 56 / 64 questions
+Missing: [2, 3, 36, 46, 47, 54, 60, 61]
+  Q2: image is nuclear_physics_02_page1.png to nuclear_physics_02_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      02: Radioactive Emissions
+      1. The phenomenon of radioactivity is associated with
+      A. Fission of nuclei
+      B. Emission of spectral lines
+      C. Disintegration of nuclei
+      D. Spontaneous disintegration of nucleolus of atoms
+      A.Beta Particles
+      C. Alpha Particles
+      B. Gamma Particles
+      D. X Rays
+      A. the same mass number but a greater atomic number
+      B. the same mass number but a smaller atomic number
+      C. a smaller mass number but the same atomic number
+      D. a greater mass number but the same atomic number
+      E. None of the above
+      4. The reaction 85At218 -> 83Bi214 is an example of what type of radioactive decay?
+      A. alpha
+      D. electron capture
+      B. β-
+      E. gamma
+      C. β+
+      5. Emission of y - rays from radioactive element result into:
+      A. Increase of charge number 1
+      C. Decrease of mass number by 1
+      B. No change in the charge number
+      D. Decrease charge number by 1
+      6. When a helium atom loses an electron, it becomes:
+      A. An alpha particle
+      C. Proton
+      B. A positive helium ion
+      D. A negative helium ion
+      7. Which of the reaction equations shows the emission of alpha particles?
+      A. zXA - Z+1YA + 2He
+      C. zXA → z-1YA-4 + 2He
+      B. zXA -→ z-2YA-4 + He
+      D. zXA -→ z-2YA-1 + He
+      8. A radioactive element zxA emits an α particle and changes to:
+      A. z+2Y
+      C.
+      A-Y
+      B. z-Y
+      D.
+      9. An α-particle can produce fluorescence in
+      A.ZnS
+      C. Sodium iodide
+      B. Barium platinocyanide
+      D. All ofabove
+      10.U32° nucleus emits two α - particle and two β - particles and transform into a thorium
+      nucleus. Which of the following is the mass number and atomic number of the thorium
+      nucleus so produced?
+      A.230,90
+      C. 234, 90
+      B. 230,88
+      D. 234,88
+      11.In which radioactive disintegration neutron dissociates into proton and electron?
+      A. α-emission
+      C. -emission
+      B. β-emission
+      D. None of these
+      12.Beta ray emitted by a radioactive substance is:
+      A.Anelectron which was existing outside thenucleus
+      B.An electron emitted bythenucleus as aresult of thedecay of neutron inside the nucleus
+      C.An electron which was existing inside the nucleus
+      D. A pulse of electromagnetic wave
+      CamScanner
+  Q3: image is nuclear_physics_02_page1.png to nuclear_physics_02_page1.png
+  Raw lines around it:
+    --- Page 1 ---
+      02: Radioactive Emissions
+      1. The phenomenon of radioactivity is associated with
+      A. Fission of nuclei
+      B. Emission of spectral lines
+      C. Disintegration of nuclei
+      D. Spontaneous disintegration of nucleolus of atoms
+      A.Beta Particles
+      C. Alpha Particles
+      B. Gamma Particles
+      D. X Rays
+      A. the same mass number but a greater atomic number
+      B. the same mass number but a smaller atomic number
+      C. a smaller mass number but the same atomic number
+      D. a greater mass number but the same atomic number
+      E. None of the above
+      4. The reaction 85At218 -> 83Bi214 is an example of what type of radioactive decay?
+      A. alpha
+      D. electron capture
+      B. β-
+      E. gamma
+      C. β+
+      5. Emission of y - rays from radioactive element result into:
+      A. Increase of charge number 1
+      C. Decrease of mass number by 1
+      B. No change in the charge number
+      D. Decrease charge number by 1
+      6. When a helium atom loses an electron, it becomes:
+      A. An alpha particle
+      C. Proton
+      B. A positive helium ion
+      D. A negative helium ion
+      7. Which of the reaction equations shows the emission of alpha particles?
+      A. zXA - Z+1YA + 2He
+      C. zXA → z-1YA-4 + 2He
+      B. zXA -→ z-2YA-4 + He
+      D. zXA -→ z-2YA-1 + He
+      8. A radioactive element zxA emits an α particle and changes to:
+      A. z+2Y
+      C.
+      A-Y
+      B. z-Y
+      D.
+      9. An α-particle can produce fluorescence in
+      A.ZnS
+      C. Sodium iodide
+      B. Barium platinocyanide
+      D. All ofabove
+      10.U32° nucleus emits two α - particle and two β - particles and transform into a thorium
+      nucleus. Which of the following is the mass number and atomic number of the thorium
+      nucleus so produced?
+      A.230,90
+      C. 234, 90
+      B. 230,88
+      D. 234,88
+      11.In which radioactive disintegration neutron dissociates into proton and electron?
+      A. α-emission
+      C. -emission
+      B. β-emission
+      D. None of these
+      12.Beta ray emitted by a radioactive substance is:
+      A.Anelectron which was existing outside thenucleus
+      B.An electron emitted bythenucleus as aresult of thedecay of neutron inside the nucleus
+      C.An electron which was existing inside the nucleus
+      D. A pulse of electromagnetic wave
+      CamScanner
+  Q36: image is nuclear_physics_02_page4.png to nuclear_physics_02_page4.png
+  Raw lines around it:
+    --- Page 4 ---
+      35.A nucleus nXm emits one α and one β-particles. The resulting nucleus is
+      A. n-4Zm-4
+      C. nXm-4
+      B. n-2Ym-4
+      D. n-1Zm-4
+      four β - particles are emitted, what is the atomic number 'Z' and mass number 'A' of the
+      stable isotopes:
+      A. Z = 70,A= 220
+      C. Z= 78, A = 212
+      B. Z =82,A= 212
+      D. Z= 82, A= 208
+      37.In alpha decay, the ratio of decrease in proton number to the decrease in neutron
+      numberis:
+      A. 2: 1
+      C. 1:2
+      B. 1:1
+      D. 4:1
+      38.Thorium is transformed after the emission of β - particles into:
+      A. Bismuth
+      C. Protactinium
+      B. Polonium
+      D. Palladium
+      39.A nucleus with Z = 92 emits the following in a sequence:
+      α,β-,β-,α,α,α,α,α,β-,β-,α,β+,β+,α
+      The Z of the resulting nucleus is
+      A. 74
+      C. 76
+      B. 78
+      D. 82
+      40.In the given nuclear reaction, A, B, C, D, E represents
+      92U238-
+      → BThA-
+      + Pac-
+      → 92U234
+      A. A = 234, B=90, C=234, D=93, E=α
+      B. A = 238, B=93, C=234, D=91, E=β
+      C. A = 234, B=90, C=238, D=94, E=α
+      D. A= 234, B=90, C=234, D=91, E=β
+      41.The correct order of ionizing capacity of a, β and y-rays is
+      A. α>>β
+      C. α>β>
+      B. α<β<
+      D. α>β>
+      42.A radioactive nucleus 92X235 decays to 91Y231. Which of the following particles are
+      emitted?
+      A. Two deuterons and one positron
+      B. One alpha and one electron
+      C. One alpha and one proton
+      D. One proton and four neutrons
+      43.Innuclearreactions,wehavetheconservationof
+      A. Mass only
+      C. Momentum only
+      B. Energy only
+      D. Mass, energy and momentum
+      44.A neutron during β decay changes to
+      A.oneP,onev,onee-
+      C. one P,onee-,onev
+      B. oneet,onee-onev
+      D. All of the above
+      45.A nucleus of atomic mass A and atomic number Z emits 'β' particles. The atomic mass
+      and atomic number of the resulting nucleus are
+      A. A,Z+1
+      C. A-4,Z-2
+      B. A+1,Z
+      D. A,Z
+      CamScanner
+  Q46: image is nuclear_physics_02_page4.png to nuclear_physics_02_page5.png
+  Raw lines around it:
+    --- Page 4 ---
+      35.A nucleus nXm emits one α and one β-particles. The resulting nucleus is
+      A. n-4Zm-4
+      C. nXm-4
+      B. n-2Ym-4
+      D. n-1Zm-4
+      four β - particles are emitted, what is the atomic number 'Z' and mass number 'A' of the
+      stable isotopes:
+      A. Z = 70,A= 220
+      C. Z= 78, A = 212
+      B. Z =82,A= 212
+      D. Z= 82, A= 208
+      37.In alpha decay, the ratio of decrease in proton number to the decrease in neutron
+      numberis:
+      A. 2: 1
+      C. 1:2
+      B. 1:1
+      D. 4:1
+      38.Thorium is transformed after the emission of β - particles into:
+      A. Bismuth
+      C. Protactinium
+      B. Polonium
+      D. Palladium
+      39.A nucleus with Z = 92 emits the following in a sequence:
+      α,β-,β-,α,α,α,α,α,β-,β-,α,β+,β+,α
+      The Z of the resulting nucleus is
+      A. 74
+      C. 76
+      B. 78
+      D. 82
+      40.In the given nuclear reaction, A, B, C, D, E represents
+      92U238-
+      → BThA-
+      + Pac-
+      → 92U234
+      A. A = 234, B=90, C=234, D=93, E=α
+      B. A = 238, B=93, C=234, D=91, E=β
+      C. A = 234, B=90, C=238, D=94, E=α
+      D. A= 234, B=90, C=234, D=91, E=β
+      41.The correct order of ionizing capacity of a, β and y-rays is
+      A. α>>β
+      C. α>β>
+      B. α<β<
+      D. α>β>
+      42.A radioactive nucleus 92X235 decays to 91Y231. Which of the following particles are
+      emitted?
+      A. Two deuterons and one positron
+      B. One alpha and one electron
+      C. One alpha and one proton
+      D. One proton and four neutrons
+      43.Innuclearreactions,wehavetheconservationof
+      A. Mass only
+      C. Momentum only
+      B. Energy only
+      D. Mass, energy and momentum
+      44.A neutron during β decay changes to
+      A.oneP,onev,onee-
+      C. one P,onee-,onev
+      B. oneet,onee-onev
+      D. All of the above
+      45.A nucleus of atomic mass A and atomic number Z emits 'β' particles. The atomic mass
+      and atomic number of the resulting nucleus are
+      A. A,Z+1
+      C. A-4,Z-2
+      B. A+1,Z
+      D. A,Z
+      CamScanner
+    --- Page 5 ---
+      A. 225Ra88
+      C. 225Rn86
+      B. 234Pa88
+      D. 229Th90
+      deviation of α?
+      Eloctrlc Fleld
+      A. α is a lighter particle
+      B. α is a heavier particle
+      C. α is a very fast-moving particle
+      D. None of these
+      eadBox
+      48.Emission of radiation from radioactive substance is:
+      A. Dependent on both temperature and pressure
+      B. Independent of both temperature and pressure
+      C. Independent of temperature but dependent on pressure
+      D. Independent of pressure but dependent on temperature
+      49.A uranium isotope 232U undergoes one α - decay and one -iβ decay. What is the atomic
+      number of the final product?
+      A.90
+      C. 91
+      B. 89
+      D. 88
+      50.In the nuclear reaction, 7N14 + 2He4 → :017 +
+      ,themissingparticleis:
+      A. Proton
+      C. Electron
+      B. α- Particle
+      D. Positron
+      E. Neutron
+      51.3gsr decays to 3gy by
+      A. Emission of α-particles
+      B. Emission of β-particles
+      C. Emission of 1 α and 2 β-particles
+      D. Absorption ofelectrons
+      52.In the following nuclear reaction, how many α and β particles are emitted?
+      20z4z8  58zx26
+      A. 3 α-particles and 2 β-particles
+      B. 7 α-particles and 4 β-particles
+      C. 6 α-particles and 2 β-particles
+      D. 4 α-particles and 2 β-particles
+      53.The nuclei of which one of the following pairs of nuclei are isotones?
+      A. 34Se74, 31Ga71
+      C. 42Mo92, 40Zr92
+      B. 20Ca40, 16S32
+      D. 38Sr84, 38Sr86
+      CamScanner
+  Q47: image is nuclear_physics_02_page4.png to nuclear_physics_02_page5.png
+  Raw lines around it:
+    --- Page 4 ---
+      35.A nucleus nXm emits one α and one β-particles. The resulting nucleus is
+      A. n-4Zm-4
+      C. nXm-4
+      B. n-2Ym-4
+      D. n-1Zm-4
+      four β - particles are emitted, what is the atomic number 'Z' and mass number 'A' of the
+      stable isotopes:
+      A. Z = 70,A= 220
+      C. Z= 78, A = 212
+      B. Z =82,A= 212
+      D. Z= 82, A= 208
+      37.In alpha decay, the ratio of decrease in proton number to the decrease in neutron
+      numberis:
+      A. 2: 1
+      C. 1:2
+      B. 1:1
+      D. 4:1
+      38.Thorium is transformed after the emission of β - particles into:
+      A. Bismuth
+      C. Protactinium
+      B. Polonium
+      D. Palladium
+      39.A nucleus with Z = 92 emits the following in a sequence:
+      α,β-,β-,α,α,α,α,α,β-,β-,α,β+,β+,α
+      The Z of the resulting nucleus is
+      A. 74
+      C. 76
+      B. 78
+      D. 82
+      40.In the given nuclear reaction, A, B, C, D, E represents
+      92U238-
+      → BThA-
+      + Pac-
+      → 92U234
+      A. A = 234, B=90, C=234, D=93, E=α
+      B. A = 238, B=93, C=234, D=91, E=β
+      C. A = 234, B=90, C=238, D=94, E=α
+      D. A= 234, B=90, C=234, D=91, E=β
+      41.The correct order of ionizing capacity of a, β and y-rays is
+      A. α>>β
+      C. α>β>
+      B. α<β<
+      D. α>β>
+      42.A radioactive nucleus 92X235 decays to 91Y231. Which of the following particles are
+      emitted?
+      A. Two deuterons and one positron
+      B. One alpha and one electron
+      C. One alpha and one proton
+      D. One proton and four neutrons
+      43.Innuclearreactions,wehavetheconservationof
+      A. Mass only
+      C. Momentum only
+      B. Energy only
+      D. Mass, energy and momentum
+      44.A neutron during β decay changes to
+      A.oneP,onev,onee-
+      C. one P,onee-,onev
+      B. oneet,onee-onev
+      D. All of the above
+      45.A nucleus of atomic mass A and atomic number Z emits 'β' particles. The atomic mass
+      and atomic number of the resulting nucleus are
+      A. A,Z+1
+      C. A-4,Z-2
+      B. A+1,Z
+      D. A,Z
+      CamScanner
+    --- Page 5 ---
+      A. 225Ra88
+      C. 225Rn86
+      B. 234Pa88
+      D. 229Th90
+      deviation of α?
+      Eloctrlc Fleld
+      A. α is a lighter particle
+      B. α is a heavier particle
+      C. α is a very fast-moving particle
+      D. None of these
+      eadBox
+      48.Emission of radiation from radioactive substance is:
+      A. Dependent on both temperature and pressure
+      B. Independent of both temperature and pressure
+      C. Independent of temperature but dependent on pressure
+      D. Independent of pressure but dependent on temperature
+      49.A uranium isotope 232U undergoes one α - decay and one -iβ decay. What is the atomic
+      number of the final product?
+      A.90
+      C. 91
+      B. 89
+      D. 88
+      50.In the nuclear reaction, 7N14 + 2He4 → :017 +
+      ,themissingparticleis:
+      A. Proton
+      C. Electron
+      B. α- Particle
+      D. Positron
+      E. Neutron
+      51.3gsr decays to 3gy by
+      A. Emission of α-particles
+      B. Emission of β-particles
+      C. Emission of 1 α and 2 β-particles
+      D. Absorption ofelectrons
+      52.In the following nuclear reaction, how many α and β particles are emitted?
+      20z4z8  58zx26
+      A. 3 α-particles and 2 β-particles
+      B. 7 α-particles and 4 β-particles
+      C. 6 α-particles and 2 β-particles
+      D. 4 α-particles and 2 β-particles
+      53.The nuclei of which one of the following pairs of nuclei are isotones?
+      A. 34Se74, 31Ga71
+      C. 42Mo92, 40Zr92
+      B. 20Ca40, 16S32
+      D. 38Sr84, 38Sr86
+      CamScanner
+  Q54: image is nuclear_physics_02_page5.png to nuclear_physics_02_page6.png
+  Raw lines around it:
+    --- Page 5 ---
+      A. 225Ra88
+      C. 225Rn86
+      B. 234Pa88
+      D. 229Th90
+      deviation of α?
+      Eloctrlc Fleld
+      A. α is a lighter particle
+      B. α is a heavier particle
+      C. α is a very fast-moving particle
+      D. None of these
+      eadBox
+      48.Emission of radiation from radioactive substance is:
+      A. Dependent on both temperature and pressure
+      B. Independent of both temperature and pressure
+      C. Independent of temperature but dependent on pressure
+      D. Independent of pressure but dependent on temperature
+      49.A uranium isotope 232U undergoes one α - decay and one -iβ decay. What is the atomic
+      number of the final product?
+      A.90
+      C. 91
+      B. 89
+      D. 88
+      50.In the nuclear reaction, 7N14 + 2He4 → :017 +
+      ,themissingparticleis:
+      A. Proton
+      C. Electron
+      B. α- Particle
+      D. Positron
+      E. Neutron
+      51.3gsr decays to 3gy by
+      A. Emission of α-particles
+      B. Emission of β-particles
+      C. Emission of 1 α and 2 β-particles
+      D. Absorption ofelectrons
+      52.In the following nuclear reaction, how many α and β particles are emitted?
+      20z4z8  58zx26
+      A. 3 α-particles and 2 β-particles
+      B. 7 α-particles and 4 β-particles
+      C. 6 α-particles and 2 β-particles
+      D. 4 α-particles and 2 β-particles
+      53.The nuclei of which one of the following pairs of nuclei are isotones?
+      A. 34Se74, 31Ga71
+      C. 42Mo92, 40Zr92
+      B. 20Ca40, 16S32
+      D. 38Sr84, 38Sr86
+      CamScanner
+    --- Page 6 ---
+      A. 6 α, 3β
+      C. 4 α, 3β
+      B. 3 α, 4 β
+      D. 3 α,6β
+      55.Which of the following cannot be emitted by radioactive substance during their decay?
+      A.Electrons
+      C. Neutrinos
+      B. Protons
+      D.Helium nuclei
+      56.Specify the parent, daughter nuclei and emitted particle in given reaction:
+      146=n
+      144=n
+      2=n
+      92=P
+      90=P
+      2=P
+      Parent
+      Daughter
+      Emitted
+      Nucleus
+      Nucleus
+      Particle
+      A.
+      Thorium
+      Uranium
+      Neutron
+      B.
+      Uranium
+      Thorium
+      Neutron
+      Thorium
+      Uranium
+      Alpha
+      D. Uranium
+      Thorium
+      Alpha
+      57.The decay of a nucleus is accompanied by the emission of two β - particles and
+      α - radiation. What effect (if any) does this decay have on the proton number and the
+      nucleon number of the nucleus.
+      Proton
+      Nucleon
+      Number
+      Number
+      A. Increases
+      Decreases
+      B. Decreases
+      Increases
+      C. Unchanged
+      Decreases
+      D. Decreases
+      Unchanged
+      58.Radon - 220 is radioactive and decays to Polonium 216 with the emission of an α -
+      How many neutrons are in the radon and polonium nuclei?
+      Rn
+      Po
+      A.86
+      84
+      B.134
+      132
+      C. 220
+      212
+      D.220
+      216
+      59.A beta particle is a fast-moving electron. During a β - decay how the atomic number and
+      mass number ofa nucleus change?
+      Atomic
+      Mass
+      Number
+      Number
+      A.
+      Remainsthesame
+      Increases by one
+      Increases by one
+      B.
+      Remainsthesame
+      C.
+      Increases by one
+      Decreases by two
+      Decreases bytwo
+      D.
+      Decreases byfour
+      cS
+      CamScanner
+  Q60: image is nuclear_physics_02_page6.png to nuclear_physics_02_page7.png
+  Raw lines around it:
+    --- Page 6 ---
+      A. 6 α, 3β
+      C. 4 α, 3β
+      B. 3 α, 4 β
+      D. 3 α,6β
+      55.Which of the following cannot be emitted by radioactive substance during their decay?
+      A.Electrons
+      C. Neutrinos
+      B. Protons
+      D.Helium nuclei
+      56.Specify the parent, daughter nuclei and emitted particle in given reaction:
+      146=n
+      144=n
+      2=n
+      92=P
+      90=P
+      2=P
+      Parent
+      Daughter
+      Emitted
+      Nucleus
+      Nucleus
+      Particle
+      A.
+      Thorium
+      Uranium
+      Neutron
+      B.
+      Uranium
+      Thorium
+      Neutron
+      Thorium
+      Uranium
+      Alpha
+      D. Uranium
+      Thorium
+      Alpha
+      57.The decay of a nucleus is accompanied by the emission of two β - particles and
+      α - radiation. What effect (if any) does this decay have on the proton number and the
+      nucleon number of the nucleus.
+      Proton
+      Nucleon
+      Number
+      Number
+      A. Increases
+      Decreases
+      B. Decreases
+      Increases
+      C. Unchanged
+      Decreases
+      D. Decreases
+      Unchanged
+      58.Radon - 220 is radioactive and decays to Polonium 216 with the emission of an α -
+      How many neutrons are in the radon and polonium nuclei?
+      Rn
+      Po
+      A.86
+      84
+      B.134
+      132
+      C. 220
+      212
+      D.220
+      216
+      59.A beta particle is a fast-moving electron. During a β - decay how the atomic number and
+      mass number ofa nucleus change?
+      Atomic
+      Mass
+      Number
+      Number
+      A.
+      Remainsthesame
+      Increases by one
+      Increases by one
+      B.
+      Remainsthesame
+      C.
+      Increases by one
+      Decreases by two
+      Decreases bytwo
+      D.
+      Decreases byfour
+      cS
+      CamScanner
+    --- Page 7 ---
+      daughternucleus?
+      Mass number
+      Atomic number
+      224
+      A.
+      86
+      B.
+      220
+      80
+      C.
+      222
+      86
+      D.
+      226
+      87
+      nucleus of radon. How many α and β particles are emitted?
+      α- Particle
+      β - Particles
+      A.1
+      B. 2
+      c. 1
+      D. 2
+      62.Emission of alpha decay from a radioactive substance cause:
+      A. Decrease in 'z' by 4 and decrease in 'A' by 2
+      B. Decrease in'Z' by 1 and 'A'remains same
+      C. Decrease 'A' by 1 and'Z'remains same
+      D. Decrease in'A'by 4 and decrease in'Z'by 2
+      63.Which of the following effect is observed due to emission of β during the phenomenon of
+      radioactivity?
+      A. A increases by 1 and Z remains same
+      C. Zincreases by 1andAremains same
+      B. Z decreases by 1 and A remains same
+      D. A decrease by 1 and Z remains same
+      64.A radioactive isotope W decay to X which decay to Y and Y decays to Z as represented by
+      the figure below.
+      What is the change in the atomic number from W to z?
+      A. Increases by 3
+      B. Decreases by 3
+      C. Increases by 5
+      D. Decreases by 5
+      CamScanner
+  Q61: image is nuclear_physics_02_page6.png to nuclear_physics_02_page7.png
+  Raw lines around it:
+    --- Page 6 ---
+      A. 6 α, 3β
+      C. 4 α, 3β
+      B. 3 α, 4 β
+      D. 3 α,6β
+      55.Which of the following cannot be emitted by radioactive substance during their decay?
+      A.Electrons
+      C. Neutrinos
+      B. Protons
+      D.Helium nuclei
+      56.Specify the parent, daughter nuclei and emitted particle in given reaction:
+      146=n
+      144=n
+      2=n
+      92=P
+      90=P
+      2=P
+      Parent
+      Daughter
+      Emitted
+      Nucleus
+      Nucleus
+      Particle
+      A.
+      Thorium
+      Uranium
+      Neutron
+      B.
+      Uranium
+      Thorium
+      Neutron
+      Thorium
+      Uranium
+      Alpha
+      D. Uranium
+      Thorium
+      Alpha
+      57.The decay of a nucleus is accompanied by the emission of two β - particles and
+      α - radiation. What effect (if any) does this decay have on the proton number and the
+      nucleon number of the nucleus.
+      Proton
+      Nucleon
+      Number
+      Number
+      A. Increases
+      Decreases
+      B. Decreases
+      Increases
+      C. Unchanged
+      Decreases
+      D. Decreases
+      Unchanged
+      58.Radon - 220 is radioactive and decays to Polonium 216 with the emission of an α -
+      How many neutrons are in the radon and polonium nuclei?
+      Rn
+      Po
+      A.86
+      84
+      B.134
+      132
+      C. 220
+      212
+      D.220
+      216
+      59.A beta particle is a fast-moving electron. During a β - decay how the atomic number and
+      mass number ofa nucleus change?
+      Atomic
+      Mass
+      Number
+      Number
+      A.
+      Remainsthesame
+      Increases by one
+      Increases by one
+      B.
+      Remainsthesame
+      C.
+      Increases by one
+      Decreases by two
+      Decreases bytwo
+      D.
+      Decreases byfour
+      cS
+      CamScanner
+    --- Page 7 ---
+      daughternucleus?
+      Mass number
+      Atomic number
+      224
+      A.
+      86
+      B.
+      220
+      80
+      C.
+      222
+      86
+      D.
+      226
+      87
+      nucleus of radon. How many α and β particles are emitted?
+      α- Particle
+      β - Particles
+      A.1
+      B. 2
+      c. 1
+      D. 2
+      62.Emission of alpha decay from a radioactive substance cause:
+      A. Decrease in 'z' by 4 and decrease in 'A' by 2
+      B. Decrease in'Z' by 1 and 'A'remains same
+      C. Decrease 'A' by 1 and'Z'remains same
+      D. Decrease in'A'by 4 and decrease in'Z'by 2
+      63.Which of the following effect is observed due to emission of β during the phenomenon of
+      radioactivity?
+      A. A increases by 1 and Z remains same
+      C. Zincreases by 1andAremains same
+      B. Z decreases by 1 and A remains same
+      D. A decrease by 1 and Z remains same
+      64.A radioactive isotope W decay to X which decay to Y and Y decays to Z as represented by
+      the figure below.
+      What is the change in the atomic number from W to z?
+      A. Increases by 3
+      B. Decreases by 3
+      C. Increases by 5
+      D. Decreases by 5
+      CamScanner
+
+=== nuclear-physics_3 ===
+Parsed 67 / 69 questions
+Missing: [1, 22, 24]
+  Q1: image is nuclear_physics_03_page6.png to nuclear_physics_03_page1.png
+  Raw lines around it:
+  Q22: image is nuclear_physics_03_page2.png to nuclear_physics_03_page3.png
+  Raw lines around it:
+    --- Page 2 ---
+      11. Lead-199 has a half-life of 1.5 hours. If a researcher begins with 2 grams of lead-199,
+      how much will remainafter 6 hours?
+      A. 0.125 grams
+      C. 0.5 grams
+      B. 0.25 grams
+      D. 0.625 grams
+      12. Tungsten-176 has a half-life of 2.5 hours. After how many hours will the disintegration
+      rate of a tungsten-176 sample drop to  its initial value? Pls note: In(0.1) = -2.302
+      A. 5
+      C. 12.5
+      B. 8.3
+      D. 25
+      13.If the decay constant of an element is smaller then:
+      A. More of its atoms will decay in a particular interval
+      B. Its infinite atoms will decay in a particular interval
+      C. Less of its atoms will decay in a particular interval
+      D. Both A & C are possible depending upon the half-life of element
+      14.A naturally occurring disintegration involving the emission of high energy photons is
+      called
+      A. alpha decay
+      C. gamma decay
+      B. beta decay
+      D. sigma decay
+      15.Half-life (T) and the disintegration constant (a) of a radioactive substance are related as:
+      A. T = 1
+      T = 0.693
+      C.
+      B. ^T = 0.693
+      D.
+      =0.693
+      16.There are initially 400 atoms in a radioactive sample. What would be the number of
+      atoms after 3 half-lives?
+      A. 100
+      C. 50
+      B. 200
+      D. 400
+      17.The activity of a radioactive sample is 1.6 curie and its half-life is 2.5 days. Its activity
+      after 10 days will be:
+      A. 0.8 curie
+      C. 0.4 curie
+      B. 0.1 curie
+      D. 0.16 curie
+      18.Relation for half-life ofany radioactive element is:
+      A. T1/2 = 入 ln 2
+      C.
+      n2
+      B. 入= T1/2 ln 2
+      D.
+      In2
+      19.What is the ratio of undecayed and decayed nuclei of a radioactive element after 3 half-
+      lives have elapsed?
+      A. 1/7
+      C. 7
+      B. 7/8
+      D. 8/7
+      2o.The half-life ofa radioactive material depends upon
+      A. Temperature
+      C. Nature of material
+      B. Magnetic force
+      D. Pressure
+      21. The percentage of radioactive nucleus that remains un-decayed after 4 half-lives nearly:
+      A. 6.25%
+      C. 10%
+      B. 5%
+      D. 20%
+      cS
+      CamScanner
+    --- Page 3 ---
+      years respectively. The ratio of their activities after six years will be:
+      A. 1: 4
+      C. 1:8
+      B. 4: 1
+      D. 8: 1
+      23. The ratio of the rate of decay of a parent atom to the number of radioactive nuclei
+      present at that time is equal to:
+      A. Half-life
+      C. Decay Constant
+      B. Mean life
+      D. Activity
+      then which of
+      the following will be the number of atoms left over after ten days?
+      A. 5000
+      C. 20000
+      B. 12500
+      D.25000
+      25. The sample of radioactive element decayed after 5 half-lives:
+      A.
+      No
+      C.
+      32
+      32
+      No_ No
+      B.
+      D.
+      No_ No
+      31
+      32
+      32
+      31
+      26.The sample of radioactive element left after 5 half-lives:
+      31 No
+      A.
+      C.
+      32
+      32
+      No_ No
+      B.
+      D.
+      N_ No
+      31
+      32
+      32
+      31
+      27.The decay constant of a radioactive element is 0.01 per second. Its half-life period is:
+      A. 0.693 sec
+      C. 69.3 sec
+      B. 6.93 sec
+      D. 693 sec
+      28. Three fourths of the radioactive nuclei present in a radioactive sample decay in 3/4 s. The
+      half-lifeofthe sampleis:
+      A. 3/4 s
+      c. 1s
+      B. 3/8s
+      D. 2 s
+      29.A sample contains 16 gm of a radioactive material, the half-life of which is two days. After
+      32 days, the amount of radioactive material left in the sample is
+      A. 14gm
+      C. 12 gm
+      B. Less than 1 mg
+      D. 1gm
+      30.The activity of a radioactive sample is 3.2 curie and its half-life is 2.5 days. Its activity
+      after 10 days will be:
+      A. 0.4 curie
+      C. 0.2 curie
+      B. 0.8 curie
+      D. 0.32 curie
+      31.A radioactive decay rate of radioactive elements is found to be 103 disintegrations per
+      sec at a certain time. If the half-life of the element is 1 second, the decay rate after one
+      second is.
+      and after 3 second is
+      A. 500, 125
+      C. 125,500
+      B. 103, 103
+      D. 100,10
+      32.The ratio N/No is defined as the:
+      A. Activity constant
+      C. Ratio of production
+      B.Relative activity
+      D.Disintegrationconstant
+      33.A certain radioactive mass decays from 64 g to 2 g in 20 days. What is its half-life?
+      A. 5 days
+      C. 4 days
+      B. 10 days
+      D. 6 days
+      cS
+      CamScanner
+  Q24: image is nuclear_physics_03_page3.png to nuclear_physics_03_page3.png
+  Raw lines around it:
+    --- Page 3 ---
+      years respectively. The ratio of their activities after six years will be:
+      A. 1: 4
+      C. 1:8
+      B. 4: 1
+      D. 8: 1
+      23. The ratio of the rate of decay of a parent atom to the number of radioactive nuclei
+      present at that time is equal to:
+      A. Half-life
+      C. Decay Constant
+      B. Mean life
+      D. Activity
+      then which of
+      the following will be the number of atoms left over after ten days?
+      A. 5000
+      C. 20000
+      B. 12500
+      D.25000
+      25. The sample of radioactive element decayed after 5 half-lives:
+      A.
+      No
+      C.
+      32
+      32
+      No_ No
+      B.
+      D.
+      No_ No
+      31
+      32
+      32
+      31
+      26.The sample of radioactive element left after 5 half-lives:
+      31 No
+      A.
+      C.
+      32
+      32
+      No_ No
+      B.
+      D.
+      N_ No
+      31
+      32
+      32
+      31
+      27.The decay constant of a radioactive element is 0.01 per second. Its half-life period is:
+      A. 0.693 sec
+      C. 69.3 sec
+      B. 6.93 sec
+      D. 693 sec
+      28. Three fourths of the radioactive nuclei present in a radioactive sample decay in 3/4 s. The
+      half-lifeofthe sampleis:
+      A. 3/4 s
+      c. 1s
+      B. 3/8s
+      D. 2 s
+      29.A sample contains 16 gm of a radioactive material, the half-life of which is two days. After
+      32 days, the amount of radioactive material left in the sample is
+      A. 14gm
+      C. 12 gm
+      B. Less than 1 mg
+      D. 1gm
+      30.The activity of a radioactive sample is 3.2 curie and its half-life is 2.5 days. Its activity
+      after 10 days will be:
+      A. 0.4 curie
+      C. 0.2 curie
+      B. 0.8 curie
+      D. 0.32 curie
+      31.A radioactive decay rate of radioactive elements is found to be 103 disintegrations per
+      sec at a certain time. If the half-life of the element is 1 second, the decay rate after one
+      second is.
+      and after 3 second is
+      A. 500, 125
+      C. 125,500
+      B. 103, 103
+      D. 100,10
+      32.The ratio N/No is defined as the:
+      A. Activity constant
+      C. Ratio of production
+      B.Relative activity
+      D.Disintegrationconstant
+      33.A certain radioactive mass decays from 64 g to 2 g in 20 days. What is its half-life?
+      A. 5 days
+      C. 4 days
+      B. 10 days
+      D. 6 days
+      cS
+      CamScanner
+
+=== nuclear-physics_4 ===
+Parsed 23 / 24 questions
+Missing: [15]
+  Q15: image is nuclear_physics_04_page2.png to nuclear_physics_04_page2.png
+  Raw lines around it:
+    --- Page 2 ---
+      13.If the total binding energies of 2H, He, 29Fe and 235U nuclei are 2.22, 28.3, 492 and 1786
+      MeV respectively, identify the most stable nucleus out of the following:
+      A. Fe
+      C. 235U
+      B. 2H
+      D. 2He
+      14.Binding energy of a nucleus is:
+      A. The amount of energy required to split a nucleus into its constituent nucleons:
+      B. The energy released when nucleons of a given nucleus are fused together
+      C. According to Einstein's special theory of relativity it is the energy which corresponding
+      to mass defect of the nucleus
+      D. All of these
+      A.
+      C.
+      A = 56
+      A= 124
+      B.
+      BN
+      D.
+      A= 96
+      A = 96
+      16.Anatomicnucleus hasmass:
+      A. Less than the total mass of their constituent protons and neutrons
+      B. Equal to the total mass of their constituent protons and neutrons
+      C.Morethan the total mass oftheir constituentprotons and neutrons
+      D. Sometimes more and sometimes less than the total mass of their constituent protons
+      and neutrons
+      17.1 amu is equal to:
+      A. 1.66x10-24 kg
+      C. 1.66x10-34 kg
+      B. 1.66×10-19 kg
+      D. 1.66x10-27 kg
+      18.One jouleofenergyabsorbedperkilogramof bodyis:
+      A. Rem
+      C. Grey
+      B. Roentgens
+      D. Becquerel
+      19.When the mass equal to 1 amu is converted completely into energy, then produced
+      energy is:
+      A.1.5×10-18J
+      C. 1.5×10-14J
+      B.1.5×10-10J
+      D.1.5×10-12J
+      20.0ne amu is equal to:
+      A. 931.0 MeV
+      C. 93.1 MeV
+      B. 9.31 MeV
+      D. 0.931 MeV
+      21.0ne atomic mass unitis equal to:
+      A. mass of one atom of hydrogen
+      B. mass of one atom of 6C12
+      C. 1/12th of the mass of one atom of 6C12
+      D. 10-27 Kg
+      CamScanner
+

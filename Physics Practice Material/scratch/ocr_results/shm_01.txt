@@ -1,0 +1,2385 @@
+=== PAGE 1 ===
+Simple Harmonic Motion
+1.
+A. Increases by 2 times
+B. Increases by 4 times
+C. Decreases by 2 times
+D. Decreases by 4 times
+2.
+of motion will be:
+A. 0.2
+B. 0.3
+C. 0.25
+D. 0.125
+3.
+oscillator (in Hz) will be
+A. Tπ/16
+B. T/8
+C. 1/16
+D. 1/8
+4.
+ms-1 is:
+A. 0.04 T
+B. 0.02 T
+C. 0.01 T
+D. 0.03 T
+5.
+For a particle executing S.H.M the amplitude is 4 cm, displacement of the particle from
+A. 1 cm
+B. 2.8 cm
+C. 4 cm
+D. 8 cm
+6.
+A particle executing S.H.M with time period of 2 sec and amplitude 5 cm. The maximum
+magnitude of the velocity is:
+B. 2.5 π cm sec-1
+A. 10 π cm sec-1
+D. 5 π cm sec-1
+C. 20 π cm sec-1
+7.
+A body moves with simple harmonic motion and makes a complete oscillation in one
+second. What is the angular frequency?
+B. 2 Tt rad s-1
+A. T rad s-1
+D.  rad s-1+
+C. 1 rad s-1
+8.
+A particle starts S.H.M from the mean position. Its amplitude is A and time period is T. At
+the time when its speed is half of the maximum speed, its displacement y is:
+B.
+AV3
+A.
+-2A
+2A
+D.
+V3
+The work done by the tension in the string of a pendulum during one complete vibration
+9.
+is equal to
+B. Total energy of pendulum
+A. Potential energy of pendulum
+D. Zero
+C. Kinetic energy of pendulum
+A spring having a spring constant k is loaded with a mass m. The spring is cut into two
+10.
+equal parts and one of these is loaded again with the same mass. The new spring
+constant is
+B. k
+A. k/2
+D. k2
+C. 2 k
+Scanned with CamScanner
+
+=== PAGE 2 ===
+11.
+A particle of mass m oscillates with simple harmonic motion between point x1 and x2,
+the equilibrium position being O. Its potential energy is plotted. It will be as given below
+in the graph
+A.
+B.
+C.
+D.
+X2
+12.
+ The period of a simple pendulum is doubled when
+A. Its length is doubled
+B. Its length is made four times
+C. The mass of the bob is doubled
+D. The mass of the bob and the length of the pendulum are doubled
+13.
+Total energy of a particle executing S.H.M is proportional to
+A. Square of the amplitude of the motion
+B. Frequency of the oscillation
+C. Velocity in equilibrium position
+D. Displacement from equilibrium position
+14.
+A simple pendulum performs simple harmonic motion about x = O with an amplitude A
+ will be
+and time period T. The speed of the pendulum at x =
+TAV3
+A.
+B.
+2T
+C. TAVE
+3n²A
+D.
+15.
+A simple pendulum is made of a body which is a hollow sphere containing mercury
+suspended by means of a wire. If a little mercury is drained off, the period if pendulum
+will
+A. Remain unchanged
+B. Increase
+C. Decrease
+D. Becomes erratic
+16.
+In S.H.M, graph of which of the following is a straight line?
+A. All of these
+B. P.E against displacement
+C. Acceleration against time
+D. Velocity against displacement
+17.
+If a harmonic oscillator oscillates with an amplitude of 50 mm and time period of 2 s,
+then its maximum velocity is
+A. 0.10 m/s
+B. 0.16 m/s
+C. 0.25 m/s
+D. 0.5 m/s
+18.
+ Starting from the extreme position, the time taken by an ideal simple pendulum to
+travel a distance a half of the amplitude is
+A. T/6
+B. T/12
+C. T/13
+D. T/4
+19.
+Starting from the mean position, the time taken by an ideal simple pendulum to travel a
+distance a half of the amplitude is
+A. T/6
+B. T/12
+D. T/4
+C. T/13
+20.
+A particle executes S.H.M with amplitude 0.5 cm and frequency 100 Hz. The maximum
+speed of particle will be
+B. 5 π × 10-5 m/s
+A. Tt m/s
+C. 0.5 m/s
+D. 100 πt m/s
+Scanned with CamScanner
+
+=== PAGE 3 ===
+ 21.
+The unit of force constant is
+A. Nm
+B. N/m
+C. N/kg
+D. N kg
+22.
+The displacement time graph of a particle executing S.H.M is as shown in the figure.
+The corresponding restoring force-time graph of the particle is
+A.
+B.
+C.
+D.
+23.
+In case of a forced vibration, the resonance curve becomes very sharp when the
+A. Restoring force is small
+B. Quality factor is small
+C. Applied periodic force is small
+D. Damping force is small
+24.
+Speed of projection of a particle P moving in circular path at any instant is (where x =
+displacement and Xo = amplitude)
+A. V= W/x2 -x
+B. V= w/x - x2
+C. v= w/x。-x
+D. v= w Xosin θ
+25.
+The amplitude, frequency and period of an abject vibrating at the end of spring, if the
+equation for its position, as a function of time, is x = 0. 25 sin (
+A. 0.25 m, 0.2 Hz, 4 s
+B. 0.25 m, 0.25 Hz, 4 s
+C. 0.25 m, 1/8 Hz, 8 s
+D. 0.25 m, 1/6 Hz, 6 s
+26.
+the period of the vibration
+A. 3xo,3xo
+B. 3xo, 0
+C. 3Xo, Xo
+D. 2xo,0
+27.
+The product of frequency and time period is
+B. 2
+A. 4
+C. 1
+D. 6
+Scanned with CamScanner
+
+=== PAGE 4 ===
+28.
+The variation of the aceleration a of the particles executing S.H.M with displacement x
+isas shown in thefigure.
+A.
+B.
+C.
+D.
+29.
+ The formulas for the acceleration of projection, mass spring system and simple
+pendulum are respectively
+A. -
+C.
+D. -w2)
+30.
+The frequency of second's pendulum is
+A. 1 Hz
+B. 2 Hz
+C. 0.3 Hz
+D. 0.5 Hz
+31.
+A body performs simple harmonic motion with a period of 6.3 s. The maximum speed of
+the body is 10 ms-1. What are the values of the amplitude Xo and the angular frequency
+W?
+(u) 'x
+w (rad s-1)
+A.
+0.030
+100
+1.0
+B.
+10
+10
+C.
+1.0
+1.0
+D.
+100
+32.
+A particle moves in a circular path with a uniform speed. Its motion is
+B. Simple harmonic motion
+A. Periodic
+D. Angular S.H.M
+C. Oscillatory
+A body of mass 0.01 kg executes simple harmonic motion about x = 0 under the
+33.
+influence of a force shown below. The period of the S.H.M is:
+F (N)
+8.0
+2.0
+ x(m)
+-2.0
+-8.0
+B. 0.25 s
+A. 1.05 s
+D. 0.30 s
+C. 0.22 s
+Scanned with CamScanner
+
+=== PAGE 5 ===
+、34.
+A. 5π/12
+B. Tt/3
+C. T/4
+D. T/6
+35.
+The amplitude and the periodic time of a S.H.M are 5 cm and 6 sec respectively at a
+distance of 2.5 cm away from the mean position, the time elapsed will be
+A. 1.5 seconds
+B. 1 second
+C. 3 seconds
+D. 0.5 seconds
+36.
+The amplitude and the time period in a S.H.M are 0.5 cm and 0.4 sec respectively. If the
+initial phase is r/2 radian, then the equation of S.H.M will be
+A. Y = 0.5 sin 5t
+B. Y = 0.5 sin 2.5πt
+C. Y = 0.5 sin 4t
+D. Y = 0.5 cos 5πt
+37.
+A particle is oscillating according to the equation X = 7 cos 0. 5nt, where t is in second.
+The point moves from the position of equilibrium to maximum displacement in time
+A. 4.0 sec
+B. 1.0 sec
+C. 2.0 sec
+D. 0.5 sec
+38.
+A particle is oscillating according to the equation X = 7 cos rt, where t is in second. The
+point moves from the position of equilibrium to maximum displacement in time
+A. 4.0 sec
+B. 1.0 sec
+C. 2.0 sec
+D. 0.5 sec
+39.
+The phase (at a time t) of a particle in simple harmonic motion tells
+A. Only the position of the particle at time t
+B. Only the direction of motion of the particle at time t
+C. Both the position and direction of motion of the particle at time t
+D. Neither the position of the particle nor its direction of motion at time t
+40.
+A particle is executing simple harmonic motion with a period of T seconds and
+position in seconds is
+A. T
+B. T/8
+C. T/4
+D. T/16
+41.
+A simple harmonic motion is represented by Y(t) = 10 sin(20t + 0. 5). The amplitude of
+the S.H.M is
+A. a= 30
+B. a = 10
+C. a = 20
+D. a= 5
+42.
+Which of the following equation does not represent a simple harmonic motion
+A. Y = asin wt
+B. Y = asin wt + b cos wt
+C. Y = a cos wt
+D. Y = atan wt
+43.
+A particle executes a simple harmonic motion of time period T=12 sec. Find the time
+taken by the particle to go directly from its mean position to half the amplitude
+A. 4 sec
+B. 2 sec
+C. 3 sec
+D. 1 sec
+44.
+A particle executing S.H.M of amplitude 4 cm and T = 4 sec. The time taken by it to move
+from positive extreme position to half the amplitude is
+A. 1 sec
+B. 2/3 sec
+3-
+C. 1/3 sec
+D.
+;sec
+Scanned with CamScanner
+
+=== PAGE 6 ===
+45.
+A particle is moving in a circle with uniform speed. Its motion is
+A. Periodic and simple harmonic
+B. A periodic
+C. Periodic but not simple harmonic
+D. None of the above
+46.
+The periodic time of a body executing simple harmonic motion is 3 sec. After how much
+interval from time t = o, its displacement will be half of its amplitude
+A. 1/8 sec
+B. 1/4 sec
+C. 1/6 sec
+D. 1/3 sec
+47.
+A system exhibiting S.H.M must possess
+A. Inertia only
+B. Elasticity, inertia and an external force
+C. Elasticity as well as inertia
+D. Elasticity only
+48.
+A body is executing simple harmonic motion with an angular frequency 2 rad/s. The
+velocity of the body at 20 mm displacement, when the amplitude of motion is 60 mm, is
+A. 40 mm/s
+B. 60 mm/s
+C. 113 mm/s
+D. 120 mm/s
+49.
+A body of mass 5 gm is executing S.H.M about a point with amplitude 10 cm. Its
+maximum velocity is 100 cm/sec. Its velocity will be 50 cm/sec at a distance
+A. 5
+B. 5V3
+C. 5V2
+D. 10v2
+50.
+A simple harmonic oscillator has a period of 0.01 sec and an amplitude of 0.2 m. The
+magnitude of the velocity in m sec-1 at the center of oscillation path is
+A. 20 T
+B. 40 T
+C. 100
+D. 100 Tπ
+51.
+A particle is executing S.H.M. If its amplitude is 2 m and periodic time 2 seconds, then the
+maximum velocity of the particle will be
+B.
+A.
+V2元m
+C.
+D.
+52.
+A S.H.M has amplitude a and time period T. The maximum velocity will be
+4a
+A.
+B. 2T
+21a
+2a
+C.
+D.
+A body executing S.H.M when its displacement from the mean position is 4 cm and 5 cm,
+53.
+the corresponding velocity of the body is 10 cm/sec and 8 cm/sec. Then the time period
+of the body is
+B. TT sec
+A. 2 T sec
+D. 3 π/2 sec
+C. T/2 sec
+If a particle under S.H.M has time period 0.1 sec and amplitude 2 × 10-3 m. It has
+54.
+maximum velocity
+B.m/s
+30
+c.um/s
+D. None of these
+26
+55.
+at a distance of 2 cm from the mean position is 8 cm/s2. The maximum speed of the
+particle is
+B. 16 cm/s
+A. 8 cm/s
+C. 12 cm/s
+D. 24 cm/s
+Scanned with CamScanner
+
+=== PAGE 7 ===
+56.
+A. W
+B. W
+C. 1/w
+D. Aw
+57.
+The velocity of a particle performing simple harmonic motion, when it passes through
+its mean position is
+A. Infinity
+B. Minimum
+C. Zero
+D. Maximum
+58.
+Which of the following is a necessary and sufficient condition for S.H.M
+A. Constant period
+B. Constant acceleration
+C. Proportionality between acceleration and displacement from equilibrium position
+D. Proportionality between restoring force and displacement from equilibrium position
+59.
+Acceleration of a particle, executing S.H.M, at its mean position is
+A. Infinity
+B. Maximum
+C. Varies
+D. Zero
+60.
+If a hole is bored along the diameter of the earth and a stone is dropped into hole
+A. The stone reaches the center of the earth and stops there
+B. The stone reaches the other side of the earth and stops there
+C. The stone executes simple harmonic motion about the center of the earth
+D. The stone reaches the other side of the earth and escapes into space
+61.
+The acceleration of a particle in S.H.M is
+A. Always zero
+B. Maximum at the extreme position
+C. Always constant
+D. Maximum at the equilibrium position
+62.
+A small body of mass 0.10 kg is executing S.H.M of amplitude 1.0 m and period 0.20 sec.
+The maximum force acting on it is
+A. 98.596 N
+B. 100.2 N
+C. 985.96 N
+D. 76.23 N
+63.
+A particle is executing simple harmonic motion with an amplitude of o.o2 meter and
+frequency 5o Hz. The maximum acceleration of the particle is
+A. 100 m/s2
+B. 200 m/s2
+C. 100 π2 m/s2
+D. 100 π2 m/s2
+64.
+Which one of the following statements is true for the speed v and the acceleration a of a
+particle executing simple harmonic motion
+A. When vis maximum, a is maximum
+B. Value of a is zero, whatever may be the value of v
+C. When vis zero, a is zero
+D. When vis maximum, a is zero
+65.
+Particle executes simple harmonic motion along a straight line with an amplitude A. The
+potential energy is maximum when the displacement is
+A. ±A
+B. ±A/2
+C. Zero
+D. ± A/V2
+66.
+A particle is vibrating in a simple harmonic motion with an amplitude of 4 cm. At what
+displacement from the equilibrium position, is its energy is half potential and half
+kinetic
+A. 1 cm
+B. 3 cm
+C. V2cm
+D. 2V2 cm
+Scanned with CamScanner
+
+=== PAGE 8 ===
+67.
+The total energy of the body executing S.H.M is E. Then the kinetic energy when the
+displacement is half of the amplitude, is
+E-2
+A.
+B. 3E
+E-
+C.
+D.
+68.
+The total energy of a particle, executing simple harmonic motion is
+A. α x
+B. Independent of x
+C. α x2
+D. α x1/2
+69.
+When the potential energy of a particle executing simple harmonic motion is one-fourth
+of its maximum value during the oscillation, the displacement of the particle from the
+equilibrium position in terms of its amplitude a is
+A. 
+B.
+C.
+D.
+70.
+When the displacement is half the amplitude, the ratio of potential energy to the total
+energy is
+A. 1/2
+B. 3/4
+C. 1/4
+D. 1/8
+71.
+When the displacement is half the amplitude, the ratio of potential energy to the total
+energy is
+A. 1/2
+B. 3/4
+C. 1/4
+D.1/8
+72.
+The P.E. of a particle executing S.H.M at a distance x from its equilibrium position is
+B. mw2(a² - x2)
+C.
+D. Zero
+73.
+For an S.H.M, amplitude is 6 cm. If instantaneous potential energy is half the total
+energy, then distance of particle from its mean position is
+A. 3 cm
+B. 5.8 cm
+C. 4.2 cm
+D. 6 cm
+74.
+A particle is executing simple harmonic position with frequency f. The frequency at
+which its kinetic energy change into potential energy is
+A. f/2
+B. 2 f
+C. f
+D. 4 f
+75.
+The total energy of a particle executing S.H.M is 80 J. what is the potential energy when
+the particle is at a distance of 3/4 of amplitude from the mean position
+A. 60 J
+B. 40J
+C. 10J
+D. 45J
+76.
+following statements is true
+B. T.E is zero when x = O
+A. P.E is maximum when x = 0
+C. K.E is maximum when x = 0
+D. P.E is maximum when x is maximum
+77.
+harmonic motion depends on its (1) Amplitude (2) Period (3) Displacement, of these
+statements
+A. (1) and (2) correct
+B. (1) and (3) correct
+C. (2) and (3) correct
+D. (1), (2) and (3) are correct
+Scanned with CamScanner
+
+=== PAGE 9 ===
+78.
+The amplitude of a particle executing S.H.M is made three-fourth keeping its time period
+constant. Its total energy will be
+B. 是E
+A.
+22
+16
+C.
+D. None of these
+79.
+The length of a second pendulum is
+A. 99.8 cm
+B. 100 cm
+c. 99 cm
+D. None of these
+80.
+A particle of mass m is hanging vertically by an ideal spring of force constant K. If the
+mass is made to oscillate vertically, its total energy is
+A. Maximum at extreme position
+B. Minimum at mean position
+C. Maximum at mean position
+D. Same at all position
+81.
+The maximum speed of a particle executing S.H.M is 1 m/s and its maximum
+acceleration is 1.57 m/sec2. The time period of the particle will be
+A. 
+B. 2 sec
+C. 1.57 sec
+D. 4 sec
+82.
+The acceleration of a particle performing S.H.M is 12 cm/sec2 at a distance of 3 cm from
+the mean position. Its time period is
+A. 0.5 sec
+B. 2.0 sec
+C. 1.0 sec
+D. 3.14 sec
+83.
+To make the frequency double of an oscillator, we have to
+A. Double the mass
+B. Quadruple the mass
+C. Half the mass
+D. Reduce the mass to one-fourth
+84.
+What is constant in S.H.M
+A. Restoring force
+B. Potential energy
+C. Kinetic energy
+D. Periodic time
+85.
+Mark the wrong statement
+A. All S.H.M have fixed time period
+B. All motion having same time period are S.H.M
+C. In S.H.M total energy is proportional to square of amplitude
+D. Phase constant of S.H.M depends upon initial conditions
+86.
+The period of oscillation of a simple pendulum of constant length at earth surface is T.
+Its period inside a mine is
+A. Greater than T
+B. Equal to T
+C. Less than T
+D. Cannot be compared
+87.
+A pendulum suspended from the ceiling of a train has a period T, when the train is at
+rest. When the train is accelerating with a uniform acceleration a, the period of
+oscillation will
+A. Increase
+B. Remains unaffected
+C. Decrease
+D.Becomeinfinite
+88.
+Which of the following statements is not true? In the case of a simple pendulum for small
+amplitudes the period of oscillation is
+A. Directly proportional to square of the length of the pendulum
+B. Inversely proportional to the square of the acceleration due to gravity
+C. Dependent on the mass, size and material of the bob
+D. Independent of the amplitude
+Scanned with CamScanner
+
+=== PAGE 10 ===
+89.
+The time period of a second's pendulum is 2 sec. The spherical bob which is empty from
+inside has a mass of 50 gm. This is now replaced by another solid bob of same radius but
+having different mass of 100 gm. The new time period will be
+A. 4 sec
+B. 2 sec
+C. 1 sec
+D. 8 sec
+90.
+The period of simple pendulum is measured as T in a stationary lift. If the lift moves
+upwards with an acceleration of 5 g, the period will be
+A. The same
+B. Decreased by 2/3 times
+C. Increased by 3/5
+D. None of the above
+91.
+A simple pendulum executing S.H.M is falling freely along with the support. Then
+A. Its periodic time decreases
+B. It does not oscillate at all
+C. Its periodic time increases
+D. None of these
+92.
+The time period of a simple pendulum is 2 sec. If its length is increased 4 times, then its
+period becomes
+A. 16 sec
+B. 8 sec
+C. 12 sec
+D. 4 sec
+93.
+If the metal bob of a simple pendulum is replaced by a wooden bob, then its time period
+will
+A. Increase
+B. Remain the same
+C. Decrease
+D. First increase then decrease
+94.
+In a simple pendulum, the period of oscillation T is related to length of the pendulum I as
+A.
+= constant
+B.
+12
+D.
+C.
+ = constant
+T2
+= constant
+95.
+In a second's pendulum, mass of bob is 30 gm. If it is replaced by 90 gm mass. Then its
+time period will
+B. 4 sec
+A. 1 sec
+C. 2 sec
+D. 3 sec
+96.
+The time period of a simple pendulum when it is made to oscillate on the surface of
+moon
+B. Remains unchanged
+A. Increase
+D. Becomes infinite
+C. Decrease
+The time period of a simple pendulum in a lift descending with constant acceleration g is
+97.
+B. Zero
+A. T = 2π
+D. Infinite
+C. T = 2π
+98.
+lift is stationary is T. Then frequency of oscillation, when the lift falls freely, will be
+B. 1/T
+A. Zero
+D. None of these
+C. T
+99.
+ To show that a simple pendulum executes simple harmonic motion, it is necessary to
+assume that
+A. Length of the pendulum is small
+B. Amplitude of oscillation is small
+D. Acceleration due to gravity is small
+C. Mass of the pendulum is small
+Scanned with CamScanner
+
+=== PAGE 11 ===
+100.
+A. Increasing amplitude
+B. Decreasing amplitude
+C. Constant amplitude
+D. First C then A
+101.
+A simple pendulum is vibrating in an air-flled chamber; it will oscillate with
+A. Increasing amplitude
+B. Decreasing amplitude
+C. Constant amplitude
+D. First C then A
+102.
+The vertical extension in a light spring by a weight of 1 kg suspended from the wire is
+9.8 cm. The period of oscillation
+A. 20 π sec
+B. 2 π/10 sec
+C. 2 T sec
+D. 200 T sec
+103.
+A simple pendulum is set into vibrations. The bob of the pendulum comes to rest after
+some time due to
+A. Air friction
+B. Weight of the bob
+C. Moment of inertia
+D. Combination of all the above
+104.
+Graph between velocity and displacement of a particle, executing S.H.M is
+A. A straight-line
+B. A hyperbola
+C. A parabola
+D. An ellipse
+105.
+The graph shows the variation of displacement of a particle executing S.H.M with time.
+We infer from this graph that
+T/2
+T/4
+3T/4
+A. The force is zero at time 3T/4
+B. The velocity is maximum at time T/2
+C. The acceleration is maximum at time T
+D. The P.E is equal to total energy at time T/2
+106.
+ For a simple pendulum the graph between L and T will be
+A. Hyperbola
+B. A curved line
+C. Parabola
+D. A straight line
+107.
+ In case of simple pendulum, time period versus length is depicted by
+A.
+B.
+C.
+D.
+Scanned with CamScanner
+
+=== PAGE 12 ===
+108.
+ The displacement of Simple Harmonic Oscillator of amplitude 'xo' in one time period is
+A. Xo
+B. 2 Xo
+C. 4 xo
+D. Zero
+109.
+A simple harmonic oscillator has a time period of 0.5 seconds. Which equation relates its
+acceleration'a'with displacement'x'
+A. a = -16π?x
+C. -22x
+D. 
+110.
+A. 1 cm
+B. 4 cm
+C. 5.6 cm
+D. 8 cm
+111.
+If the equation of S.H.M becomes x = -x sin  then value of initial phase must be
+A. 900
+B. 600
+C. 1800
+D. 2700
+112.
+If amplitude of S.H.M is doubled then speed at mean position will be
+A. 2 v
+B. 3 v
+C. 4 v
+D. V
+113.
+ The angular frequency of mass spring system
+B.
+A.
+LKI
+C.
+D.
+114.
+A body moves with simple harmonic motion and makes'n' complete oscillations in one
+second. What is the angular frequency?
+Irad s-1
+A. Tπt rad s-1
+B.
+2 rad s-1
+C. 2πn rad s-1
+D.
+115.
+The phase difference between the velocity and displacement of a particle executing
+S.H.M is
+A. π/2 radian
+B. Tπ radian
+C. 2π radian
+D. Zero
+116.
+A. 3:2
+B. 4:3
+C. 1:3
+D. 3:1
+117.
+A second pendulum is taken to the center of earth its frequency becomes
+A. f > 0.5 Hz
+B. f < 0.5 Hz
+C. f = 0 Hz
+D. Remains same
+118.
+the lift descends at steady speed the period is T1 and when it descends with constant
+downward acceleration the period is T2 which one of the following is correct
+A. To = T1 = T2
+B. To< T1< T2
+C. To= T1 < T2
+D. To> T1 > T2
+119.
+Total energy of s.H.M at mean position is equal to
+A. K.E
+B. P.E
+C. Zero
+D. None of these
+Scanned with CamScanner
+
+=== PAGE 13 ===
+120.
+pendulums are filled with two divisions of lead and copper as shown. Which of them will
+have maximum value of time period?
+Copper
+Lead
+Lead
+B.
+A.
+Copper
+Copper
+C.
+D. All have same time period
+Lead
+when its amplitude is 0.16 m. Its force constant is
+A. 1.0 Nm-1
+B. 4.0 Nm-1
+C. 8.0 Nm-1
+D. 16.0 Nm-1
+122.
+ A body performing simple harmonic motion has a displacement 'x' given by the equation
+X = 30 sin 5ot, where 't' is the time in seconds. What is the frequency of oscillation?
+A. 0.020 Hz
+B. 8.0 Hz
+C. 0.13 Hz
+D. 30 Hz
+123.
+A horizontal mass spring system is vibrating with an amplitude of V3 cm. Its
+displacement while moving from mean position towards extreme position at t : 1 sec if
+- Nm-1kg-1 will be
+V3
+A.
+B. V2/3 cm
+C.
+D. 3/2 cm
+124.
+What is the displacement of a vibrating object after 2 sec; if the equation for its position
+as a function of time is x = 2 sin(π/8)t
+A.
+C. 2 m
+D. V2 m
+125.
+A block attached to an ideal spring undergoes simple harmonic motion. The acceleration
+of the block has its maximum magnitude at the point where
+A. The speed is the maximum
+B. The potential energy is the minimum
+C. The speed is the minimum
+D. The restoring force is the minimum
+126.
+ The acceleration of a projection on the diameter for a particle moving along a circle is
+A. w?x
+B. wx2
+C. -w2x
+D. -wx2
+Scanned with CamScanner
+
+=== PAGE 14 ===
+127. The graph represents
+Velocity
+Time
+A. Motion of a simple pendulum starting from mean position
+B. Motion of a simple pendulum starting from extreme position
+C. Simple pendulum describing a horizontal circle
+D. None of the above
+128.
+A student measures the maximum speed of a block undergoing simple harmonic
+oscillations of amplitude A on the end of an ideal spring. If the block is replaced by one
+with twice the mass but the amplitude of its oscillations remains the same, then the
+maximum speed of the block will
+A. Decrease by a factor of 4
+B. Decrease by a factor of 2
+C. Decrease by a factor of v2
+D. Remain the same
+129.
+ A simple pendulum of frequency f is dropped from a certain height along with its
+support so that it falls freely under gravity. The frequency of oscillations of the falling
+pendulum will
+A. Remain equal to f
+B. Become greater than f
+C. Become less than f
+D. Become zero
+130.
+angular displacement of 5o and period T. If the same pendulum is given a maximum
+angular displacement of 10o, then which of the following best gives the period of the
+oscillations?
+A. T
+C. T
+D. TV2
+131.
+ A simple pendulum of frequency f has a metal bob. If the bob is charged negatively and is
+allowed to oscillate with a positively charged plate placed under it, the frequency will
+A. Remain equal to f
+B. Become less than f
+C. Become more than f
+D. Become zero
+132.
+A student is performing a lab experiment on simple harmonic motion. She has two
+miand m2). If k1 = 2k2 and m1 = 2m2, which of the following combinations would give
+the student the spring-block simple harmonic oscillator with the shortest period?
+A. The spring with force constant ki and the block of mass m1
+B. The spring with force constant ki and the block of mass m2
+C. The spring with force constant k2 and the block of mass m1
+D. The spring with force constant k2 and the block of mass m2
+The length of second's pendulum on the surface of earth is 1 m, its length on the surface
+133.
+of the moon, where g is 1/6th value of g on the earth is
+A. Remain same
+B. 6 m
+C. 1/6 m
+D. 1/36 m
+134.
+If length of a pendulum becomes sixteen times, then its time period will become
+A. Four times
+B. Six times
+C. Eight times
+D. Two times
+Scanned with CamScanner
+
+=== PAGE 15 ===
+135.
+ The force responsible for the vibratory motion of the simple pendulum is
+A. mg sin
+B. mg cos O
+C. mg tan 
+D. mg
+136.
+ The tension in the spring of simple pendulum is
+A. Constant
+B. Maximum at the extreme position
+C. Maximum at the mean position
+D. Zero at the mean position
+137.
+ The tension in the spring of simple pendulum is
+A. Constant
+B. Minimum at the extreme position but non zero
+C. Maximum at the extreme position
+D. Zero at the mean position
+138.
+The SI unit of force constant is identical with that of
+A. Force
+B. Pressure
+C. Surface tension
+D. Loudness
+139.
+When the amplitude of a SHM become thrice, its energy become
+A. Double
+B. Nine times
+C. One half
+D. three times
+140.
+A particle oscillating in simple harmonic motion is
+A. Never in equilibrium because there is always a force
+B. Never in equilibrium because it is in motion
+C. In equilibrium at the center of its path because the acceleration is zero there
+D. In equilibrium at the ends of its path because its velocity is zero there
+141.
+For what displacement the K.E. of SHM becomes 3/4 of its maximum value?
+A. x = Xo
+B. × = 
+D. X =
+142.
+A uniform spring has a certain mass suspended from it and its period for vertical
+oscillations is Ti. The spring is now cut into two equal halves and the same mass is
+suspended from one of the halves. The period of vertical oscillations now is T2. The ratio
+Tlis
+T2
+A.1
+C. 2
+D. V2
+143.
+If a hollow bob of a simple pendulum be filled with mercury that drains out slowly, its
+time period
+A. Increases continuously
+B. Decreases continuously
+C. Remain same
+D. First increases then decreases
+144.
+The displacement of SHM is written as x = Xo sin wt. If displacement is written as x =
+Xo cos wt then phase constant will be equal to
+A. 00
+B. 450
+C. 900
+D. 1800
+145.
+K.E. and P.E. of a spring mass system executing SHM become equal at which
+displacement? (A being the amplitude)
+B.
+A. ±V2A
+D.
+Scanned with CamScanner
+
+=== PAGE 16 ===
+155.
+If an oscillator starts vibrating from negative extreme, its phase constant will be
+rad
+B.  rad
+D. 00
+156.
+For a simple pendulum the restoring force is caused by
+A. Gravity
+B. Spring
+C. Hand
+D. All of these
+157.
+A simple harmonic oscillator has a time period of 10 seconds. Which equation relates is
+acceleration a and displacement x?
+B. a =
+A. a = -10x
+C. a = -(20π)2x
+D. a = -(20π)x
+shows the variation with displacement r of force F?
+A.
+B.
+C.
+D.
+159. A pendulum clock is set to give correct time at sea level. This clock is moved to a hill
+station. In order to keep correct time on the hill station, length of pendulum
+A. Has to be reduced
+B. Has to increased
+C. Need no adjustment
+D. Need no adjustment but its mass has to be increased
+160.
+The distance covered by a body in one complete vibration is 20 cm. What is the
+amplitude of body
+A. 10 cm
+B. 5 cm
+C. 15 cm
+D. 7.5 cm
+161.
+If the mass of the spring-mass oscillator become half then squared frequency will be
+A. Quadruple
+B. Half
+C. Double
+D. Remain same
+162.
+ The time period of a simple pendulum measured inside a stationary lift is T. If the lift
+starts accelerating upwards with an acceleration g/3, the time period will be
+A. V3T
+B.
+D.
+Scanned with CamScanner
+
+=== PAGE 17 ===
+at resonance
+163.The energy absorbed by a body is
+B. Minimum only
+A. Maximum as well minimum
+D. Zero
+C. Maximum only
+164.
+A glider is oscillating in SHM on an air track with an amplitude A. You slow it so that its
+amplitude becomes half. Find the total mechanical energy in terms of previous value
+A. V/2
+B. 1/3
+C. 1/V5
+D. 1/4
+165.
+The time taken for a pendulum to swing from X (Mean Point) to Y (Extreme Point) is
+2.5s, then its frequency is
+二 Hz
+1 Hz
+A. 
+B.
+1.5
+二 HZ
+C.
+D.
+166.
+A spring of constant K is cut into two parts by the ratio of length 1:2. The spring constant
+of larger one is
+K-2#
+B.
+A.
+2K
+3K
+D.
+167.
+ The acceleration of a projection on the diameter for a particle moving along a circle is
+A. w?x
+B. wx?
+C. -w?x
+D. -wx?
+168.
+A mass of 0.5 kg is suspended from a spring. The spring is stretched by 0.0980m. Its
+spring constant will be
+A. 1 Nm-1
+B. 50 Nm-1
+C. 5 Nm-1
+D. 0.5Nm-1
+169.
+Two springs are connected to a block of mass M placed on friction less surface as shown
+in the figure.
+If both the spring have a spring constant K, the frequency of oscillation of block is
+B.
+A.
+2M
+2K
+D.
+C.
+170.An oscillator motion must be simple harmonic if:
+A. The motion along the arc of a circle
+B. The potential energy is equal to the kinetic energy
+C. The acceleration varies sinusoidally with time
+D. The amplitude is small
+Scanned with CamScanner
+
+=== PAGE 18 ===
+171.
+ A simple pendulum is oscillating in an elevator having time period T, as the elevator
+accelerates upward with a=g/4, then the time period will be
+V3
+A. T/2
+B.
+D.
+172.
+The velocity-time diagram of a harmonic oscillator is shown in the adjoining figure. The
+frequency ofoscillation is
+V(m/sec)
++4
++2-
+0.02
+10.04
+0.01
+/0.03
+t (in sec.)>
+-2-
+-4.
+A. 50 Hz
+B. 33.3 Hz
+C. 25 Hz
+D. 25.5 Hz
+173.  As a body performs S.H.M., its potential energy U varies with time as indicated in
+A.
+B.
+C.
+D.
+174. A body executing simple harmonic motion has a maximum acceleration equal to 24 m/s2
+and maximum velocity equal to 16 m/s. The amplitude of the simple harmonic motion is
+A. 3/32 m
+B. 32/3 m
+C. 1024/9 m
+D. 64/9 m
+175. A body performs S.H.M. Its kinetic energy K varies with time t as indicated by graph
+KEt
+KEtt
+A.
+B.
+KE
+C.
+D.
+Scanned with CamScanner
+
+=== PAGE 19 ===
+176.  Which of the following is a necessary and sufficient condition for S.H.M.
+A. Proportionality between acceleration and displacement from equilibrium position
+B. Proportionality between restoring force and displacement from equilibrium position
+C. Constant acceleration
+D. Constant period
+177.
+Which one of the following statements is true for the speed v and the acceleration a of a
+particle executing simple harmonic motion
+A. Value of a is zero, whatever may be the value of v
+B. When v is zero, a is zero
+C. When vis maximum, a is zero
+D. When vis maximum, a is maximum
+178.
+Which of the given equation is correct in SHM
+A. T.E =↓kA2
+B. T. E = K. Emax at MP
+C. T. E = P.Emax at EP
+D. All are correct
+179.
+ Three identical springs A, B, C are shown in the figure below. When a 4 kg weight is hung
+on A, it descends by 1 cm. When a 6 kg weight is hung on C, it will descend by
+4 kg
+6 kg
+A. 1.5 cm
+B. 3.0 cm
+C. 4.5 cm
+D. 6.0 cm
+180.
+The potential energy of a particle executing S.H.M. is 3.5 J, when its displacement is half
+of amplitude. The total energy of the particle be
+A. 14J
+B. 7J
+D. 12J
+C. 28J
+181.
+There is a body having mass m and performing S.H.M. with amplitude a. There is a
+upon
+A. K,x
+B. K, a, X
+C. K, a, v
+D. K,a
+182.
+When K.E of SHM is maximum, its
+A. P.Eis zero
+B. Acceleration is zero :
+C. Restoring force is zero
+D. All P.E., acceleration and restoring force are zero
+Scanned with CamScanner
+
+=== PAGE 20 ===
+183.  A body of mass m hangs from three springs each of spring constant K as shown in fig. If
+the mass is slightly displaced and let go, the time period of oscillations of system is:
+A. 2
+B.
+3k
+2k
+2m
+3k
+C. 2T
+D. 2
+3k
+184. A particle executes free simple harmonic motion of time period T. The time period with
+which the potential energy oscillates is:
+A. T/2
+B. T
+C. 2T
+D. 00
+185.
+ The kinetic energy of a particle executing S.H.M. is 16 J when it is at its mean position. If
+the mass of the particle is 0.32 kg, then what is the maximum velocity of the particle
+A. 5 m/s
+B. 15 m/s
+C. 20 m/s
+D. 10 m/s
+186.
+In case of a forced vibration, the resonance wave becomes very sharp when the
+A. Applied periodic force is small
+B. Quality factor is small
+C. Damping forceis small
+D. Restoring is small
+187.  A simple pendulum is oscillating without damping. When the displacement of the bob is
+less than maximum, its acceleration vector a, is correctly shown in fig.
+A.
+B.
+C.
+D.
+188.  A pendulum suspended from the ceiling of a train has a period T, when the train is at
+rest. When the train is decelerating with a uniform acceleration a, the period of
+oscillation will
+A.Increases
+B. Decreases
+C. Remain same
+D. None of these
+Scanned with CamScanner
+
+=== PAGE 21 ===
+189.
+In case of a simple pendulum, the cause of damping is
+A. Drag force of air
+B. Gravity
+C. Tension in string
+D. None of these
+190.
+If length of a pendulum becomes 42 times, then its time period will become
+A. Four times
+B. Six times
+C. Eight times
+D. Two times
+191.
+A simple pendulum executes SHM from x = O with an amplitude Xo and time period T, the
+speed of the pendulum will be when x =
+IXoV3
+A.
+B.
+IXoV3
+2T
+C.
+32x0V3
+D. 
+192.
+The time period of a simple pendulum is 2 sec. If its iength is increased 4 times, then its
+period becomes
+A. 16 sec
+B. 4 sec
+C. 8 sec
+D. 12 sec
+193.
+A simple pendulum is executing simple harmonic motion with a time period T. If the
+length of the pendulum is increased by 21 %, the percentage increase in the time period
+of the pendulum of increased length is
+A. 10 %
+B. 21 %
+C. 30 %
+D. 50 %
+194.
+If the length of simple pendulum is increased by 300 %, then the time period will be
+increased by
+A. 100 %
+B. 200 %
+C. 300 %
+D. 400 %
+195.
+A particle executes S.H.M. with a period of 6 second and amplitude of 3 cm. Its maximum
+speed in cm/sec is
+A. T/2
+B. T
+C. 2T
+D. 3T
+196.
+If the displacement of a particle executing SHM is given by y = 0.30sin(220t+0.64) in
+meter, then the frequency and maximum velocity of the particle is
+A. 35 Hz, 66 m/s
+B. 45 Hz, 66 m/s
+C. 58 Hz, 113 m/s
+D. 35 Hz, 132 m/s
+197.
+ Two particles P and Q starts from origin and execute simple harmonic motion along X-
+axis with same amplitude but with periods 3 seconds and 6 seconds respectively. The
+ratio of the velocities of P and Q when they meet is
+A. 1:2
+B. 2:1
+C. 2:3
+D. 3:2
+A particle executing simple harmonic motion with amplitude of 0.1 m. At a certain
+198.
+instant when its displacement is 0.02 m, its acceleration is 0.5 m/s2. The maximum
+velocity of the particle is (in m/s)
+A. 0.01
+B. 0.05
+C. 0.5
+D. 0.25
+ A particle is performing simple harmonic motion with amplitude A and angular velocity
+199.
+w. The ratio of maximum velocity to maximum acceleration is
+A. w
+B. 2w
+C. 1/w
+D. 2/w
+Scanned with CamScanner
+
+=== PAGE 22 ===
+. What will be its time period on
+Ng
+the surface of moon?
+A. T
+B. T
+C. 2T
+D. V6T
+201.
+A machine part is undergoing SHM with a frequency of 5 Hz and amplitude 1.8 cm. How
+long does it take the part to go from x = 0 to x = -1.8 cm?
+A. 
+B. 
+sec
+20
+sec
+15
+C.
+D. 
+sec
+30
+202.
+ The work done by a simple pendulum in one complete oscillation is
+A. Equal to Ek
+B. Equal to U
+C. Zero
+D. Equal to U + Ek
+203.
+Which of the following is not essential for the free oscillations of a mass attached to
+Spring?
+A. Elasticity
+B. Gravity
+C. Inertia
+D. Restoring force
+204.
+Restoring force in SHM is
+A. Conservative
+B.Non-conservative
+C. Frictional
+D. Centripetal
+205.
+The time period of a simple pendulum as seen by an astronaut in a space ship is
+A. 84.6 mints
+B. 2 sec
+C. 8
+D. 0
+206.
+The displacement equation of an oscillator is y = 5 sin(0. 2tt + 0. 5π) in S.I units the
+time period of oscillation is
+A. 10 sec
+B. 0.2 sec
+C. 1 sec
+D. 0.5 sec
+207. A
+A body falling freely on a planet covers 8 m in 2 sec. The time period of a one meter long
+simple pendulum on this planet will be
+A. 1.57 sec
+B. 9.28 sec
+C. 3.14 sec
+D. None
+208.
+Resonance is said to be taken place when:
+A.
+Forcing power is maximum
+B.
+Forcing amplitude is maximum
+C.
+The damping coefficient of the forces body is minimum
+D.
+Forced frequency is equal to natural frequency of the forced body
+A force is 20 N is applied on an elastic spring. If the extension produced in the spring is
+209.
+10 cm, the spring constant of the spring is:
+A. 14 Nm-1
+B. 18 Nm-1
+C. 200 Nm-1
+D. 200 Nm
+If a point mass 'm' is moving on a circle of radius xo with a constant angular velocity 'w',
+210.
+where the period of oscillation is 2π
+and the displacement is 'x' then the kinetic
+energy of particle at any instant is:
+A. ↓ kx?
+B.
+c.k(xo2 - x2)
+D. None of these
+Scanned with CamScanner
+
+=== PAGE 23 ===
+211. The time period of a simple pendulum of length t is given by T = 2
+If the length of
+pendulum is increased by four times its initial length. Then the new time period will be:
+A. 2T
+B. 4π
+Vg
+C. 2T
+D. 2T
+4g
+212.
+How long must be the length of a simple pendulum in order to have a period of one
+second
+A. 0.25 m
+B. 0.50 m
+C. 1 m
+D. 0.25 cm
+213.
+A spring of harmonic oscillator is cut into two equal halves. If the same force is applied
+on a full and a half spring respectively, then the spring constant of halved spring will:
+A. increase by two times that of first spring
+C. remains constant
+C. decrease by half time that of first spring
+D. increase by half time that of first spring
+214.
+A particle of mass 200g executes S.H.M. The restoring force is provided by a spring of
+force constant 8o Nm-1. The time period of oscillation is:
+A. 0.31 sec
+B. 0.15 sec
+C. 0.05 sec
+D. 0.02 sec
+215.
+The restoring force is directly proportional to the displacement of the system from its
+equilibrium position, it is called:
+A. Newton's first law
+B. Bilal's law
+C. Hook's Law
+D.Stroke's Law
+216.
+When simple pendulum swings, which of the following quantity does not become zero
+throughout the oscillation:
+A. mass of pendulum
+B. momentum of pendulum
+C. acceleration of pendulum
+D. velocity of pendulum
+217.
+Wave form of s.H.M is:
+A. sine wave
+B. pulsed wave
+C. square wave
+D. saw tooth wave
+If the mass of a simple pendulum is reduced to one by ninth of its initial value, its time
+218.
+period:
+A. becomes double
+B. reduces to half
+C. becomes 1/4th
+D. remains same
+219.
+At extreme position during the vibration of a body executing S.H.M:
+A. P.E is maximum and K.E is minimum
+B. P.E is minimum and K.E is maximum
+C. Both P.E and K.E are maximum
+D. Both P.E and K.E are minimum
+220.
+Which of the following law remains valid in a vibratory motion (S.H.M)?
+A. law of conservation of momentum
+B. law of conservation of energy
+C. law of conservation of angular momentum
+D. law of conservation of charge
+221.
+When quarter of the cycle is completed by a body in a circular motion, the phase of
+vibration is:
+A. 0°
+B. 90° ( radian)
+C. 180° (rt radian)
+D. 270°( radian)
+Scanned with CamScanner
+
+=== PAGE 24 ===
+222.
+In a simple harmonic motion, which of the following does not hold:
+A.
+The force on the particle is maximum at the ends
+B.
+The acceleration is maximum at the mean position
+C.
+The potential energy is maximum at the mean position
+D.
+The kinetic energy is maximum at the mean position
+223.
+In a simple harmonic motion, the kinetic energy and the potential energy, are such that
+throughout the motion (if air resistance is zero):
+A. K.E remains constant
+B. P.E remains constant
+C. K.E/P.E. is constant
+D.K.E+P.Eremains constant
+224.
+The total energy of a particle executing S.H.M of amplitude A is proportional to:
+A. A2
+B. A-2
+C. A
+D.J
+225.
+A simple pendulum is oscillating in a lift. If the lift starts moving upwards with a uniform
+acceleration, the period will:
+A.
+Remain unaffected
+B.
+Be shorter
+C.
+Be longer
+D.
+May be shorter or longer, depending on the magnitude of acceleration
+226.
+A body of mass 5g is executing S.H.M with amplitude 10 cm. Its maximum velocity of 100
+cm/s. Its velocity will be 50 cm/s at a displacement from the mean position equal to:
+A. 5 cm
+B. 5V3 cm
+C. 10 cm
+D. 10V3 cm
+227.
+A particle executing S.H.M has an acceleration of 64cm/s2 when its displacement is 4cm.
+Its time period, in seconds is:
+A. T/2
+B. π/4
+C. TT
+D. 2Tt
+228.
+The frequency of the second pendulum is:
+A. 0.5 Hertz
+B. 1 Hertz
+C. 1.5 Hertz
+D. 2 Hertz
+229.
+If a given spring of spring constant (k) is cut into four identical segments, the spring
+constant of each segment is:
+A. k/2
+B. k/3
+C. 3k
+D. 4k
+230.
+A particle of mass 0.5 kg executes S.H.M. Its energy is 0.04J. If its time period is t
+seconds, its amplitude is:
+A. 10 cm
+B. 15 cm
+C. 20 cm
+D.40 cm
+231.
+When a body attached with a spring has no displacement from its mean position then
+that position of the body is known as:
+A. Extreme position
+B. Equilibrium position
+C. Zero position
+D. Initial position
+232.A
+ A particle executing S.H.M has an amplitude of 6 cm. its acceleration at a distance of 2 cm
+from the mean position is 8cms-2. The maximum speed of the particle is:
+A. 8 cms-1
+B. 12 cms-1
+C. 16 cms-1
+D. 24 cms-1
+Scanned with CamScanner
+
+=== PAGE 25 ===
+233.  The phase angle between the projection of uniform circular motion on two mutually
+perpendicular diameter is:
+A. T/2
+B. 3/4
+C. TT
+D. zero
+234.
+The maximum distance of vibrating body from the mean position when the body is
+executing S.H.M is called:
+A. Displacement
+B. Time period
+C. Frequency
+D. Amplitude
+235.
+The relation between frequency and time period T is:
+A. f = 1/T
+B. f = 2πT
+C. f = 1/2πT
+D. f = T/2↑
+236.
+The angular speed of the mass attached to a spring is:
+A. w = 1/2π /m/k
+B. w = 2π/m/k
+C. w = /k/m
+D. w = 2π/k/m
+237.
+In S.H.M, the velocity of particle is minimum at:
+A.
+Extreme position
+B.
+Mean position
+C.
+Between mean and extreme position on the right side
+D.
+Between mean and extreme position on the left side
+238.
+In the equation of S.H.M, a = -w2x negative sign indicates the direction of motion of
+particle is always:
+A. away from mean position
+B. perpendicular to mean position
+C. towards mean position
+D. towards or away from mean position
+239.
+When the bob of a simple pendulum is at the mean position, its K.E is:
+A. negative
+B. Maximum
+C. Minimum
+D.Zero
+240.
+The oscillations in which the amplitude decreases steadily with time are called:
+A. Simple oscillations
+B. Damped oscillation
+C. Undamped oscillations
+D. Forced oscillations
+241.
+The type of vibratory motion whose instantaneous acceleration at any distance x from
+the mean position is proportional to x and always directed towards the mean position is
+called:
+B. Torque
+A. None
+D. Simple harmonic motion
+C. Oscillatory motion
+242.
+Frequency and time period are related as:
+B. fT-2 = 1
+A. fT-1 = 1
+D. fT = 1
+C. f1T = 1
+243.
+The dimensions of spring constant are:
+B. MT-2
+A. MLT-2
+D. ML2
+C. MLT-1
+If the period of oscillation of mass (M) suspended from a spring is 2s, then the period of
+244.
+mass 16M will be:
+B. 2 s
+A. 4 s
+D.8 s
+C.6 s
+Scanned with CamScanner
+
+=== PAGE 26 ===
+245.
+The projection of a particle moving in a circle executes:
+A. rotatory motion
+B. angular motion
+C. S.H.M
+D. circular motion
+246.
+Which of the following does not exhibit S.H.M?
+A.
+A mass attached to a spring when released
+B.
+A train shunting between two terminals
+C.
+The projection of a point describing uniform circular motion
+D.
+A simple pendulum
+247.
+to:
+A. a restoring force
+B. force of gravity
+C. acceleration due to gravity
+D. driven force
+248.
+ The relation between time period T of a body executing S.H.M and its angular frequency
+w is
+A. T = 21
+B. T = 2↑W
+C. T = 
+D. T = TW
+249.
+When a body is performing S.H.M, its acceleration is:
+A.
+Inversely proportional to the displacement
+B.
+Directly proportional to the applied force
+C.
+Directly proportional to the amplitude
+D.
+Directly proportional to the displacement and oppositely directed
+250.
+When a mass attached to one end of a spring is displaced through a distance x, then the
+force F exerted on the spring varies as:
+B. F α.
+A. F α x2
+x2
+C. Fα1
+D. Fαx
+251.
+Resonance phenomena in a vibrating body may:
+A. increases the amplitude
+B. decrease the amplitude
+C. not affect the amplitude
+D. both (a) & (b)
+252.
+In the case of forced oscillations, the frequency of oscillation is:
+A. the natural damped frequency
+B. the natural undamped frequency
+C. The frequency of the external periodic force
+D. zero
+253.
+Energy of a free harmonic oscillator is:
+A.
+Totally potential at either extreme position
+B.
+Totally kinetic at the mean position
+C.
+Partly potential and partly kinetic in between the mean position and either extreme
+position
+D.
+All of these
+254.
+In an isolated spring-mass system total energy is:
+A. variable
+B. constant
+C. low
+D. high
+255.
+A simple harmonic oscillator has a period of 0.02 sec and an amplitude of 0.2m. The
+magnitude of the velocity in m/s at the center of oscillation is:
+A. 20π
+B. 40π
+C. 60π
+D. 80
+Scanned with CamScanner
+
+=== PAGE 27 ===
+256.
+Instantaneous acceleration of a system executing S.H.M is directed:
+A. towards the mean position
+B. away from the mean position
+C. perpendicular to the mean position
+D. none of these
+257.
+For a simple pendulum the graph between L and T2 is:
+A. Straight line
+B. Parabola
+C. Curve
+D. Ellipse
+258.
+An example of forced oscillations is:
+A. the pendulum of a clock
+B. the windscreen-wiper
+C. a plucked sonometer wire
+D. a sonometer wire excited by a tuning fork
+259.
+The process whereby energy is dissipated form the oscillating system is called:
+A. oscillation
+B. resonance
+C. damping
+D. reflection
+260.
+The maximum velocity of 1kg mass attached to a spring constant of 1 Nm-1 up to the
+displacement of 5cm is:
+A. 1m/s
+B. 0.01m/s
+C. 5m/s
+D. 0.05 m/s
+261.
+In order to double the period of a simple pendulum:
+A. its length should be doubled
+B. its length should be quadrupled
+C. the mass of is bob should be doubled
+D. the mass of its bob should be quadrupled
+262.
+A simple pendulum is vibrating in an evacuated chamber. It will:
+A.
+Come to rest eventually
+B.
+Oscillate forever with the same amplitude and frequency
+C.
+Oscillate with the same frequency but amplitude will decrease with time
+D.
+Oscillate with the same amplitude but frequency will decrease with time
+263.
+If the period of oscillation of mass M suspended from a spring is 1 sec, then the period of
+mass 4M will be:
+B. 1/2 sec
+A. 1/4 sec
+D.4 sec
+C. 2 sec
+The displacement of a particle in S.H.M is given by y = A sinwt + B coswt. The amplitude
+264.
+of oscillation is:
+A+B
+B. VAB
+A. 
+A2+B2
+C. VA2 + B2
+The ratio of the amplitudes of the simple harmonic oscillations given by y1 = A sinwt and
+265.
+B. 2
+A. 1
+D. V2
+266.
+The velocity of a particle, undergoing S.H.M is v at the mean position. If its amplitude is
+doubled, the velocity at the mean position will be:
+B. 3v
+A. 2v
+C. 2V2v
+D. 4v
+Scanned with CamScanner
+
+=== PAGE 28 ===
+affected if she stands up?
+A.
+the period will now be shorter
+B.
+The period will now be longer
+C.
+The period will remain unchanged
+D.
+The period may become longer or shorter depending upon the height of the girl
+268.
+A simple harmonic oscillator has time period T. The time taken by it to travel from the
+point where P.E. is maximum to half the amplitude is:
+A.
+B.T
+D.
+experiencing weightlessness is:
+A. infinity
+B. zero
+V2L
+270. The phase difference between the acceleration of a particle executing simple harmonic
+motion and the instantaneous velocity is:
+A.
+C.
+T/2
+B.
+0.707π
+D.
+271.
+The time period of a simple pendulum with mass m is T. When the pendulum's mass m is
+replaced by another ball of mass 3 times the older mass such that the length of pendulum
+is not changed then its new time period will be:
+C.
+A.
+T/3
+B.
+D.
+3T
+2T
+272.
+The most appropriate mathematical expression representing simple harmonic motion is:
+A.
+C.
+a=x
+D.
+B.
+X- x 
+a= kx
+E.
+a=-x
+273.
+If the length of a simple pendulum is increased by 2%, then the time period:
+A.
+C.
+Increases by 1%
+Increases by 2%
+D.
+B.
+Decreases by 1%
+Decreases by 2%
+274.
+The phase difference between the acceleration of a particle executing simple harmonic
+motion and the instantaneous velocity is:
+C.
+A.
+D.
+0.707
+B.
+0.5
+275.
+The restoring force of SHM is maximum when particle:
+C.
+A.
+Displacement is maximum
+Crossing mean position
+D.
+B.
+Halfway between them
+At rest
+Scanned with CamScanner
+
+=== PAGE 29 ===
+276.  When a particle performing uniform circular motion of radius 10 cm undergoes the SHM,
+what will be its amplitude?
+C.
+10 cm
+A.
+2.5 cm
+5cm
+D.
+B.
+20 cm
+277.
+ If a simple harmonic oscillator has got a displacement of 0.02 m and acceleration equal to
+2 m/s? at any time, the angular frequency of the oscillator is equal to:
+A.
+10 rad/s
+C.
+100 rad/s
+B.
+0.1 rad/s
+D.
+1 rad/s
+278.
+If a simple pendulum oscillates with amplitude of 50 mm and time period of 2s, then its
+maximum velocity is:
+A.
+0.10 m/s
+C.
+0.24 m/s
+B.
+0.16 m/s
+D.
+0.32 m/s
+279.
+While crossing a suspension bridge, the soldiers are ordered to break their steps to
+avoid?
+A. Collision
+B. Resonance
+C. Damping
+D. All of these
+280.
+The mass and diameter of a planet are twice those of earth. The period of oscillation of
+pendulum on the planet will be (if it's period on earth is 2 s):
+A. 
+B. 2V2 s
+C.
+281.
+The ratio of the kinetic energy to the potential energy at x = 
+A. 1:1
+B. 2:1
+C. 3:1
+D. 1:3
+282.
+ The time period of a simple pendulum in a lift descending with constant acceleration g
+is:
+A. T = 2π/1/g
+B. Zero
+C. T = 2π/1/2g
+D. Infinite
+283.
+ A student wanted to make a pendulum, whose time period would be one second. He used
+should use a string whose length equals
+A. IL
+B.
+C. 2 L
+D. 4 L
+A body is performing S.H.M having amplitude 4 cm, when K.E = P.E, then displacement of
+284.
+particle is
+A. 2V2 cm
+B. 2 cm
+D. V2 cm
+A mass m is suspended from a spring of length I and force constant K. The frequency of
+285.
+vibration of mass is fr. The spring is cut into three equal parts and the same mass is
+suspended from one of the parts. The new frequency of vibration of mass m is f2. Which
+of the following relations between the frequencies is correct?
+B. fi = f2
+C. fi = 3f2
+D. f2 = V3fi
+Scanned with CamScanner
+
+=== PAGE 30 ===
+286.Tuning the radio set is an example of:
+A.Mechanicalresonance
+B.Chemicalresonance
+C. Electrical resonance
+D.All ofthese
+287.
+A mass M is suspended from a spring of negligible mass. The spring is pulled a little and
+then released so that the mass executes simple harmonic oscillations with a time period
+T. If the mass is increased by m, then the time period becomes (5/4) T. The ratio of
+(m/M) is:
+A. 9/16
+B. 25/16
+C. 4/5
+D. 5/4
+288.
+spring is used, the time period will be
+0000000
+{-2
+A.
+B. V2T
+C.
+D. 2 T
+289.
+If time period of mass spring system having only one spring (constant value 'K') is T,
+then the time period of system having two such springs in series will be:
+0000000
+A. 
+B.
+C. V2T
+D. 2 T
+290.
+If a spring of spring constant K is cut into nine equal parts, then the spring constant of
+each part
+will be
+A. K/3
+B. 3 K
+C. K/9
+D. 9 K
+Scanned with CamScanner
+
+=== PAGE 31 ===
+Answer
+Keys
+121
+41
+81
+161
+201
+241
+281
+122
+162
+202
+42
+82
+242
+282
+123
+163
+43
+83
+203
+243
+283
+44
+84
+124
+164
+204
+244
+284
+85
+165
+45
+125
+205
+245
+285
+126
+166
+46
+86
+206
+246
+286
+87
+127
+167
+207
+247
+47
+287
+88
+128
+168
+208
+248
+288
+49
+89
+129
+169
+209
+249
+289
+130
+170
+210
+250
+10
+50
+90
+290
+171
+91
+131
+211
+11
+51
+251
+52
+12
+132
+172
+212
+252
+92
+13
+133
+173
+213
+53
+93
+253
+134
+174
+214
+14
+54
+94
+254
+15
+55
+135
+175
+215
+95
+255
+96
+16
+136
+176
+216
+256
+97
+137
+217
+257
+17
+57
+177
+138
+178
+218
+258
+18
+58
+86
+66
+139
+179
+219
+19
+59
+259
+60
+100
+140
+180
+220
+20
+260
+21
+101
+141
+181
+221
+61
+261
+102
+142
+182
+222
+22
+62
+262
+63
+23
+103
+143
+183
+223
+263
+144
+184
+264
+24
+64
+104
+224
+25
+65
+105
+145
+185
+225
+265
+26
+66
+106
+146
+186
+226
+266
+147
+27
+67
+107
+187
+227
+267
+108
+188
+228
+268
+28
+68
+109
+149
+189
+229
+29
+69
+269
+110
+150
+190
+230
+30
+70
+270
+31
+71
+111
+151
+191
+231
+271
+112
+152
+192
+32
+72
+232
+272
+113
+153
+193
+233
+33
+73
+273
+114
+154
+34
+74
+194
+234
+274
+195
+35
+75
+115
+155
+235
+275
+116
+156
+196
+236
+36
+76
+276
+117
+157
+197
+237
+37
+77
+277
+158
+38
+78
+118
+198
+238
+278
+79
+119
+159
+199
+239
+279
+39
+120
+160
+200
+40
+80
+240
+280
+

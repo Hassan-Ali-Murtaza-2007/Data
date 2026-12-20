@@ -1,0 +1,527 @@
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\atomic_physics_01.txt ===
+--- Missing Q2 ---
+Context (lines 1 to 11):
+  1: === PAGE 1 ===
+  2: Bohr's Theory & Results
+  3: 1. The angular momentum of electron in nth orbit is given by
+  4: A. h/2n
+  5: B. n²h/2π
+  6: C. nh/2
+  7: D. nh
+  8: A. 2nr = +
+  9: nh
+  10: B.mvr =
+  11: nh
+--- Missing Q4 ---
+Context (lines 43 to 54):
+  43: nh
+  44: Tmrn
+  45: D.Vn= 23m/s
+  46: 8. The Rydberg constant'R' in per meter is
+  47: A.1.0274x107
+  48: B.1.04274x107
+  49: C. 1.0674 x 107
+  50: D. 1.0974 x 107
+  51: 9. SI unit of Rydberg constant is:
+  52: A. m-2
+  53: B. m-s
+  54: C. m-1
+--- Missing Q12 ---
+Context (lines 69 to 80):
+  69: 
+  70: === PAGE 2 ===
+  71: energy required to take electron from first orbit to second orbit will be
+  72: A. 10.2 e V
+  73: B. 12.1e V
+  74: C. 13.6 e V
+  75: D. 3.4e V
+  76: 13.The radius of the first Bohr orbit in hydrogen atom is:
+  77: A.8.85×10-12 cm
+  78: C. 9.11x10-33 cm
+  79: B.0.53×10-8 cm
+  80: D.1.6×10-13 cm
+--- Missing Q25 ---
+Context (lines 250 to 261):
+  250: energy level, where E=-16 eV, to the ground state
+  251: A. 9eV
+  252: B. 11 eV
+  253: C. 16eV
+  254: D.25eV
+  255: 45.In the Bohr model of the hydrogen atom, the lowest orbit responds to:
+  256: A. infinite energy
+  257: B. maximum energy
+  258: C.minimum energy
+  259: D.zero energy
+  260: 46.The orbital velocity of electron in the ground state is v. If the electron is excited to energy
+  261: state-0.54eV,its orbital velocitywillbe
+--- Missing Q39 ---
+Context (lines 491 to 502):
+  491: 25
+  492: 53
+  493: 11
+  494: 67
+  495: 39
+  496: 12
+  497: 54
+  498: 26
+  499: 40
+  500: 68
+  501: 55
+  502: 69
+--- Missing Q50 ---
+Context (lines 182 to 193):
+  182: D. -1.5eV
+  183: 33.The energy of the 4th orbit in hydrogen atom is:
+  184: A. -2.51eV
+  185: C. -1360eV
+  186: B. -3.50eV
+  187: D. - 0.85eV
+  188: 34.The total energy of an electron in the first excited state of hydrogen atom is about -3.4 ev.
+  189: Its kinetic energy in this state is:
+  190: A.3.4eV
+  191: B. 6.8 eV
+  192: C. -3.4 eV
+  193: D. -6.8 eV
+--- Missing Q52 ---
+Context (lines 482 to 493):
+  482: 51
+  483: 65
+  484: 23
+  485: 37
+  486: 52
+  487: 24
+  488: 38
+  489: 10
+  490: 66
+  491: 25
+  492: 53
+  493: 11
+--- Missing Q57 ---
+Context (lines 446 to 457):
+  446: === PAGE 8 ===
+  447: Answer Keys
+  448: 15
+  449: 43
+  450: 57
+  451: 29
+  452: 71
+  453: 44
+  454: 58
+  455: 72
+  456: 16
+  457: 30
+--- Missing Q71 ---
+Context (lines 448 to 459):
+  448: 15
+  449: 43
+  450: 57
+  451: 29
+  452: 71
+  453: 44
+  454: 58
+  455: 72
+  456: 16
+  457: 30
+  458: 45
+  459: 59
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\atomic_physics_02.txt ===
+--- Missing Q1 ---
+Context (lines 1 to 8):
+  1: === PAGE 1 ===
+  2: Hydrogen Spectrum
+  3: B. Absorb energy
+  4: A. Emit energy
+  5: C. neither emit nor absorb energy
+  6: D. both emit and absorb energy
+  7: A. Visible
+  8: B. Infrared
+--- Missing Q2 ---
+Context (lines 22 to 33):
+  22: the emitted radiation is given by
+  23: 1[1
+  24: A =R-动
+  25: B.
+  26: R [p2
+  27: 1[1
+  28: 1=RH-7
+  29: D.
+  30: p2
+  31: RH [42
+  32: 6. Lyman series in mathematical form can be written as:
+  33: 1= RH
+--- Missing Q10 ---
+Context (lines 219 to 230):
+  219: A.Excitation Potential
+  220: C.Electron Affinity
+  221: D. Excitation Potential Energy
+  222: 39.The first excitation energy of H-atom will be:
+  223: A. 10.2 eV
+  224: B. 3.4 eV
+  225: C. 137.0 eV
+  226: D. 9.4 eV
+  227: 
+  228: === PAGE 4 ===
+  229: the natural atom is:
+  230: A. Excitation potential
+--- Missing Q27 ---
+Context (lines 289 to 300):
+  289: B. 3
+  290: D. 80
+  291: 49.The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of
+  292: hydrogen spectrum is:
+  293: A. 27:5
+  294: c. 4:1
+  295: B. 5:27
+  296: D. 1:4
+  297: 50.The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer
+  298: series is:
+  299: A.6563A
+  300: B.6563nm
+--- Missing Q28 ---
+Context (lines 582 to 589):
+  582: 41
+  583: 69
+  584: 56
+  585: 14
+  586: 28
+  587: 42
+  588: 70
+  589: 
+--- Missing Q29 ---
+Could not find Q29 by number. Searching between Q28 and Q30...
+--- Missing Q40 ---
+Context (lines 572 to 583):
+  572: 67
+  573: 11
+  574: 12
+  575: 26
+  576: 40
+  577: 54
+  578: 68
+  579: 55
+  580: 13
+  581: 27
+  582: 41
+  583: 69
+--- Missing Q41 ---
+Context (lines 578 to 589):
+  578: 68
+  579: 55
+  580: 13
+  581: 27
+  582: 41
+  583: 69
+  584: 56
+  585: 14
+  586: 28
+  587: 42
+  588: 70
+  589: 
+--- Missing Q42 ---
+Context (lines 27 to 38):
+  27: 1[1
+  28: 1=RH-7
+  29: D.
+  30: p2
+  31: RH [42
+  32: 6. Lyman series in mathematical form can be written as:
+  33: 1= RH
+  34: [1
+  35: 1[1-
+  36: C.
+  37: A.
+  38: [22
+--- Missing Q51 ---
+Context (lines 421 to 432):
+  421: -0.54 eV
+  422: n=4-
+  423: -0.85 eV
+  424: n=3.
+  425: -1.51 ev
+  426: n=2
+  427: -3.39 ev
+  428: -13.5 eV
+  429: A. Series limit of Lyman series, third spectral line of Balmer series and second spectral line of
+  430: Paschen series
+  431: B. Ionization potential of hydrogen, second spectral line of Balmer series and third spectral
+  432: line of Paschen series
+--- Missing Q60 ---
+Context (lines 534 to 545):
+  534: 17
+  535: 31
+  536: 73
+  537: 46
+  538: 60
+  539: 18
+  540: 32
+  541: 74
+  542: 19
+  543: 75
+  544: 47
+  545: 61
+--- Missing Q78 ---
+Context (lines 555 to 566):
+  555: 22
+  556: 36
+  557: 50
+  558: 64
+  559: 78
+  560: 23
+  561: 37
+  562: 51
+  563: 65
+  564: 52
+  565: 66
+  566: 24
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\atomic_physics_03.txt ===
+--- Missing Q38 ---
+Context (lines 603 to 614):
+  603: 66
+  604: 80
+  605: 10
+  606: 24
+  607: 38
+  608: 53
+  609: 11
+  610: 25
+  611: 39
+  612: 67
+  613: 81
+  614: 12
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\nuclear_physics_01.txt ===
+--- Missing Q10 ---
+Context (lines 65 to 76):
+  65: CamScanner
+  66: 
+  67: === PAGE 2 ===
+  68: 13. The rest mass of a Gamma radiation is:
+  69: A. 9.1 x10-31
+  70: C. 1.67 x 10-2 kg
+  71: B. Zero
+  72: D. Infinity
+  73: 14.Alpha particles are highly ionizing because of their:
+  74: A. Greater mass
+  75: C. Greater density
+  76: B. Greater charge and lower speeds
+--- Missing Q50 ---
+Context (lines 322 to 333):
+  322: A. 3,3
+  323: B. 6, 4
+  324: D. 4,6
+  325: 61.Which two nuclei contain the samenumber of neutrons?
+  326: C. 15N AND 150
+  327: A. 1C AND 1C
+  328: D. si AND P
+  329: B. Na AND Mg
+  330: CamScanner
+  331: 
+  332: === PAGE 6 ===
+  333: Answer Keys
+--- Missing Q60 ---
+Context (lines 204 to 215):
+  204: 39.The unit of radioactivity'curie'is equal to
+  205: A.3.74x109disintegrationpersec
+  206: C. 3.55 x 1010 disintegration per sec
+  207: B. 3.70 x 1010 disintegration per sec
+  208: D. 3.60 x 1010 disintegration per sec
+  209: 40.Transuranic elements have atomic number.
+  210: A.Greaterthan 72
+  211: C. Greater than 92
+  212: B.Greaterthan82
+  213: D. Greater than 102
+  214: 41.Which one is stable element in the following?
+  215: A. Lead
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\nuclear_physics_02.txt ===
+--- Missing Q2 ---
+Context (lines 1 to 9):
+  1: === PAGE 1 ===
+  2: 02: Radioactive Emissions
+  3: 1. The phenomenon of radioactivity is associated with
+  4: A. Fission of nuclei
+  5: B. Emission of spectral lines
+  6: C. Disintegration of nuclei
+  7: D. Spontaneous disintegration of nucleolus of atoms
+  8: A.Beta Particles
+  9: C. Alpha Particles
+--- Missing Q3 ---
+Context (lines 48 to 59):
+  48: D. All ofabove
+  49: 10.U32° nucleus emits two α - particle and two β - particles and transform into a thorium
+  50: nucleus. Which of the following is the mass number and atomic number of the thorium
+  51: nucleus so produced?
+  52: A.230,90
+  53: C. 234, 90
+  54: B. 230,88
+  55: D. 234,88
+  56: 11.In which radioactive disintegration neutron dissociates into proton and electron?
+  57: A. α-emission
+  58: C. -emission
+  59: B. β-emission
+--- Missing Q36 ---
+Context (lines 465 to 476):
+  465: 28
+  466: 29
+  467: 30
+  468: 35
+  469: 36
+  470: 31
+  471: 32
+  472: 33
+  473: 34
+  474: 38
+  475: 39
+  476: 40
+--- Missing Q46 ---
+Context (lines 326 to 337):
+  326: C. Neutrinos
+  327: B. Protons
+  328: D.Helium nuclei
+  329: 56.Specify the parent, daughter nuclei and emitted particle in given reaction:
+  330: 146=n
+  331: 144=n
+  332: 2=n
+  333: 92=P
+  334: 90=P
+  335: 2=P
+  336: Parent
+  337: Daughter
+--- Missing Q47 ---
+Context (lines 479 to 490):
+  479: 43
+  480: 44
+  481: 45
+  482: 46
+  483: 47
+  484: 48
+  485: 49
+  486: 50
+  487: 51
+  488: 52
+  489: 54
+  490: 53
+--- Missing Q54 ---
+Context (lines 485 to 496):
+  485: 49
+  486: 50
+  487: 51
+  488: 52
+  489: 54
+  490: 53
+  491: 55
+  492: 56
+  493: 57
+  494: 58
+  495: 59
+  496: 60
+--- Missing Q60 ---
+Context (lines 492 to 501):
+  492: 56
+  493: 57
+  494: 58
+  495: 59
+  496: 60
+  497: 61
+  498: 62
+  499: 63
+  500: 64
+  501: 
+--- Missing Q61 ---
+Context (lines 493 to 501):
+  493: 57
+  494: 58
+  495: 59
+  496: 60
+  497: 61
+  498: 62
+  499: 63
+  500: 64
+  501: 
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\nuclear_physics_03.txt ===
+--- Missing Q1 ---
+Context (lines 1 to 8):
+  1: === PAGE 1 ===
+  2: 03:Law of RadioactiveDecayHalfLife
+  3: A. 入=
+  4: T1/2
+  5: C. 入= 0.693 T1/2
+  6: B. 入= T1/2
+  7: D. 入= 0.693
+  8: T1/2
+--- Missing Q20 ---
+Context (lines 34 to 45):
+  34: B.3 seconds
+  35: D. 2 seconds
+  36: 7. The decay constant of radium is 4.28 x 10-4 per year. Its half-life will be
+  37: A.1240years
+  38: C.1620years
+  39: B.2000years
+  40: D. 63 years
+  41: 8. Let T be the mean life of a radioactive sample. 75% of the active nuclei present in the
+  42: sample initially will decay in time.
+  43: A. 2T
+  44: C. (In 2) T
+  45: B. 4T
+--- Missing Q22 ---
+Context (lines 293 to 304):
+  293: CamScanner
+  294: 
+  295: === PAGE 5 ===
+  296: 46.The half-life of strontium (Sr) is 8.70 hours. Its decay constant is:
+  297: A. 0.000022 s
+  298: C. 0.000022 s
+  299: B.45000/s
+  300: D. 0.000032/s
+  301: 47.The half-life of lodine - 31 is:
+  302: A. 10 days
+  303: C. 45 days
+  304: B. 8days
+--- Missing Q24 ---
+Context (lines 33 to 44):
+  33: C. 5 seconds
+  34: B.3 seconds
+  35: D. 2 seconds
+  36: 7. The decay constant of radium is 4.28 x 10-4 per year. Its half-life will be
+  37: A.1240years
+  38: C.1620years
+  39: B.2000years
+  40: D. 63 years
+  41: 8. Let T be the mean life of a radioactive sample. 75% of the active nuclei present in the
+  42: sample initially will decay in time.
+  43: A. 2T
+  44: C. (In 2) T
+--- Missing Q40 ---
+Context (lines 33 to 44):
+  33: C. 5 seconds
+  34: B.3 seconds
+  35: D. 2 seconds
+  36: 7. The decay constant of radium is 4.28 x 10-4 per year. Its half-life will be
+  37: A.1240years
+  38: C.1620years
+  39: B.2000years
+  40: D. 63 years
+  41: 8. Let T be the mean life of a radioactive sample. 75% of the active nuclei present in the
+  42: sample initially will decay in time.
+  43: A. 2T
+  44: C. (In 2) T
+
+=== Debugging f:\Physics Practice Material\scratch\ocr_results\nuclear_physics_04.txt ===
+--- Missing Q15 ---
+Context (lines 143 to 154):
+  143: 13
+  144: 11
+  145: 12
+  146: 14
+  147: 15
+  148: 16
+  149: 17
+  150: 18
+  151: 19
+  152: 20
+  153: 21
+  154: 22
+

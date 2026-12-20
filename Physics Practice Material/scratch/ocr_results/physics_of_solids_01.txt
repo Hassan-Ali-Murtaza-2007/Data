@@ -1,0 +1,753 @@
+=== PAGE 1 ===
+17
+PHYSICS OF SOLIDS
+Chapter
+SELF ASSESMENT TEST
+()
+Which of the following substances possesses the highest elasticity?
+(a) rubber
+(b) glass
+(c) copper
+(d) stccl
+A graph is shown between stress and strain for a metal. The part in which Hooke's law
+(2)
+holds good is
+(a) AB
+(b) BC
+VO (0)
+(d).CD
+(3)
+The strain-stress curves of three wires of different-materials are shown in the figurc. A,
+B and C are the elastic limits of the wires. The figure shows that
+Strain
+(a) elasticity of wire B is maximum
+(b) tensilc strength of C is maximum
+(c) elasticity of wire A is maximum
+(d) none of the above is true
+(4)
+Two wires of the same material and same length but diameters in the ratio 1:2 arc stretched by
+forces Fi and.F2 respectively, to produceequal clongations. The ratio Fr/F2 is
+(a) 1/4
+(b) 1/2
+(c) 4
+(d) 2
+(5)
+Which one of the following physical quantities does not have the dimensions of force per
+unit area?
+(a) stress
+(b) strain
+(c) Young's modulus
+(d) pressure
+(6)
+If a wire is stretched to four times of its length then the strain will be
+(a) zero°.
+(b) 3
+(c) /2
+(d) double
+(7)
+The adjacent graph shows the extension (Al) of a wire of length Im suspended from the
+top of a roof at one end with a load W connected to the other end. If the cross scctional
+area of the wire is 10-m2,calculate the young's modulus of the material of the wire
+(-10")
+204060.80W(N)
+(a) 2×10-!IN/m²
+(b) 2× 10lN/m²
+(c) 3× 10-12N/m²
+(d) 2×10-13N/m²
+CamScanner
+
+=== PAGE 2 ===
+Chapter-17
+Physics of Solids
+(8)
+Energyperunit volumeofastretchedwire is:
+(a)(1/2)×load× cxtention
+(b) 1.oad × stress
+(c) Stress × strain
+(d)(1/2) × stress × strain
+(9)
+The graph is drawn between the applicd force F and the strain (x) for a thin uniform
+wirc. The wire behaves as a liquid in the part
+(a) bc.
+(b) ab
+(c) oa
+(d) cd
+(10)
+The valuc of force constant between the applied elastic force F and displacement will be
+30
+Displacement
+(a) 1/3
+(b) V3/2
+(c) 1/V3
+(d) 1/2
+(11)
+Young's Modulus of steel is 2x 10" N/m' . A steel wire has a length of 1m and area of
+cross-section 1 mm’ the energy stored is, when extension is 1mm.
+: (a) 100 j
+(b) 10 J
+(c) 1 J
+(d) 0. 1 J
+(12)
+The cnergy stored per unit volume of a strained wire is (Y is the Young's modulus of the
+material ofthe wire)
+(a)
+xloadxextension
+(c)
+(d) stress × strain
+(Strain)
+(13)
+Which onc of the following is the Young's modulus (in N/m°) for the wire having the
+stress-strain curve shown in the figure
+(w/n ,ot) ssos
+10
+8６
+Strin
+8:10.
+(a) 10×10ll
+(b) 2.0× 10*l
+(c) 8.0×10ll
+(d) 24×10ll
+(14)
+How does the Young's modulus relates with the temperature
+(a) inversely
+(b) directly
+(c) does not depend
+(d) none of these
+(15)
+The shear modulus of a liquid is:
+(a) 7ero
+(b) infinite
+(c) 1
+(d) some other finite value
+cs
+CamScanner
+
+=== PAGE 3 ===
+Chapter-17
+Physics of Solids
+Which of the following group represents donor atoms
+(16)
+(a) indium, aluminum, phosphorous
+(b)aluminum, indium,gallium
+(c) phosphorus, antimony, arsenic
+(d) nonc
+(17)
+Any alteration produced in shape, length or volume when a body is suhiected to some
+external force is called
+(a) stitfness
+(b) toughness
+(c) extension
+(d) deformation
+A certain force increases the length of a wire by 1 mm. The force required to increasc its
+(18)
+length by 2 mm is
+(a) 2F
+(b) 8F
+(c) 4F
+(d) 16F
+(6)
+The curie temperaturc is that at which
+(a) semi-conductor bccomes conductors
+(b) ferromagnetic becomes paramagnetic
+(c) paramagnetic becomes diamagnetic
+(d)mctals bccomc superconductor,
+(20)
+A ferromagnet will become fully miagnetized when
+(a) high voltage A.C
+(b) low voltage A.C
+(c) alternating current at its peak valuce
+(d) D.C current at peak value
+(21)
+Which of the following produces magnetic field?
+(a) orbital motion of electron.
+(b) spin motion of electron
+(c) spin motion of nucleus
+(d) both a and b
+(22) :Calculate the work done, if a wire is loaded by 'Mg' weight and the increase in length is "T
+(a) Mgl/2
+(b) 2Mgl.
+(c) Mgl
+(d) zero
+(23)
+The modulus of elasticity at constant temperaturc is
+(a) P
+(b)
+(c) p
+(d)
+(24)
+Two wires of same diameter of the same material having the length I and 2l. If the force
+F is applied on each, the ratio of the work done in the two wires will be
+(a) 1:2
+(b) 2:1
+(c) 1:1
+(d) 1:4
+(25)
+Which of the following is not true for a crystallinc substance?
+(a) short range order
+(b) no definite melting point
+(c) sharp melting point
+ (p)
+(26)
+5 metre long wire is fixed to thc ceiling. A weight of 10 kg is hung at the lower cnd and is
+1 metre above the floor. The wire was clongated by 1 mm. The energy'stored in the wire
+due to stretching is
+(a) 100 joule
+(b) 0.05 joule
+(c) zero
+(d) 500 joule
+(27)
+Two wires of same material and cross-sectional area have length is the ratio l:2, if they
+are stretched by same force, the ratio of tensions in thcm will be
+(a) 1 : 2
+(b)2 : 1
+(c) 1 : 4
+(d) 1: 1
+(28)
+If the force constant of a wire is K, the work done in'increasing the length of the wirc by L is
+(a) KL=/2
+(b) KL
+(c) KL/2
+(d) kl?
+cs
+CamScanner
+
+=== PAGE 4 ===
+Chapter-17
+Physics of Solida
+(29)
+A completelyfilled band is called
+(a)conductionband
+(b)valenceband
+(c)forbidden band
+(d)coreband
+(30)
+A wire, subjected to increasing tension, cxtends as shown in the figure below.
+tensionNT
+60
+40
+20
+/(mm)
+What is the work done on the wire in extending it by 5mm?
+(a) 0.72)
+(b) 0.36J
+(c) 0.20J
+(d) 0.15J
+(31)
+Two identical wires of substances A and B are taken. Equal stretching forces are applied
+on them along the length. It is observed that clongation of A is more than of B. Then
+(a)A is more elastic than B
+(b) B is more elastic than A
+(c) A and B are equally clastic
+(d) A is elastic and B is plastic
+(32)
+If the tension on a wire is removed at oncce, then
+(a) it will break
+(b) its temperature increases
+(c) its temperature will reduce
+(d) there will be no change in its temperature
+(33)
+Soft iron is used for the construction of electromagnets because. for iron
+(a)hysteresis is more
+(b) coercive force is high
+(c) retentivity is high
+(d) magnetic saturation limit is high and coercivity is low
+(34)
+When strain is produced in a body within elastic limit, its internal energy:
+(a) remain same
+(b) decreases
+(c) Increases
+(d) none of these
+(35)
+On stretching a wire, the clastic energy stored per unit volume is
+(a) FA/21.
+(b) FL/2A
+(c) FI/2AL
+(d) FL/2
+(36)
+Two bars A and B of circular cross-section and of same volume made of same material
+are subjccted under same tension. If the diameter of A is half that of B, the ratio of
+extension of A to that of B will be:
+(a) 4
+(b) 1/4
+(c) 2
+(d) 16
+(37)
+Very weak magnetic fields are detected by
+(a) squids
+(b) magnetic resonance imaging (MRI)
+(c) magnctometer
+(d) oscilloscope
+(38)
+The length of an iron wire is L and area of cross-scction is A. The increase in length is !
+On applying the force F on its two ends. Which of the statement is correct?
+(a) increase in length is proportional to Young's modulus
+(b) increase in length is inversely proportional to A
+(c) increase in length is inversely proportional to its length l.
+(d) increase in length is proportional to area of cross-section A
+cs
+CamScanner
+
+=== PAGE 5 ===
+Chapter-17
+Physics of Solids
+A cube of each of length 3m is subjccted to a normal force of 36N. The . *css on a cube is
+[39)
+(a) 12 Nm-2
+(b) 4 Nm-2
+(c) 2 Nm-2
+(d) 8 Nm-2
+The bulk modulus is a proportionality constant that relates the pressure acting on an
+object to:
+(a) the fractional change in volume
+(b) the shear
+(c) the fractional change in length
+(d) the spring constant
+To double the length of an iron wirc having 0.5 cm? area of cross-scction, the required
+force will be (Y = 1012 dync/cm2)
+(a) 1.0× 10-7N
+(b) 1.0×107N
+(c) 0.5× 10-7N
+(d) 0.5×10'2dyne
+The ratio of diameters of two wires of same material is n : 1. The length of each wire is 4
+m. On applying.the same load, the increase in length of thin wire will be (n > 1)
+(a) n’ times
+(b) n times
+(c) 2n times
+(d) (2n + 1) times
+43)
+The elasticity limit for a gas
+(a) exists
+(b),exists only at absolute zero
+(c) exists for a perfect gas
+(d) does not exist
+The Young's modulus for a liquid is
+(a) 0
+ (b) 1
+(c) 0)
+(d) some finite, non-zero constant
+The change in the shape of a rcgular body is due to
+(a) Bulk strain
+(b) Shear strain
+(c) Longitudinal strain
+(d) Metallic strain
+46)
+The breaking stress of a wire depends upon
+(a) length of-wire
+(b) radius of wire
+(c) shape of cross-scction
+(d) material of wire
+47)
+Energy stored per unit volume of a'stretched wire is
+× load × extension
+(a)
+(b) stress × strain
+(c) load × stress
+(d)
+× stress × strain
+48)
+When a certain weight is suspended from a long uniform wire, its length increases by 1 cm.
+If the same weight is suspended from another wirc of the same material and length but
+having a diameter half of thc first one then the increase in length will be
+(a) 4 cm
+(b) 10cm
+(c) 2 cm
+(d) 0.5cm
+[49]
+A and B are two wires. The radius of A is.twice that of B. They are stretched by the
+some load. Then the stress on B is
+(a) four times that on A
+(b) two times'that on A
+(c) half that on A
+(d) equal to A
+(50)
+The area of cross-section of a wire of length 1.1 meter is 1 mm². It is loaded with 1 kg. If
+Young's modulus of copper is 1.1xioliN/m?, then the increase in length will be (If
+g=10m/s2)
+(a) 0.075 mm
+(b) 0.1 mm
+(c) 0.01 mm
+(d) 0. 15 mm
+cs
+CamScanner
+
+=== PAGE 6 ===
+Chapter-17
+Physics of Solids
+(51)
+Tick the one w !i h is not a crystalline solid?
+(a) Copper
+(b)ioniccompound
+(c) Zircona
+(d) Glass
+(52)
+A semiconductor is known to have an clectron concentration of 8x1o13 and hole
+concentration of 5x1012/cm°. The semiconductor is
+(a) N-type
+(b) P-type
+(c) intrinsic
+(d) insulator
+(53)
+A rubber cord of cross-scctional area 2 cm? has a length of Im. When a tensile force of
+10N is applied the length of the cord increase by 10 cm .What is the young's modulus of
+rubber?
+(a) 2 × 10° Nm*2
+(b) 0.5 × 10° Nm2
+(c) 0.5 × 10 Nm*?
+(d) 0.2 × 10° Nm2
+(54)
+In MRI
+arc used.
+(a) semi conductor
+(b) super conductor
+(c) conductor
+(d) insulators
+(55)
+The ratio of the length of two wires A and Bof same material is I:2 and the ratio of their
+.diameter is 2:1 then are stretched by the same force, then the ratio of increase in length
+will be.
+(a) 2:1
+(b) 1:4
+(c) 1:8
+(d) 8:1
+(56)
+On increasing the length by 0.5 mm in a steel wire of length 2m and area of cross-section
+2mm², the force required is (Y = 2.2×10" Nm-*)
+(a) 1.1 × 105 N
+(b) 1.1 × 104 n
+(c) 1.1 × 10' N
+(d) 1.1 × 102 n
+(57)
+The materials suitable for making clectromagnets should have
+(a) high retentivity and low coercivity
+(b) low Retentivity and low coercivity
+(c) high retentivity and high coercivity
+(d) low Retentivity and high coercivity
+(58)
+Two wires of same radius and length are subjected to the same load. Young's Modulus
+of steel is twice that of copper, the ratio of elastic energy stored per unit volume in steel
+to that of copper wire is
+(a) 1:2
+(b) 2:1
+(c) 1:4
+(d) 4:1
+(59)
+A fixed volume of iron is drawn into a wire of length I, the extension x produced in this
+wire by a constant force F, is proportional to
+(a)
+(b)
+(c) 12
+(d) /
+(60)
+The material of permanent magnet has
+(a) high retentivity, low coercivity
+(b) low retentivity, high coercivity
+(c) low retentivity, low coercivity
+(d) high retentivity, high coercivity
+cs
+CamScanner
+
+=== PAGE 7 ===
+Physics of Solids
+Chapter-17
+ANSWER KEY
+21
+51
+52
+54
+35
+46
+36
+26
+56
+16
+37
+27
+48
+28
+18
+58
+29
+59
+40
+50
+60
+20
+30
+10
+EXPLANATORY NOTES
+Young modulus of steel is high
+(2)
+In the region OA, stress α strain i.e. Hooke's law holds good.
+stress
+As strain is shown on x-axis and stress on y-axis so we can say that Y:
+(3)
+slope so
+strain
+elasticity of wire A is maximum.
+F/a
+(4)
+F=Y×A
+Given Y, = Y, , (, =(, , A(,=AC,
+（2）
+F,:F, =1:4
+cs
+CamScanner
+
+=== PAGE 8 ===
+Chapter-17
+Physics of Sollds
+(5)
+Forceperunitarea:
+[MLT-?
+[v]
+Stress:
+ML-'T-2
+[v]
+Young modulus:
+F/A
+[Y]
+[A]"[可]
+[]-[MLT"]
+Pressure:
+[P]
+[>]
+Strain:
+[3] = no dimension
+41 -(
+(6)
+FL
+From the graph / = 10 m, F = 20N
+(7)
+A=10m,L=lm/Y
+Al
+20×l
+=20×10=2×10"N/m
+10*×10-
+(8)
+E=-FxA(
+IFxA(
+I F AC
+2A
+(Stress)(Strain)
+(9)
+At point b, yielding of material starts.
+(10)
+Forceconstant,K=tan30°
+CamScanner
+
+=== PAGE 9 ===
+Chapter-17
+Physics of Solids
+(11)
+2×10"×10-°×10-
+= 0. 1J
+(12)
+!yx(Strain)
+Stress
+8×107
+(13)
+Young's modulus is defined only in elastic region and
+2×10″
+Strain
+4×10-
+(14)
+(15)
+For water:
+Y = 0, K = 2.2 Nm² and G = 0
+(16)
+Phosphours, antimony and arsenic donates a free electron in crystal, when covalent bonds
+complete.
+(17)
+AC, a and V = Deformation
+(18)
+Force c extension
+If force double then extension also double
+(19)
+Above curie temperature iron is paramagnetic but not ferromagnetic, because orderliness of
+domain disturb due to increase thermal vibration of domain's atoms.
+(20)
+When alternating current is at positive peak value, ferromagnet fully magnetize in one
+direction and when the current is at negative peak, it fully magnetized in opposite direction.
+(21)
+Magnetic field created by the electrons within an atom is due to combined field created by
+their orbital and spin motions.
+18W
+(22)
+Work done =- Fl =
+(23)
+Newton assumption: When a sound wave travel through air, the temperature of air during
+compression remain constant and pressure changes from P to (P+ AP) and volume changes
+from V to (V-△V).
+According to Boyle's law,
+.PV=(P+△P)(V-△V)
+PV=PV-PV+VAP-AP△V
+"△PV" neglected
+PV-PV=-PAV+VAP
+PAV= VAP
+AP
+Stress
+AV/ V.
+Strain
+E = P(T = const.)
+cs
+CamScanner
+
+=== PAGE 10 ===
+Chapter-17
+Physics of Solids
+(24)
+FI / W α / (F is constant)/
+21
+(25)
+They are properties of glassy and polymeric solids.
+(26)
+==×10×10×1×10-l=0.05J
+Y,
+Fx(
+(27)
+Forces are same
+T,
+F2
+(28)
+and
+KLxL :
+(29)
+It is property of core band.
+(30)
+W= Area under the curve
+5×10-)(60)
+15
+×30 :
+= 0.15J
+1000
+100
+(31)
+Elasticity
+Elongation
+(32)
+Due to tension, intermolecular distance between atoms is increased and therefore potential
+energy of the wire is increased and with the removal of force inter atomic distance is reduced
+and so is the potential energy. This change in potential energy.appears as heat in the wire and
+thereby increases the temperature.
+(33)
+Soft magnetic material such as iron which can be magnetized or demagnetized. The energy
+dissipated per cycle for iron (soft magnetic material) is less than for steel (hard magnetic
+material). Soft material have high magnetic saturation limit and low correctivity.
+(34)
+Due to increase in intermolecular distance
+(35)
+Energy stored per unit volume= -
+FIA
+(36)
+(37)
+Squids (or super conducting quantum interference devices) are used to detect very weak
+magnetic field such as produced by the brain.
+FL
+(38)
+YA
+cs
+CamScanner
+
+=== PAGE 11 ===
+Chapter-17
+Physics of Solids
+36
+>( = 4Nm?
+(39)
+(x(
+3×3
+F/A
+(40)
+AV/V
+4V
+Where
+fraction change in volume
+Bulk modulus αc
+fractional charge in volume
+AC = (, F=AY or F=0.5xi0'’dyne
+FC
+[42)
+or y.
+or a 。
+πD×△(
+D?
+Ac,
+43)
+Gases expand when their temperature increases.
+44)
+No internal force
+45)
+Shearing strain causes change in shape of regular body.
+46)
+Breaking stress is different for different materiais.
+47)
+FL
+(F: L and Y are constant)
+=(2) = 4 = l, = 4/, = 4cm
+48)
+AY
+force
+(2) =→ Sh = 4Sa
+49)
+Stress :
+Stress
+Area
+mgl
+1×10×1.1
+50)
+m= 0. Imm
+AY 1.1×10"×10-6
+51)
+Glass is a amorphous solid.
+52)
+In N-type semiconductor, free electrons are the majority charge carries.
+Fxt
+53)
+54)
+Super conductor are used in MRI. (Information of the book)
+Fxl
+55)
+AY
+18
+cs
+CamScanner
+
+=== PAGE 12 ===
+Chapter-17
+Physics of Solid,
+YAAC
+(56)
+1.1×10"N
+(57)
+Materials used for making clectromagnets should havc the following properies:
+()
+Low Retentivity
+()
+Highvalueof saturation magnetization
+()
+Low cocrcivity
+(iv)
+Smallhysteresis loss
+(58)
+X,=2Yu,Elasticenergystoredperunit volume
+(Stress)"
+E、
+(Stress)* ×2Y
+2Y
+2Y, ×(Strress)
+Load
+is same
+Areaof.crosssection
+E.- Yo-!
+E.- 2Y. 2
+(59)
+If force is constant and volume is fixed, then
+Fx
+×=/ α /2
+AAI
+YA 1
+(60)
+Permanent magnet should have high retentivity and high coercivity.
+cs
+CamScanner
+

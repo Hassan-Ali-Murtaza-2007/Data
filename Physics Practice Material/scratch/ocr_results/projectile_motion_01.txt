@@ -1,0 +1,581 @@
+=== PAGE 1 ===
+1. During the projectile motion, the horizontal component of velocity:
+a. changes with time
+b. becomes zero
+c.remains constant
+d.increases with time
+2. The horizontal range of a moving projectile depends upon:
+a. the mass of projectile
+b. the angle of launch
+c. the velocity of projectile
+d. both the velocity and angle
+3. The range of a projectile is directly proportional to:
+a. sin? 
+b. sin20
+c. sin 0
+d. 2 sin @
+4. The projectile motion is composed of:
+a. horizontal motion only
+b. vertical motion only
+c. two independent horizontal and vertical motions
+d. motion along straight line
+5. Motion of projectile is:
+a.onedimensionalb.two-dimensional c.three-dimensional
+d. four dimensional
+6. The maximum range of projectile is:
+a. Rmax = vi2/g
+b. Rmax = 2vi/g
+c. Rmax = Vi/g
+d. vi2/2g
+7. The horizontal velocity component of a projectile launched with the initial velocity of
+500m/s at an angle 30° to y-axis is equal to:
+a.500m/s
+b.1000m/s
+c.250m/s
+d. 433m/s
+8. The horizontal velocity component of a projectile launched with the initial velocity of
+500m/s at an angle of 30° is equal to:
+a.500m/s
+b.1000m/s
+c.250m/s
+d.433m/s
+9. Time taken by the projectile to reach its maximum height:
+a. Yisine
+b. Vicoso
+d, V’sin28
+10.If the horizontal range of a projectile is four times its maximum height, the angle of
+projection is:
+a. 30°
+b. 45°
+c. sin-1()
+d. tan-1(4)
+11. The range of a projectile when launched at an angle of 15 with the horizontal is 1.5 m. Its
+range, when launched at 45° with the same initial speed is:
+a.3.0 m
+b. 1.5 m
+c. 6.0 km
+d. 0.75 km
+12.The range of a projectile launched at an angle of 15° to the horizontal is 2.5 km. What will be
+its range if it is projected at an angle of 45 to the horizontal with same initial speed?
+a. 0.75 km
+b. 5.0 km
+c. 1.5 km
+d. none of these
+13. The angle of projection for which the maximum height and the horizontal range of a
+projectile are equal is:
+a. 45°
+b. 60°
+c. tan-1(1/4)
+d. tan-1(4)
+14. The angle of projection for which the maximum height and the horizontal range of a
+projectile are equal is:
+a. 45°
+b. 60°
+c. 30°
+d. 76°
+15.A ball is projected at an angle of 45° to the horizontal. If the horizontal range is 20m, the
+maximum height to which the ball rises is (g = 10ms-2)
+b. 5.0m
+a.2.5m
+c. 7.5m
+d.10m
+cS
+CamScanner
+
+=== PAGE 2 ===
+the ball as seen by an observer standing on the platform is:
+a.straight-line
+b.a circle
+c. a parabola
+d.none of these
+17.The maximum range of a gun on a horizontal terrain is 16 km. The muzzle velocity of the
+shell is (g = 10ms-2)
+a.200m/s
+b.256 m/s
+c.400m/s
+d.800 m/s
+18.For a projectile, the ratio of maximum height reached to the square of flight time is
+(g = 10ms-2)
+a. 5: 4
+c. 5: 1
+b. 5: 2
+d.10: 1
+19.The velocity of a projectile is maximum:
+a. At middle of the height
+b. At one-fourth of the height
+c. Just before striking the ground and at the point of projection (Launching Point)
+d. None of these
+20.A body is projected with kinetic energy K at an angle of 60o with the horizontal. Its kinetic
+energy at the highest point of its trajectory will be
+A. 2K
+B. K
+CK
+D. K
+21.A body is projected with kinetic energy K at an angle of 60o with the horizontal. Its potential
+energy at thehighest pointof its trajectorywillbe
+A. 2K
+B. K
+D. 3K
+22.which of the following is not an example of projectile motion?
+A. A gas filled balloon
+B.Bulletfiredfromgun
+C. A football kicked
+D. A baseball shot
+23.Four projectiles are projected with the same speed at angles 200, 35, 60o and 75o with the
+horizontal. The range will be the longest for the projectile whose angle is
+A. 200
+B. 35o
+C. 600
+D. 750
+24.A projectile is launched at point O and follows the path OPQRS, as shown. Air resistance may
+be neglected.
+Which statement is true for the projectile when it is at the highest point Q of its path?
+A. The horizontal component of the projectile's acceleration is zero
+B. The horizontal component of the projectile's velocity is zero
+C. Thekinetic energy of the projectile is zero
+D. The momentum of the projectile is zero
+CamScanner
+
+=== PAGE 3 ===
+25.A projectile thrown at an angle of 30o with the horizontal has a range R1 and attains a
+maximum height hi. Another projectile thrown, with the same velocity at an angle 30o with
+the vertical has a range R2 and attains a maximum height hz. The relation between R1 and R2
+is
+A R1 = R2
+B. R1 = R2
+C. R1 = 2R2
+D. R1 = 4R2
+26.A body, projected with a certain kinetic energy, has a horizontal range R. The kinetic energy
+will be minimum at a position of the projectile when its horizontal range is
+A. R
+B. 3R/4
+C. R/2
+D. R/4
+27.A bullet is fired horizontally from a rifle at a distant target. Ignoring the effect of air
+resistance, what is the horizontal and vertical acceleration of the bullet?
+Vertical
+A.
+9.8 ms-2
+9.8 ms-2
+B.
+9.8 ms-2
+O ms-2
+C.
+O ms-2
+9.8 ms-2
+D.
+0 ms-2
+O ms-2
+28.A ball is thrown at the angle of 45o with the horizontal, then
+A. The path of the ball is parabola and horizontal range is maximum
+B. The path of the ball is parabola and horizontal range is minimum
+C. The path of the ball is straight line and horizontal range is maximum
+D. The path of the ball is semi-circle having maximum diameter
+29. The maximum range of a gun on horizontal terrain in 9 km. If g = 10 m/s2. What must be the
+muzzle velocityofthe shell?
+A. 100 m/s
+B. 200 m/s
+C. 300 m/s
+D. 400 m/s
+30.At maximum height on the trajectory which characteristic of projectile becomes zero
+A. Acceleration
+B. Net Velocity
+C. Vertical velocity
+D. Horizontal velocity
+31. Which shows the correct relation between time-of-flight T and maximum height H?
+A H= T?
+B. H = 8T2
+C. H = 9
+D. H =
+T2
+gT2
+32.The trajectory (or path) of a projectile flying against strong air current is
+A.Straight line
+B. Parabola
+C. Hyperbola
+D. Not a parabola
+33.A projectile is projected at an angle of 45o then ratio of K.E. at maximum height to K.E.max?
+A. 1:2
+B. 2:1
+C. 1:V2
+D. V2:1
+34.At which angle of projection range of projectile will be half of its maximum value?
+A. 150
+B. 300
+C. 600
+D. 900
+35.A projectile is projected with angle "e" with positive y-axis time of flight will be
+A. t =
+2vising
+B. t = 2vi
+2vicos
+c. t -
+D. t = 2visin20
+cS
+CamScanner
+
+=== PAGE 4 ===
+36.The range of projectile at 30o is R30 and at 60o is R6o then
+A. R30 = R60 always
+B. R30 = 2R60
+Spceds
+C. 2R30 = R60
+D. R3o = R6o if initial-veloeities are same
+37.An aero-plane is flying at a constant horizontal velocity of 600 km/h at an elevation of 6 km
+towards a point directly above the target on the earth's surface. At an appropriate time, the
+pilot releases a ball so that it strikes the target at the earth. The ball will appear to be falling
+A. On a parabolic path as seen by pilot in the plane
+B. Vertically downwards along a straight path as seen by pilot in the plane
+C. On a zig-zag path as seen by pilot in the plane
+D. On a parabolic path as seen by an observer on the ground near the target
+E. Both B& D are correct
+A.9.8s
+B. 0s
+C. 1s
+D. 11m
+39.At maximum height on the trajectory which property of projectile becomes zero?
+A. Acceleration
+B. Vertical velocity
+C. Velocity
+D. Horizontal velocity
+40. Two projectiles are projected at an angle of 200 and 700 with same velocity, which one has
+longer range?
+A.Which is firedat 200
+B. Both have same range
+C. Which is fired at 700
+D. None of these
+41. The path followed by a projectile is known as its:
+A. Range
+B. Trajectory
+C. Cycle
+D. Height
+42.For which of the following angles range is maximum?
+A. 430
+B. 300
+C. 600
+D. None
+43.A projectile is fired horizontally with an initial speed of 20 m/s. Its horizontal speed 3s later
+is
+A. 20m/s
+B. 6.67 m/s
+C. 60 m/s
+D. 29.4 m/s
+44.A projectile is fired horizontally with an initial speed of 20 m/s. Its vertical speed 3s later is
+(take g = 10 m/s2)
+A.30m/s
+B. 0 m/s
+C. 20 m/s
+D. 10 m/s
+45.For projectile motion in the absence of air resistance:
+A.Vertical speed is constant
+B. Horizontal acceleration is zero
+C.Horizontalforceisconstant
+D. Vertical acceleration is zero
+46.The range of projectile depends upon the velocity of the projection and angle of the
+projection. For a fixed velocity, when the angle of projection is larger than 45o. Which of the
+following is correct?
+A.Both theheight and therange attained bytheprojectilewill be less
+B. The height attained by the projectile will be less but the range is more
+C. Both the height and range attained by the projectile will be more
+D. The height attained by the projectile will be more but the range is less
+cS
+CamScanner
+
+=== PAGE 5 ===
+47.At what angle of projection of a projectile the range becomes half of its maximum value
+A.750
+B. 200o
+C. 300
+D. 400
+48.Vertical velocity vs time graph for a projectile motion
+A. Varies linearly
+B. Follow a parabolic path
+C. Is constant
+D. Is linear
+49.A stone thrown horizontally from the top ofa tall building follows a path that is:
+A. Circular
+B. Hyperbolic
+C. Made of two straight line segments
+D. Parabolic
+50.At what pair of angles for a projectile the ranges are equal?
+A. 20, 600
+B. 60,300
+C. 40, 600
+D. 00, 900
+51.At highest point in a projectile motion, the velocity will be:
+A. Vx=0 Vy= 0
+B.Vx=OVy=constant
+C. vx = constant Vy= constant
+D. Vx = constant Vy= 0
+52.A projectile is launched, its velocity is maximum at:
+A. Point of projection
+B. Highest point
+C. Between launching and highest point
+D. All points
+53.A projectile is thrown at an angle of 45o with horizontal and its range is Ri. Another
+projectile is thrown at an angle of 45o with vertical and its range is R2. The relation between
+R1 and Rz is:
+A. R2 = 2R1
+B. R1 = 2R2
+C. R1 = R2
+D. 3R1 = R2
+54.During a projectile path, air friction affects:
+A.Initial velocity oflaunch
+B.Horizontal motion only
+C. Vertical motion only
+D.Bothhorizontaland vertical motions
+55.In projectile motion, the range of projectile will be maximum at an angle of:
+A. 30 degrees
+B. 45 degrees
+C. 60 degrees
+D. 90 degrees
+56. Which of the following pair of angles have same range for a projectile?
+A. 100 and 200
+B. 75o and 150
+C. 45° and 600
+D. 0°and 300
+57.A projectile is launched at 45o to the horizontal with initial Kinetic Energy E. Assuming air
+resistance to be negligible, what will be the kinetic energy of the projectile when it reaches
+its highest point?
+A.0.71E
+B. 0.50 E
+C. 0.87 E
+D. E
+58.A stone is thrown horizontally with an initial speed of 30 m/s from a bridge. Find the stone's
+total speed when it enters the water 4 seconds later (Ignore air resistance.)
+A. 30 m/s
+B. 40 m/s
+C. 50 m/s
+D. 60 m/s
+59.A ball is projected horizontally with a velocity of 5 ms-1 from the top of a building 19.6 m
+high. How long will the ball take to hit ground?
+A. V2s
+B. 2s
+C. V3s
+D. 3s
+CamScanner
+
+=== PAGE 6 ===
+60.A boy can throw a stone up to maximum height of 10 m. The maximum horizontal distance
+that the boy can throw is
+A. 0 m
+B. 10V2m
+C. 20 m
+D. 20V2 m
+61.A particle (a) is dropped from a height and another particle (b) is thrown in horizontal
+direction with speed of 5 m/sec from the same height. The correct statement is
+A. Particle (a) will reach at ground first with respect to particle (b)
+B. Particle (b) will reach at ground first with respect to particle (a)
+C. Both particles will reach at ground simultaneously
+D. Both particles will reach at ground with same speed
+62.An aero-plane flying 490 m above ground level at 100 m/s, releases a block. How far on
+ground will it strike
+A. 1km
+B. 2 km
+C. 0.1 km
+D. 0.01 km
+63.Large number of bullets are fired in all directions with the same speed v. What is the
+maximum area on the ground on which these bullets will spread?
+A.
+B. Tiv3
+g3
+TTV4
+D.
+64. When a projectile is fired at an angle  w.r.t. horizontal with velocity v, then its vertical
+componentis:
+a. Remains same
+b. Goes on increasing with height
+c.Goes ondecreasingwithheight
+d.First increases and then decreases with height
+65.In the above question, the horizontal component (ignoring air resistance) :
+Remains same
+b.Goes on increasingwith height
+c. Goes on decreasing with height
+d. First increases and then decreases with height
+66.If R is the maximum horizontal range of a particle, then the greatest height attained by it is:
+a. R
+b. 2R
+d. R
+c.
+obtained, then the angle of the projection with the horizontal is:
+a. tan-i(2)
+b. tan-1(4)
+c. tan-(3)
+d. tani(1)
+68.A ball is projected at an angle 0 w.r.t. horizontal, its acceleration at the highest point is:
+a.Zero
+b.Directed upwards
+c.Directdownwards
+d. Such as cannot be predicted
+69.A body is projected at such an angle that the horizontal range is three times the greatest
+height. The angle of projection is:
+a. tan-1(4/3)
+b. tan-1(2/4)
+c. tan-1(3/4)
+d. tan-1(4/2)
+70.A person can throw a stone to a maximum distance of 100 m. The greatest height to which
+he can throw the stone is:
+a. 100 m
+b. 75 m
+c. 50 m
+d. 25 m
+cS
+CamScanner
+
+=== PAGE 7 ===
+71.A shot is fired from a point at a distance of 200 m from the foot of a tower 100 m high so that
+it just passes over it. The direction of shot is:
+a. 30°
+b. 45°
+c. 60°
+d. 70°
+72.A bullet is dropped from the same height when another bullet is fired horizontally. They will
+hit the ground:
+a. Simultaneously
+b.Dependsontheobserver
+c.Oneaftertheother
+d.KeaFarqPartaKoeBheAePhle.
+a.Horizontal componentofvelocity
+b.Vertical component ofvelocity
+73.A gun fire two bullets at 60° and 30°with the horizontal. The bullet strikes at some
+horizontal distance.The ratio of maximum height for the two bullets is in the ratio:
+a.2:1
+b.3:1
+c.4:1
+d. 1:3
+74.A gun fire two bullets at 60° and 30° with the vertical. The bullet strikes at some horizontal
+distance. The ratio of maximum height for the two bullets is in the ratio:
+a. 2:2
+b. 1:3
+c. 1: 4
+d. 3:1
+75.A body is projected at an angle of 30° with the horizontal and with a speed of 30 m/s. What
+is the angle with the horizontal after 1.5 seconds? (Take g = 10 m/s2)
+a. 0°
+b. 30°
+c. 60°
+.06 'p
+76.An arrow is shot into the air. Its range is 200 meters and its time of flight is 5 sec. If the value
+of g is assumed to be 10 m/s2, then the horizontal component of the velocity of arrow is:
+a. 25 m/s
+b. 40 m/s
+c. 31.25 m/s
+d. 12.5 m/s
+77.In the running question, the maximum height attained by the arrow is:
+a. 25 m
+b. 25 m
+c. 31.25 m
+d. 40 m
+78.In the running question, the vertical component of the velocity is:
+a.12.5m/s
+b.31.25m/s
+c. 25 m/s
+d. 40 m/s
+79.In the running question, the angle of projection with the horizontal is:
+a. Tan-i()
+b. Tan-1(3)
+c. Tan-i(
+d. Tan-i(
+80.A particle covers 50 m distance when projected with an initial speed. On the same surface it
+will cover a distance when projected with double the initial speed.
+a. 100 m
+b. 150 m
+c. 200 m
+d.250m
+81.The horizontal range of a projectile is 4v3 times its maximum height. Its angle of projection
+will be:
+a. 45°
+b. 60°
+.06 '
+d. 30°
+82.The range of a projectile is 100 m. Its kinetic energy will be maximum after covering a
+distance of:
+a. 25 m
+b. 50 m
+c. 75 m
+d.100m
+83.An aero plane is flying horizontally at a height of 490 m with a velocity of 150 m/s. A bag
+containing food is to be dropped to the jawns of the ground. How far from them should the
+bag be dropped so that it directly reaches them? (Take g = 9.8 m/s^2)
+a. 1000 m
+b. 1500 m
+c. 750 m
+d. 2000 m
+CamScanner
+
+=== PAGE 8 ===
+Answer Keys
+43
+57
+71
+15
+29
+44
+58
+72
+16
+30
+17
+31
+45
+59
+73
+18
+46
+60
+74
+32
+61
+47
+75
+19
+33
+62
+76
+34
+48
+20
+77
+21
+35
+49
+63
+50
+22
+36
+64
+78
+51
+65
+79
+23
+37
+52
+66
+80
+10
+38
+53
+25
+39
+67
+81
+11
+26
+40
+54
+68
+82
+12
+55
+69
+83
+13
+41
+27
+56
+70
+14
+42
+28
+

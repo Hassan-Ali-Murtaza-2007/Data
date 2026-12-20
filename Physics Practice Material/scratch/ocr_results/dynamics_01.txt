@@ -1,0 +1,553 @@
+=== PAGE 1 ===
+MOTION AND FORCE
+Chapter
+PRACTICE EXERCISE
+(1)
+and final coordinates, which results in the displacement with the largest magnitude?
+(a) x, = 4m,xr= -2m
+(b) x, = -4m,x =4m
+(c) x; = 4m, Xr=6m
+(d) x, = -4m, xr = -8m
+(2)
+A stone is dropped from the top of a cliff of height 30m. At the same instant another
+stone is projected vertically upwards from the ground with a speed of 30 m/s. The two
+stones will cross each otherafter atime
+(a) Is
+(b) 2s
+(c) 3s :
+(d) 4s
+(3)
+Which of the following must always be true?
+I. If an objcct's acceleration is constant, then it must move in a straight linc.
+II. If an object's acceleration is zero, then its speed must remain constant.
+Ii. If an object's speed remains constant, then its acceleration must be zero.
+(a) I and Il only
+(b) I and II only
+(c) il only
+(d). III only
+(4)
+A stone is thrown horizontally with an initial speed of 30 m/s from a bridge. Find thc
+stone's total spced when it enters the water 4 sceonds later. (Ignore air resistance.)
+(a) 30 m/s
+(b) 40 m/s
+(c) 50 m/s
+(d) 60 m/s
+(5)
+A baseball is thrown vertically into the air. The acceleration of the ball'at its highest
+point is
+(a) 2g, down
+(b) g, up
+(c) Zero
+(d) g, down
+(6)
+A feather, initially at rest, is released in a vacuum 12 m above the surface of the earth.
+Which of the following statements is correct?
+(a) The maximum velocity of thefeather is 9.8 m/s
+(b) The acceleration of the feather remains constant during the fall
+(c) The acceleration of the feather increases during the fall
+(d) The acceleration of the feather decreases until terminal velocity is reached
+(7)
+The displacement time graph for a particle moving in a straight line is shown below, The
+accelerations of the particle during the intervals OA, AB, BC and CD are
+(a) 0, 0, +, 0
+(b) +, 0, -, +
+(c) -, 0, -, -
+(d) -, 0, +, 0
+(8)
+A baseball is hit straight up and is caught by the catcher 2.0 s later. The maximum
+height of the hall during this interval is:
+(a) 4.9m
+(b) 19.6m
+(c) 9.8m
+(d) 12.6m
+40
+CamScanner
+
+=== PAGE 2 ===
+Chapter-3
+Motion and Force
+(9)
+Yelocity-Time Graph
+CoSCA
+Case B
+Velocity (m/s)
+(s/w) h1010t
+Time (rnsee)
+3678
+Tun (msee)
+E678
+Time (sec)
+(a) Case B
+(b) In both cases same
+(c) Case A
+(d) Nonc of these
+(10)
+(a) Are at rest
+(b) Are moving slowly
+(c) Move with high velocity
+(d) Move with velocity comparable to velocity of light
+A person standing on a horizontal floor feeis two forces: the downward pull of gravity
+(11)
+and the upward supporting force from the floor. These two forces
+(a) Have equal magnitudes and form an action/reaction pair
+(b) Have equal magnitudes but do not form an action/reaction pair
+(c) Have unequal magnitudes and form an action/reaction pair
+(d) Have unequal magnitudes and do not form an action/reaction pair
+(12)
+A frictionless inclined plane of length 20 m has a maximum vertical height of 5 m. If an
+object of mass 2 kg is placed on the plane, which of the following best approximates the
+net force it feeis?
+(a) 5 N
+(b) 10.N
+(c) 15 N
+(d) 20 N
+(13)
+Imran travels 2m with speed vi and then 2m with speed v2 his average speed is
+V, +V2
+(b)
+(a)
+V,V2
+(c)
+(d)
+V,+V2
+Y, +V2
+(14)
+A 20 N block is being pushed across a horizontal table by an 18 N force. If the coefficient
+of kinetic friction between the block and the table is 0.4, find the acceleration of the block.
+(a) 0.5 m/s2
+(b) 1. m/s2
+(c) 5 m/s2
+(d) 7.5 m/s2
+(15)
+Why does an object falling in the earth's gravitational field reach a steady velocity?
+(a) Air resistance increases with increase in velocity
+(c) The mass of the object remains constant
+(d) The weight of the object increases as it flls
+(16)
+they are released from. rest.
+(b)
+(a)
+M+m
+M+m
+M-m
+(d)
+(c)
+M+m
+41
+CS
+CamScanner
+
+=== PAGE 3 ===
+Chapter-3
+.(in
+secon
+(17)
+The
+t* + 16t + 2 . The velocity of the body will be zero at time
+as X -
+(b) 10s
+(a) 8s
+(d) 14s
+(c) 12s
+(18)
+(b) Force acting
+(a) Chance of collision
+(d) Impulse
+(c) Velocity
+(61)
+The collision between two bodies may be elastic if bodies are
+(b) Soft and elastic
+(a) Solid and soft
+(d) Hard and elastic
+(c) Solid and hard
+(20)
+downward direction with a speed.
+m,u
+m,u
+(b)
+(a)
+m,
+(m,+m,) u
+(d) u
+(m, - m,)
+(21)
+.resulting displacement and distance of travel?
+6min
+3 min
+10 min
+0 min
+20
+30
+40
+10
+-10
+50
+Positionfvd
+(a) 55yards left and 90 yards
+(b) 50yards left and 95 yards
+(c) 55yards lefi and 95. yards
+(d) 45yards left and 95 yards
+(22)
+A body is falling freely under gravity. How much distance it falls during an interval of
+time between is' and 2nd seconds of its motion, taking g-10?
+(a) 10 m
+(b) 15 m
+(c) 20 m
+(d) 25 m
+(23)
+A body goes from A to B with a velocity of 40 kmh-' and returns from B to A with a
+(a) 50 kmh-l
+(b) 45 kmh-l
+(c) 55 kmh-l
+(d) Zero
+(24)
+(a) Momentum changes but K.E remain conserve
+(b) K.E changes but momentum remain conserve
+(c) Both momentum and K.E changes
+(d) Both momentum and K.E remain conserve
+(25)
+high, How long will the ball take to hit the ground?
+(a) 2s
+(c) V3s
+(b) 2s
+(d) 3s
+CamScanner
+
+=== PAGE 4 ===
+Chapter-3
+Motion and Force
+(26)
+(b) Equal
+(a) Unequal.
+(d) None of thesc
+(c) Zero
+(27)
+(a) 1s' law of motion
+(b) 2nd law of motion
+(d) Law of conservation of energy
+(28)
+(a) A gas filled balloon
+(b) Bullet fired from gun
+(c) A football kicked :
+(d) A base ball shot
+(29)
+(a) 2K
+(b) K
+(d)
+(c)
+(30)
+(a) 200
+(b) 350
+(d) 75%
+(c) 600
+(31)
+between them increases at the rate of 4m/sec. Then their speeds are
+(a) 5m/s, 1m/s
+(b) 3m/s, 3m/s
+(c) 6m/s, 1m/s
+(d) 4m/s, 2m/s 
+(32) 
+A projectile throws at an angle of 30° with the horizontal has a range Rr, and attains a
+maximum height hi. Another projectile thrown, with the same velocity at- an angle 30o
+with the vertical has a range Rz and attains a maximum height h2. The relation between
+Ri and R2 is
+(a) R, =:
+(b) RI =R2
+(d) R1 =4 R2
+(c) R1 =2R2
+(33)
+Two masses, each equal to m, are attached to one another by a mass less string passing
+over a smooth pulley. The tension in the string is
+(b) 2mg
+(a) mg
+mg
+(c)
+(d) Zero
+(34)
+(a) Second law of motion
+(b) Third law of motion
+(c) First law of motion
+(d) Law of gravitation.
+(35)
+balloon is
+(a) 8×10-l N
+(b) 8×10-2N
+(c) 8x10-3 n
+(d) 8×10-4 N
+43
+CamScanner
+
+=== PAGE 5 ===
+Chapter-3
+(36)
+(b) Push against the air
+(a) React against the rocket and push.it up
+(c) Push against the earth
+(37)
+and at a discharge of 0.0001m's'l is.
+(b) 1ON
+(a) IN
+(d) none
+(c) 100N
+(38)
+Time rate of change of momentum is equal to
+(b) Impulse
+(a) Force
+(d) Both (a) and (c)
+(c) Velocity
+(39)
+The ratio of distance to displacement along a semi circle of radius r is
+(b) π/2
+(a) 2元
+(c) π
+(d) None of these
+(40)
+Why Ballistic missiles fail in some circumstances of precision.
+(a) Due to their shape
+(b) Due to air resistance
+(c) Due to angle of projection
+(d) All of these
+(41)
+(a)
+(b)
+(c)
+(d)
+(42).
+energy will be minimum at a position of'the projectile when its horizontal range is
+(a) R
+(b) 3R/4
+(c) R/2
+(d) R/4
+(43)
+A boy can throw a stone upto maximum height of 10 m. The maximum horizontal distance
+that the boy can throw is
+(a) 0m
+(b) 10 /2 m
+(c) 20 m
+(d) 20 /2 m
+(44)
+The ratio of distance to displacement along a semi-circle of radius r is
+(a) 2n
+(b) 元 
+(c) 元/2
+A projcctile is launched at point O and follows the path OPQRS, as shown. Air
+(45)
+(d) 元/4
+resistance may be neglected.
+Which statement is true for the projectile when it is at the highest point Q of its path?
+(a) The horizontal component of the projectile's acceleration is zero.
+(b) The horizontal component of the projectile's velocity is zero.
+(c) The kinetic energy of the projectile is zero.
+(d) The momentum of the projectile is zero.
+44
+cS
+CamScanner
+
+=== PAGE 6 ===
+Chapter-3
+Motion and Force
+momentum?
+(a) 2kgms-2
+(b) 4kgms-2
+(c) 8kgms-2
+(d) 16kgms-2
+(47)
+seconds.
+(a) 1 : 3 : 5
+(b) 1 : 4 : 9
+(c) 1 : 25 : 45
+(d) 1 : 20 : 45
+(48)
+10,(xI N uphnist
+Sideways Fforce
+500.N
+weight
+9000 N
+What is the vertical component of the resultant force on the balloon?
+(a) 500 N
+(b) 1000 N
+(c) 10000 N
+(d) 10500 N
+(49)
+The instantaneous acceleration is the limit of average acceleration as Ar -→ O is given by
+(a) ains = lim
+(b) ains= lim 
+At-0 At
+Aa
+(c) ains= lim
+(d) ains= lim
++ A1-0 At
+A1-0 At
+(50)
+When force of 1N is applied on a body of mass 100g then the acceleration would be
+(a) 5ms-2
+(b) 0.5ms-2
+(c) 10ms*2
+(d) 0. Ims-2.
+ANSWERKEY
+28
+18
+19
+29
+50
+30
+20
+45
+CamScanner
+
+=== PAGE 7 ===
+Motion and F
+Chapter-3
+EXPLANATORY NOTES
+(2)
+I'a='s+'s
+30 = (30)t
+I = Isec
+(3)
+According to statement of 2nd law of motion..
+(4)
+= /30° + 10° × 42 = 50
+(5)
+-At highest point a = g, and its direction is downward.
+(6)
+A frcely falling body has constant acceleration (a = g)
+(7)
+Slope of d-t graph is velocity.
+(8)
+H:
+(9)
+Case A
+-3-5
+-8
+Case B
+-1-3
+(10)
+Newton's law hold good for massive bodies having small velocity.
+(1)
+Two forces are on same object.
+(12)
+sin0=
+20
+Fa =mgsino=(2)(10)()=5N
+20m
+5m
+CamScanner
+
+=== PAGE 8 ===
+Motion and Force
+Chapter-3
+Y+?
+(4)
+F. =F
+anp
+hicrion
+ma= Fap -μf
+(2)(a)=(18) -(0.4)(20)
+a.=- Sms-
+(15)
+(16)
+Mg-T = Ma
+T-mg = ma
+(M-m)g=(M+m)a
+M-m
+u+W
+(17)
+dx
+-2
++16t+ 2
+-2t'
+161 + 2
+dt
+16
++16
+16
+48
+12sec
+(18)
+IFxt ↑=△P
+(19)
+Book statement
+(20)
+(21)
+.S= AB+BC+CD
+d= AB-BC+CD
+(22)
+CamScanner
+
+=== PAGE 9 ===
+.Motion and F
+Chapter-3
+(23)
+Displacement is zi
+(24)
+In an inelastic collision, kinetic energy is not conserved.
+(25)
+(26)
+They have same acceleration due to gravity.
+(27)
+Working principle of rocket.
+(28)
+Action and reaction are equal but opposite.
+(29)
+[K.E].. = K.E, cos0
+(30)
+Angle which is closer to 45°
+(31)
+Y+ +', = 6ms-!
+If -v2 = 4ms-1
+(32)
+, = 300
+009=。0-006=0
+006=009+:0=0+
+Then, R = R.
+(33)
+Tension is always equal to weight.
+(35)
+mv
+(37)
+pxV×v
+10' ×l×10- ×10 =1N
+(38)
+(39)
+d 2r
+(40)
+Air resistance effect both direction (horizontal and vertical)
+V' sin 20
+(41)
+R:
+→ R oc v? (Parabola along y-axis)
+cS
+CamScanner
+
+=== PAGE 10 ===
+Chapter-3
+Motion and Force
+v; (sin 90)*
+= 200m°s-?
+H=
+2g
+v; sin 2(45)
+200
+20m
+10
+(44)
+2/
+(45)
+(46)
+So
+(47)
+Sm=v+(2n-1)
+S,=5(2(0)-1) = 5m
+S, =5[2(2)-1]=15m
+S, =5[2(3)-1]= 25m
+S, :S, :S, = 5:15 :25
+=1:3:5
+=limμ→0
+(49)
+(50)
+10ms²
+6.1
+49
+CS
+CamScanner
+

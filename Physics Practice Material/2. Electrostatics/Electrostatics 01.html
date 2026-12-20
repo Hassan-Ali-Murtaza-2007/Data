@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrostatics 01 — Charge & Coulomb's Law</title>
+<style>
+  :root{
+    --bg:#eef1f8; --bg2:#e4e8f4;
+    --panel:#ffffff; --panel-2:#f7f8fc;
+    --ink:#1e2333; --muted:#5b6377; --faint:#8891a5;
+    --line:#e2e6f0; --line-2:#d7dcea;
+    --brand:#6d4bf0; --brand-2:#9333ea; --brand-3:#2563eb;
+    --accent:#7c3aed;
+    --ok:#0d9f6e; --ok-bg:#e5f7ef; --ok-line:#8fe0c2;
+    --no:#e11d48; --no-bg:#fdeaef; --no-line:#f6b9c8;
+    --chip:#eef0f8;
+    --shadow:0 1px 2px rgba(24,28,45,.05), 0 8px 24px -12px rgba(45,40,120,.18);
+    --shadow-lg:0 20px 50px -22px rgba(50,40,130,.45);
+    --radius:18px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  :root[data-theme="dark"]{
+    --bg:#0c0f1a; --bg2:#0a0d16;
+    --panel:#141826; --panel-2:#1a1f30;
+    --ink:#e8ebf4; --muted:#a3abc0; --faint:#727c96;
+    --line:#232a3d; --line-2:#2c3550;
+    --brand:#8b6bff; --brand-2:#b06bff; --brand-3:#5b9bff;
+    --accent:#a78bfa;
+    --ok:#34d399; --ok-bg:#0f2a22; --ok-line:#1d5c47;
+    --no:#fb7185; --no-bg:#2b1420; --no-line:#5f2338;
+    --chip:#222840;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
+    --shadow-lg:0 24px 60px -24px rgba(0,0,0,.75);
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#0c0f1a; --bg2:#0a0d16;
+      --panel:#141826; --panel-2:#1a1f30;
+      --ink:#e8ebf4; --muted:#a3abc0; --faint:#727c96;
+      --line:#232a3d; --line-2:#2c3550;
+      --brand:#8b6bff; --brand-2:#b06bff; --brand-3:#5b9bff;
+      --accent:#a78bfa;
+      --ok:#34d399; --ok-bg:#0f2a22; --ok-line:#1d5c47;
+      --no:#fb7185; --no-bg:#2b1420; --no-line:#5f2338;
+      --chip:#222840;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
+      --shadow-lg:0 24px 60px -24px rgba(0,0,0,.75);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:var(--sans); color:var(--ink);
+    background:
+      radial-gradient(1100px 520px at 82% -8%, rgba(124,58,237,.14), transparent 60%),
+      radial-gradient(900px 500px at 8% 4%, rgba(37,99,235,.12), transparent 55%),
+      linear-gradient(180deg,var(--bg),var(--bg2));
+    background-attachment:fixed;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- Header ---------- */
+  .hero{
+    position:relative; overflow:hidden; color:#fff;
+    background:linear-gradient(120deg,#4c2fb8 0%, #6d4bf0 42%, #9333ea 78%, #7c3aed 100%);
+    border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .hero .fieldart{position:absolute; inset:0; width:100%; height:100%; opacity:.5; pointer-events:none}
+  .hero-inner{
+    position:relative; max-width:1080px; margin:0 auto;
+    padding:38px 22px 30px; z-index:1;
+  }
+  .kicker{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:#e9e2ff; background:rgba(255,255,255,.14);
+    padding:6px 12px; border-radius:999px; border:1px solid rgba(255,255,255,.22);
+    backdrop-filter:blur(4px);
+  }
+  .hero h1{
+    font-family:var(--serif); font-weight:700; margin:16px 0 6px;
+    font-size:clamp(30px,5.4vw,50px); line-height:1.05; letter-spacing:-.01em;
+    text-shadow:0 2px 24px rgba(0,0,0,.22);
+  }
+  .hero .sub{font-size:clamp(15px,2.2vw,19px); color:#efe9ff; max-width:60ch; margin:0}
+  .hero-stats{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+  .stat{
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2);
+    border-radius:14px; padding:10px 15px; backdrop-filter:blur(6px);
+  }
+  .stat b{display:block; font-size:20px; font-weight:800; line-height:1}
+  .stat span{font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:#e6ddff}
+
+  /* ---------- Toolbar ---------- */
+  .toolbar{
+    position:sticky; top:0; z-index:50;
+    background:color-mix(in srgb, var(--panel) 86%, transparent);
+    backdrop-filter:blur(14px) saturate(1.3);
+    border-bottom:1px solid var(--line);
+  }
+  .toolbar-inner{
+    max-width:1080px; margin:0 auto; padding:10px 22px;
+    display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px;
+  }
+  .seg{display:inline-flex; background:var(--chip); border:1px solid var(--line-2); border-radius:11px; padding:3px}
+  .seg button{
+    border:0; background:transparent; color:var(--muted); font-weight:650;
+    font-size:13.5px; padding:7px 14px; border-radius:8px; cursor:pointer; font-family:inherit;
+    transition:.15s;
+  }
+  .seg button.on{background:var(--panel); color:var(--brand); box-shadow:var(--shadow)}
+  .seg button:hover:not(.on){color:var(--ink)}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:7px; cursor:pointer; font-family:inherit;
+    font-size:13.5px; font-weight:650; color:var(--ink);
+    background:var(--panel); border:1px solid var(--line-2); border-radius:11px;
+    padding:8px 13px; transition:.15s;
+  }
+  .btn:hover{border-color:var(--brand); color:var(--brand); transform:translateY(-1px)}
+  .btn svg{width:16px;height:16px}
+  .spacer{flex:1 1 auto}
+
+  .score{
+    display:flex; align-items:center; gap:11px; margin-left:auto;
+    font-size:13.5px; color:var(--muted); font-weight:600;
+  }
+  .score b{color:var(--ink); font-weight:800}
+  .bar{width:118px; height:8px; border-radius:99px; background:var(--chip); overflow:hidden; border:1px solid var(--line-2)}
+  .bar>i{display:block; height:100%; width:0;
+    background:linear-gradient(90deg,var(--brand-3),var(--brand),var(--brand-2)); transition:width .4s ease}
+
+  /* ---------- Navigator ---------- */
+  .navwrap{max-width:1080px; margin:14px auto 0; padding:0 22px}
+  .navgrid{
+    display:none; grid-template-columns:repeat(auto-fill,minmax(34px,1fr)); gap:6px;
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:12px; box-shadow:var(--shadow);
+  }
+  .navgrid.show{display:grid}
+  .navgrid a{
+    display:flex; align-items:center; justify-content:center; height:32px;
+    font-size:12.5px; font-weight:700; text-decoration:none; color:var(--muted);
+    border:1px solid var(--line-2); border-radius:8px; background:var(--panel-2); transition:.12s;
+  }
+  .navgrid a:hover{border-color:var(--brand); color:var(--brand); transform:translateY(-1px)}
+  .navgrid a.ans{border-color:transparent; background:var(--chip); color:var(--ink)}
+  .navgrid a.correct{background:var(--ok-bg); color:var(--ok); border-color:var(--ok-line)}
+  .navgrid a.wrong{background:var(--no-bg); color:var(--no); border-color:var(--no-line)}
+
+  /* ---------- Questions ---------- */
+  main{max-width:1080px; margin:22px auto 0; padding:0 22px 90px}
+  .qcard{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px 24px 20px; margin-bottom:16px; box-shadow:var(--shadow);
+    scroll-margin-top:96px; transition:box-shadow .2s, transform .2s, border-color .2s;
+  }
+  .qcard:hover{box-shadow:var(--shadow-lg)}
+  .qhead{display:flex; gap:14px; align-items:flex-start}
+  .qnum{
+    flex:0 0 auto; width:38px; height:38px; border-radius:11px;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:15px; color:#fff;
+    background:linear-gradient(140deg,var(--brand-3),var(--brand) 55%,var(--brand-2));
+    box-shadow:0 6px 16px -8px rgba(109,75,240,.9);
+  }
+  .qbody{flex:1 1 auto; min-width:0}
+  .stem{font-family:var(--serif); font-size:17.5px; line-height:1.5; color:var(--ink)}
+  .stem .lead{font-style:italic; color:var(--muted)}
+
+  .fig{margin:16px 0 4px; display:flex; justify-content:center}
+  .fig svg{max-width:100%; height:auto; color:var(--ink)}
+  .figcap{text-align:center; font-size:12.5px; color:var(--faint); margin-top:4px}
+
+  .opts{display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:16px}
+  .opt{
+    display:flex; align-items:center; gap:11px; text-align:left; width:100%;
+    background:var(--panel-2); border:1.5px solid var(--line); border-radius:12px;
+    padding:11px 14px; cursor:pointer; font-family:inherit; font-size:15px; color:var(--ink);
+    transition:.14s; position:relative;
+  }
+  .opt:hover{border-color:var(--brand); background:color-mix(in srgb,var(--brand) 7%,var(--panel-2))}
+  .opt .key{
+    flex:0 0 auto; width:25px; height:25px; border-radius:7px;
+    display:flex; align-items:center; justify-content:center; font-weight:800; font-size:13px;
+    background:var(--chip); color:var(--muted); border:1px solid var(--line-2); transition:.14s;
+  }
+  .opt .txt{flex:1 1 auto}
+  .opt .mark{margin-left:auto; width:20px; height:20px; opacity:0; transition:.14s; flex:0 0 auto}
+  .opt.correct{border-color:var(--ok-line); background:var(--ok-bg)}
+  .opt.correct .key{background:var(--ok); color:#fff; border-color:transparent}
+  .opt.correct .mark{opacity:1; color:var(--ok)}
+  .opt.wrong{border-color:var(--no-line); background:var(--no-bg)}
+  .opt.wrong .key{background:var(--no); color:#fff; border-color:transparent}
+  .opt.wrong .mark{opacity:1; color:var(--no)}
+  .opts.locked .opt{cursor:default}
+  .opts.locked .opt:hover{border-color:var(--line); background:var(--panel-2)}
+  .opts.locked .opt.correct:hover{border-color:var(--ok-line); background:var(--ok-bg)}
+  .opts.locked .opt.wrong:hover{border-color:var(--no-line); background:var(--no-bg)}
+
+  /* diagram options (graphs / spheres / cubes) */
+  .opt.figopt{flex-direction:column; align-items:stretch; gap:8px; padding:12px 12px 10px}
+  .opt.figopt .top{display:flex; align-items:center; gap:9px}
+  .opt.figopt .figbox{display:flex; justify-content:center; padding:4px 0}
+  .opt.figopt .figbox svg{color:var(--ink)}
+
+  .qfoot{display:flex; align-items:center; gap:12px; margin-top:14px; min-height:22px}
+  .reveal{
+    background:none; border:0; color:var(--brand); font-weight:700; font-size:13px;
+    cursor:pointer; font-family:inherit; padding:0; display:inline-flex; align-items:center; gap:6px;
+  }
+  .reveal:hover{text-decoration:underline}
+  .verdict{font-size:13.5px; font-weight:700; display:none; align-items:center; gap:7px}
+  .verdict.good{color:var(--ok); display:inline-flex}
+  .verdict.bad{color:var(--no); display:inline-flex}
+  .anschip{
+    display:none; font-size:13px; font-weight:700; color:var(--ok);
+    background:var(--ok-bg); border:1px solid var(--ok-line); border-radius:8px; padding:3px 10px;
+  }
+  .anschip.show{display:inline-flex}
+
+  .qcard.hide{display:none}
+
+  /* math helpers */
+  sup,sub{font-size:.72em; line-height:0}
+  .fr{display:inline-flex; flex-direction:column; text-align:center; vertical-align:-.55em; margin:0 .12em; line-height:1.05}
+  .fr>span{padding:0 .28em}
+  .fr .n{border-bottom:1.4px solid currentColor; padding-bottom:1px}
+  .fr .d{padding-top:1px}
+  .sqrt{border-top:1.4px solid currentColor; padding:0 .12em 0 .05em; margin-left:.05em}
+  .sqrt::before{content:"√"; margin-left:-.16em; border-top:none}
+
+  /* ---------- Answer key ---------- */
+  .keysec{max-width:1080px; margin:10px auto 0; padding:0 22px 70px}
+  .keycard{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .keycard h2{
+    font-family:var(--serif); margin:0; padding:18px 22px; font-size:21px;
+    border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px;
+  }
+  .keycard h2 .em{color:var(--brand)}
+  .keytable{padding:16px 18px 20px; overflow-x:auto}
+  table.key{border-collapse:separate; border-spacing:6px; margin:0 auto; min-width:520px}
+  table.key td{
+    width:44px; height:38px; text-align:center; border-radius:9px;
+    background:var(--panel-2); border:1px solid var(--line);
+  }
+  table.key td .qn{display:block; font-size:11px; color:var(--faint); font-weight:700; line-height:1}
+  table.key td .av{display:block; font-size:15px; font-weight:800; color:var(--brand); line-height:1.2}
+
+  /* ---------- Footer ---------- */
+  footer{max-width:1080px; margin:0 auto; padding:26px 22px 60px; color:var(--muted); font-size:13.5px}
+  .cred{display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; border-top:1px solid var(--line); padding-top:20px}
+  .cred .tag{display:inline-flex; align-items:center; gap:7px; font-weight:700; color:var(--ink)}
+  .cred .dot{width:7px;height:7px;border-radius:50%;background:var(--brand)}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translate(-50%,20px);
+    background:var(--ink); color:var(--bg); font-weight:650; font-size:13.5px;
+    padding:11px 18px; border-radius:12px; box-shadow:var(--shadow-lg);
+    opacity:0; pointer-events:none; transition:.28s; z-index:100;
+  }
+  .toast.show{opacity:1; transform:translate(-50%,0)}
+
+  @media (max-width:640px){
+    .opts{grid-template-columns:1fr}
+    .hero-inner{padding:30px 18px 24px}
+    .toolbar-inner{padding:9px 16px}
+    main,.navwrap,.keysec{padding-left:16px;padding-right:16px}
+    .qcard{padding:18px 16px 16px}
+    .stem{font-size:16.5px}
+    .score{width:100%; margin-left:0; justify-content:flex-start}
+  }
+  @media print{
+    .toolbar,.navwrap,.reveal,.hero .fieldart,.toast{display:none!important}
+    body{background:#fff}
+    .qcard{break-inside:avoid; box-shadow:none; border-color:#ccc}
+    .opt.correct{outline:2px solid #0d9f6e}
+  }
+</style>
+</head>
+<body>
+
+<!-- shared svg defs (arrowheads) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.2" orient="auto">
+      <path d="M0,0 L8,4.2 L0,8.4 Z" fill="currentColor"/>
+    </marker>
+  </defs>
+</svg>
+
+<header class="hero">
+  <svg class="fieldart" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.35">
+      <circle cx="270" cy="170" r="40"/><circle cx="270" cy="170" r="80"/>
+      <circle cx="270" cy="170" r="120"/><circle cx="270" cy="170" r="160"/><circle cx="270" cy="170" r="205"/>
+      <circle cx="930" cy="170" r="40"/><circle cx="930" cy="170" r="80"/>
+      <circle cx="930" cy="170" r="120"/><circle cx="930" cy="170" r="160"/><circle cx="930" cy="170" r="205"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.5" stroke-width="2">
+      <line x1="335" y1="170" x2="405" y2="170"/><line x1="382" y1="150" x2="382" y2="190"/>
+      <line x1="795" y1="170" x2="865" y2="170"/>
+    </g>
+  </svg>
+  <div class="hero-inner">
+    <span class="kicker">⚡ Physics Practice Material</span>
+    <h1>Electrostatics&nbsp;01</h1>
+    <p class="sub">Charge &amp; Coulomb's Law — a set of 76 conceptual and numerical multiple‑choice questions with a complete answer key.</p>
+    <div class="hero-stats">
+      <div class="stat"><b>76</b><span>Questions</span></div>
+      <div class="stat"><b>MCQ</b><span>Format</span></div>
+      <div class="stat"><b>Included</b><span>Answer Key</span></div>
+      <div class="stat"><b>Interactive</b><span>Practice Mode</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="seg" role="tablist" aria-label="Mode">
+      <button id="mPractice" class="on" onclick="setMode('practice')">Practice</button>
+      <button id="mStudy" onclick="setMode('study')">Study</button>
+    </div>
+    <button class="btn" onclick="toggleNav()" id="navBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      Navigator
+    </button>
+    <button class="btn" onclick="cycleFilter()" id="filterBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>
+      <span id="filterLbl">All</span>
+    </button>
+    <button class="btn" onclick="resetAll()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      Reset
+    </button>
+    <button class="btn" onclick="toggleTheme()" id="themeBtn" title="Toggle theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+    </button>
+    <div class="score" title="Correct answers in Practice mode">
+      <span><b id="scoreN">0</b> / 76 correct</span>
+      <div class="bar"><i id="scoreBar"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="navwrap"><div class="navgrid" id="navGrid"></div></div>
+
+<main id="quiz"></main>
+
+<section class="keysec">
+  <div class="keycard">
+    <h2>🔑 <span>Answer&nbsp;Key</span></h2>
+    <div class="keytable"><table class="key" id="keyTable"></table></div>
+  </div>
+</section>
+
+<footer>
+  <div class="cred">
+    <span class="tag"><span class="dot"></span>Physics by Bilal Zia</span>
+    <span class="tag"><span class="dot"></span>Physics Ka Manjan</span>
+    <span style="margin-left:auto">Topic: Electrostatics — Charge &amp; Coulomb's Law · 76 MCQs</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ math helpers ============ */
+const p10 = (m,e)=>`${m}×10<sup>${e}</sup>`;
+const frac = (n,d)=>`<span class="fr"><span class="n">${n}</span><span class="d">${d}</span></span>`;
+const sqrt = (x)=>`<span class="sqrt">${x}</span>`;
+const e0 = 'ε<sub>0</sub>', er = 'ε<sub>r</sub>';
+const k1 = frac('1','4π'+e0);
+
+/* ============ diagram builders (clean SVG recreations) ============ */
+function svgSquare(){return `
+<svg viewBox="0 0 300 220" width="300" role="img" aria-label="Square ABCD: A +q top-left, B +2q top-right, C +q bottom-right, D -2q bottom-left, charge at centre O">
+ <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 4" opacity=".85">
+   <rect x="65" y="34" width="170" height="150"/>
+   <line x1="65" y1="34" x2="235" y2="184"/><line x1="235" y1="34" x2="65" y2="184"/>
+ </g>
+ <g fill="currentColor">
+   <circle cx="65" cy="34" r="7"/><circle cx="235" cy="34" r="7"/>
+   <circle cx="235" cy="184" r="7"/><circle cx="65" cy="184" r="7"/>
+ </g>
+ <circle cx="150" cy="109" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+ <g font-size="14" font-weight="700" fill="currentColor">
+   <text x="48" y="30">A</text><text x="243" y="30">B</text>
+   <text x="243" y="200">C</text><text x="50" y="200">D</text><text x="158" y="106">O</text>
+ </g>
+ <g font-size="13.5" fill="currentColor">
+   <text x="30" y="54">+q</text><text x="243" y="54">+2q</text>
+   <text x="243" y="172">+q</text><text x="24" y="172">−2q</text>
+ </g>
+</svg>`;}
+
+function svgRect(){return `
+<svg viewBox="0 0 320 180" width="320" role="img" aria-label="Rectangle: A 2C top-left, B 4C top-right, C 2C bottom-right, D 4C bottom-left">
+ <rect x="55" y="30" width="210" height="120" fill="none" stroke="currentColor" stroke-width="1.6"/>
+ <g fill="currentColor"><circle cx="55" cy="30" r="6.5"/><circle cx="265" cy="30" r="6.5"/><circle cx="265" cy="150" r="6.5"/><circle cx="55" cy="150" r="6.5"/></g>
+ <g font-size="14" font-weight="700" fill="currentColor"><text x="40" y="26">A</text><text x="272" y="26">B</text><text x="272" y="166">C</text><text x="38" y="166">D</text></g>
+ <g font-size="14" fill="currentColor"><text x="68" y="52">2 C</text><text x="230" y="52">4 C</text><text x="230" y="140">2 C</text><text x="68" y="140">4 C</text></g>
+</svg>`;}
+
+function svgLine(){return `
+<svg viewBox="0 0 340 130" width="340" role="img" aria-label="Three positive charges in a line: +2q, then distance x, +q, then distance y, +3q">
+ <line x1="30" y1="70" x2="315" y2="70" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" opacity=".7"/>
+ <g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="55" cy="70" r="10"/><circle cx="170" cy="70" r="10"/><circle cx="290" cy="70" r="10"/></g>
+ <g stroke="currentColor" stroke-width="1.3" fill="currentColor" font-size="0">
+   <line x1="70" y1="40" x2="155" y2="40" marker-start="url(#ah)" marker-end="url(#ah)"/>
+   <line x1="185" y1="40" x2="275" y2="40" marker-start="url(#ah)" marker-end="url(#ah)"/>
+ </g>
+ <g font-size="14" font-style="italic" fill="currentColor"><text x="108" y="34">x</text><text x="226" y="34">y</text></g>
+ <g font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle"><text x="55" y="100">+2q</text><text x="170" y="100">+q</text><text x="290" y="100">+3q</text></g>
+</svg>`;}
+
+function svgCircle(){return `
+<svg viewBox="0 0 280 175" width="280" role="img" aria-label="Charge q0 moved along a circular path from A to B around central charge +q">
+ <circle cx="140" cy="95" r="55" fill="none" stroke="currentColor" stroke-width="1.8"/>
+ <line x1="72" y1="95" x2="208" y2="95" stroke="currentColor" stroke-width="1.3" stroke-dasharray="5 4"/>
+ <g stroke="currentColor" stroke-width="1.5"><line x1="136" y1="95" x2="144" y2="95"/><line x1="140" y1="91" x2="140" y2="99"/></g>
+ <path d="M85 95 A55 55 0 0 1 195 95" fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#ah)" color="currentColor"/>
+ <g fill="currentColor" font-size="13"><text x="58" y="99" font-weight="700">A</text><text x="212" y="99" font-weight="700">B</text><text x="146" y="112">q</text><text x="68" y="52">q<tspan font-size="9" dy="3">0</tspan></text></g>
+</svg>`;}
+
+/* Q74 setup */
+function svgCubeSetup(){
+  const box=(x,y,l)=>`<rect x="${x-13}" y="${y-13}" width="26" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="${x}" y="${y+5}" font-size="14" font-weight="700" text-anchor="middle" fill="currentColor">${l}</text>`;
+  const arr=(x,y1,y2)=>`<line x1="${x}" y1="${y1}" x2="${x}" y2="${y2}" stroke="currentColor" stroke-width="1.6" marker-end="url(#ah)"/>`;
+  return `
+<svg viewBox="0 0 320 200" width="300" role="img" aria-label="Setup: cubes 1 and 2 attract, cubes 1 and 3 repel">
+ <g>${box(80,40,'1')}${box(80,150,'2')}${arr(80,66,92)}${arr(80,124,112)}
+    <text x="80" y="190" font-size="11.5" text-anchor="middle" fill="var(--muted)">1 &amp; 2 attract</text></g>
+ <g>${box(240,40,'1')}${box(240,150,'3')}${arr(240,66,54)}${arr(240,124,136)}
+    <text x="240" y="190" font-size="11.5" text-anchor="middle" fill="var(--muted)">1 &amp; 3 repel</text></g>
+</svg>`;}
+
+/* option builders */
+function graphOpt(dir,lab){
+  const line = dir==='up' ? '<line x1="22" y1="82" x2="98" y2="24"' : '<line x1="26" y1="24" x2="100" y2="80"';
+  let label;
+  if(lab.includes('/')){const[n,d]=lab.split('/');
+    label=`<g transform="translate(101,90)" text-anchor="middle" font-size="11"><text y="-3">${n}</text><line x1="-8" y1="0" x2="8" y2="0" stroke="currentColor"/><text y="12">${d.replace('x2','x²')}</text></g>`;
+  } else { label=`<text x="101" y="94" text-anchor="middle" font-size="12" font-style="italic">${lab.replace('x2','x²')}</text>`; }
+  return `
+<svg viewBox="0 0 120 104" width="130" fill="currentColor">
+ <g stroke="currentColor" stroke-width="1.5" fill="none">
+   <line x1="22" y1="82" x2="22" y2="16" marker-end="url(#ah)"/>
+   <line x1="22" y1="82" x2="112" y2="82" marker-end="url(#ah)"/>
+ </g>
+ ${line} stroke="currentColor" stroke-width="2.2"/>
+ <text x="12" y="20" font-size="12" font-style="italic">F</text>
+ ${label}
+</svg>`;
+}
+function sphereOpt(cfg){
+  const sph=(cx,sign,dir)=>{
+    const ax1 = dir==='r'?cx+14:cx-14, ax2 = dir==='r'?cx+30:cx-30;
+    return `<line x1="${cx}" y1="18" x2="${cx}" y2="36" stroke="currentColor" stroke-width="1.4"/>
+      <line x1="${cx-9}" y1="18" x2="${cx+9}" y2="18" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="${cx}" cy="49" r="13" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <text x="${cx}" y="${sign==='+'?54:53.5}" text-anchor="middle" font-size="16" font-weight="700">${sign}</text>
+      <line x1="${ax1}" y1="49" x2="${ax2}" y2="49" stroke="currentColor" stroke-width="1.7" marker-end="url(#ah)"/>
+      <text x="${(ax1+ax2)/2}" y="42" text-anchor="middle" font-size="10" font-style="italic">F</text>`;
+  };
+  return `<svg viewBox="0 0 150 76" width="150" fill="currentColor">${sph(48,cfg.l,cfg.ld)}${sph(112,cfg.r,cfg.rd)}</svg>`;
+}
+function cubeOpt(cfg){
+  const box=(x,y,l)=>`<rect x="${x-13}" y="${y-13}" width="26" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="${x}" y="${y+5}" font-size="14" font-weight="700" text-anchor="middle">${l}</text>`;
+  // c2 top (y=32), c3 bottom (y=104). 'up' arrow points up (above box), 'down' arrow points down (below box)
+  const arrUp=(x,y)=>`<line x1="${x}" y1="${y-15}" x2="${x}" y2="${y-33}" stroke="currentColor" stroke-width="1.7" marker-end="url(#ah)"/>`;
+  const arrDn=(x,y)=>`<line x1="${x}" y1="${y+15}" x2="${x}" y2="${y+33}" stroke="currentColor" stroke-width="1.7" marker-end="url(#ah)"/>`;
+  const c2 = cfg.c2==='up'?arrUp(60,40):arrDn(60,40);
+  const c3 = cfg.c3==='up'?arrUp(60,110):arrDn(60,110);
+  return `<svg viewBox="0 0 120 150" width="86" fill="currentColor">${box(60,40,'2')}${box(60,110,'3')}${c2}${c3}</svg>`;
+}
+
+/* ============ QUESTION DATA ============ */
+const Q = [
+ {q:`Branch of physics that deals with the study of charges at rest is called:`,
+  o:['Electrostatics','Electrodynamics','Electromagnetism','Modern Physics'],a:'A'},
+ {q:`Two charges 1 C and −4 C exist in air. What is the direction of force on a unit positive charge placed in between?`,
+  o:['Towards 1 C','Away from −4 C','From 1 C to −4 C','From −4 C to 1 C'],a:'C'},
+ {q:`When the distance between two charged particles is halved, the Coulomb force between them becomes`,
+  o:['One fourth of the initial force','Four times the initial force','Double the initial force','One half of the initial force'],a:'B'},
+ {q:`The value of Coulomb's constant K is:`,
+  o:[p10('9','−9')+' N·m²C⁻²',p10('9','9')+' N·m²C⁻²',p10('8.85','−12')+' N·m²C⁻²',p10('8.85','12')+' N·m²C⁻²'],a:'B'},
+ {q:`The value of permittivity of free space ${e0} is:`,
+  o:[p10('8.85','12')+' N⁻¹m⁻²C²',p10('8.85','−10')+' N⁻¹m⁻²C²',p10('8.85','10')+' N⁻¹m⁻²C²',p10('8.85','−12')+' N⁻¹m⁻²C²'],a:'D'},
+ {q:`The SI unit of permittivity of free space (${e0}) is:`,
+  o:['C/N·m','N·m²/C²','C²/(N·m)²','C²/N·m²'],a:'D'},
+ {q:`The magnitude of ${k1} is:`,
+  o:[p10('9','9'),p10('9','−9'),p10('8.85','−12'),p10('8.85','12')],a:'A'},
+ {q:`The number of electrons in one coulomb of charge is equal to:`,
+  o:[p10('6.2','18'),p10('1.6','−19'),'Zero',p10('6.2','21')],a:'A'},
+ {q:`In Coulomb's Law, the SI unit of the constant of proportionality k = ${k1} is:`,
+  o:['N','N−m²','Nm²/C²','NC²/m²'],a:'C'},
+ {q:`The minimum charge on any object cannot be less than ______`,
+  o:[p10('1.6','−19')+' C',p10('3.2','−19')+' C',p10('9.1','9')+' C','No definite value exists'],a:'A'},
+ {q:`The number of electrons in half a coulomb of charge is equal to`,
+  o:[p10('3.1','18'),p10('1.6','−19'),p10('6.2','18'),p10('1.6','−27')],a:'A'},
+ {q:`Two charges are placed at a certain distance. If the magnitude of each charge is doubled, the force will become:`,
+  o:['1/4<sup>th</sup> of its original value','1/8<sup>th</sup> of its original value','16 times of its original value','4 times of its original value'],a:'D'},
+ {q:`Two similar point charges, each of 1 coulomb, placed in free space 1 m apart, repel each other with a force of:`,
+  o:[p10('8.85','−12')+' N',p10('1.602','−10')+' N','1 N',p10('9','9')+' N'],a:'D'},
+ {q:`The electrostatic force between two point charges q<sub>1</sub> and q<sub>2</sub> at a separation r is given by F = ${frac('Kq<sub>1</sub>q<sub>2</sub>','r²')}. The constant K:`,
+  o:['Depends on the system of units only','Depends on the medium between the charges only','Depends on both the system of units and the medium between the charges','Is independent of both the system of units and the medium between the charges'],a:'C'},
+ {q:`The force between two charged particles is given by F = ${k1}${frac('Q<sub>1</sub>Q<sub>2</sub>','r²')}, where the symbols have their usual meaning. The dimensions of ${e0} in free space in the MKSQ system are:`,
+  o:['M⁻¹L²T²Q⁴','ML⁻³T⁴Q³','M⁻¹L⁻³T⁴Q²','M⁻¹L⁻³T²Q²'],a:'D'},
+ {q:`Two charges each equal to 2 µC are 0.5 m apart. If both of them exist inside vacuum, then the force between them is`,
+  o:['2.44 N','0.144 N','1.89 N','3.144 N'],a:'B'},
+ {q:`Two point charges +2 coulomb and +6 coulomb repel each other with a force of 12 N. If a charge of −4 coulomb is given to each of these charges, the force will be:`,
+  o:['4 N (repulsive)','4 N (attractive)','8 N (repulsive)','8 N (attractive)'],a:'B'},
+ {q:`Two point charges placed at a distance r in air exert a force F on each other. The value of distance R at which they experience the same force when placed in a medium of dielectric constant k is:`,
+  o:['rk',frac('r','k'),frac('r','√k'),'r√k'],a:'D'},
+ {q:`Three charges q, Q and 4q are placed in a straight line of length l at points at distances 0, l/2 and l respectively from one end. In order to make the net force on q zero, the charge Q must be equal to:`,
+  o:['−q','−2q','−'+frac('q','2'),'q'],a:'A'},
+ {q:`Coulomb's law is applicable for ______`,
+  o:['Any two charges','Point charges','Both','None'],a:'B'},
+ {q:`Two charges are placed at a certain distance apart in vacuum. If a slab is placed between them, the force between them:`,
+  o:['Will increase','Will decrease','Will remain unchanged','May increase or decrease depending on the material of the slab'],a:'B'},
+ {q:`Two particles having charges Q<sub>1</sub> and Q<sub>2</sub>, when kept at a certain distance, exert a force F on each other. If the distance between the two particles is reduced to half and the charge on each particle is doubled, the force between the particles would be:`,
+  o:['2F','4F','8F','16F'],a:'D'},
+ {q:`The electric force of repulsion between two electrons at a distance of 1 m is:`,
+  o:['1.8 N',p10('1.5','−9')+' N',p10('2.30','−28')+' N',p10('2.30','−27')+' N'],a:'C'},
+ {q:`If F represents the force between two point charges in free space (air), then the force between the same two charges in a medium of relative permittivity ${er} will be:`,
+  o:['F′ = F','F′ = '+frac(er,'F'),'F′ = '+er+'F','F′ = '+frac('F',er)],a:'D'},
+ {q:`Two point charges +2 coulomb and +6 coulomb repel each other with a force of 12 N. If a charge of −2 coulomb is given to each of these charges, the force will now be:`,
+  o:['zero','8 N (attractive)','8 N (repulsive)','none of these'],a:'A'},
+ {q:`In comparison with the electrostatic force between two electrons, the electrostatic force between two protons is:`,
+  o:['zero','smaller','same','greater'],a:'C'},
+ {q:`An electric charge at rest produces`,
+  o:['Only an electric field','Only a magnetic field','Neither of the two fields','Both electric and magnetic fields'],a:'A'},
+ {q:`A charged conductor has charge on its:`,
+  o:['outside surface','surrounding','middle point','inner surface'],a:'A'},
+ {q:`When a solid body is negatively charged by friction, it means that the body has:`,
+  o:['Acquired excess of electrons','Lost some protons','Acquired some electrons and lost a lesser number of protons','Lost some positive ions'],a:'A'},
+ {q:`Value of the dielectric constant for air or vacuum is approximately equal to:`,
+  o:['less than one','greater than one','one','zero'],a:'C'},
+ {q:`Electrons always flow from`,
+  o:['Lower to Higher potential','Higher to Lower potential','Lower to Lower potential','Anywhere — as they are independent'],a:'A'},
+ {q:`The ratio of the gravitational force F<sub>g</sub> to the electrostatic force F<sub>e</sub> between two electrons the same distance apart is approximately:`,
+  o:['9.8',p10('24','19'),p10('24','12'),p10('24','−44')],a:'D'},
+ {q:`The force between two charges each of charge 1 µC placed 1 m apart in air will be:`,
+  o:[p10('9','9')+' N',p10('9','−12')+' N','zero',p10('9','−3')+' N'],a:'D'},
+ {q:`1 kg mass of a substance is equivalent to the mass of:`,
+  o:[p10('1.1','30')+' electrons',p10('11','19')+' electrons',p10('1.6','31')+' electrons',p10('9.1','−19')+' electrons'],a:'A'},
+ {q:`The current flow through a copper wire is due to the motion of`,
+  o:['Neutrons','Free electrons','Protons','Protons &amp; neutrons'],a:'B'},
+ {q:`Two charges when placed 10 cm apart attract each other with a force of (F) N. If they are placed 5 cm apart, the same charges will attract each other with a force of:`,
+  o:[frac('F','2'),frac('F','4'),'2F','4F'],a:'D'},
+ {q:`Two charges when placed 10 cm apart attract each other with a force of (2F) N. If they are placed 5 cm apart, the same charges will attract each other with a force of:`,
+  o:[frac('F','2'),frac('F','4'),'4F','8F'],a:'D'},
+ {q:`Two point charges +3 µC and +8 µC repel each other with a force of 40 N. If a charge of −5 µC is added to each of them, then the force between them will become`,
+  o:['−20 N','+20 N','+10 N','−10 N'],a:'D'},
+ {q:`The Coulomb force between two charges is 28 N. If paraffin wax of relative permittivity 2.8 is introduced between the charges as a medium, then the force reduces to:`,
+  o:['25 N','20 N','15 N','10 N'],a:'D'},
+ {q:`If a body A is charged with charge q, and is touched with neutral body B and then with neutral body C, what will be the charge on C after the contact?`,
+  o:['q',frac('q','2'),frac('q','3'),frac('q','4')],a:'D'},
+ {q:`The unit of charge in the SI system is ______ while in CGS it is ______`,
+  o:['Volt, Coulomb','Ampere, Coulomb','Coulombs, ESU','Watt, ESU'],a:'C'},
+ {q:`One coulomb is the quantity of charge which, when placed one meter from an identical charge in vacuum (or air), will repel it with a force of:`,
+  o:[p10('9','10')+' N',p10('9','11')+' N',p10('9','13')+' N',p10('9','9')+' N'],a:'D'},
+ {q:`If the distance between two point charges becomes thrice, the Coulomb's force will be`,
+  o:[frac('F','3'),'9F','3F',frac('F','9')],a:'D'},
+ {q:`A charge Q placed at the centre of two charges +q and +q — the system is in equilibrium. The net force experienced by Q will be`,
+  o:['2F','F','At equilibrium the net force will be zero',frac('F','2')],a:'C'},
+ {q:`Value of ${er} for various dielectrics is always`,
+  o:['Less than unity','Equal to unity','Larger than unity','No hard and fast rule'],a:'C'},
+ {q:`What would happen to the electrostatic force between a pair of charged particles if both charges were doubled and the distance between them were also doubled?`,
+  o:['It would decrease by a factor of 4','It would decrease by a factor of 2','It would remain unchanged','It would increase by a factor of 2'],a:'C'},
+ {q:`Two identical metal balls with charges +2Q and −Q are separated by some distance and exert a force F on each other. They are joined by a conducting wire, which is then removed. The force between them will now be:`,
+  o:['F',frac('F','2'),frac('F','4'),frac('F','8')],a:'D'},
+ {q:`Two identical metal balls with charges +2Q and +Q are separated by some distance and exert a force F on each other. They are joined by a conducting wire, which is then removed. The force between them will now be:`,
+  o:['F',frac('F','8'),frac('F','4'),frac('9F','8')],a:'D'},
+ {q:`When 10<sup>19</sup> electrons are removed from a neutral metal plate, the electric charge on it is (in coulomb):`,
+  o:[p10('10','+19'),'−1.6','+1.6',p10('10','−19')],a:'C'},
+ {q:`Two charges 1 µC and 5 µC separated by 20 cm — the ratio of the electric forces acting on them (by each other) will be:`,
+  o:['1 : 2','1 : 1','1 : 5','5 : 1'],a:'B'},
+ {q:`Two electrons are removed from a conductor. The charge on it is`,
+  o:[p10('+1.6','−19')+' C',p10('−3.2','−19')+' C',p10('+3.2','−19')+' C','Neutral'],a:'C'},
+ {q:`The force between two charges is 120 N. If the distance between the charges is doubled, the force will be`,
+  o:['60 N','40 N','30 N','15 N'],a:'C'},
+ {q:`The Coulomb force between two charges q<sub>1</sub> = 2 C and q<sub>2</sub> is 2 N; the distance between the charges is 3 m. What is the charge q<sub>2</sub>?`,
+  o:[p10('1','9')+' C',p10('1','−9')+' C',p10('2','9')+' C',p10('4','9')+' C'],a:'B'},
+ {q:`The leaves of a positively charged electroscope diverge more when an object is brought near the knob of the electroscope. The object must be`,
+  o:['An insulator','A conductor','Negatively charged','Positively charged'],a:'D'},
+ {q:`A point charge at a distance 'x' from another point charge experiences a force of repulsion. Which one of the following graphs shows how the force is related to 'x'?`,
+  a:'B', optType:'graph',
+  cfg:[{dir:'up',lab:'x2'},{dir:'up',lab:'1/x2'},{dir:'up',lab:'1/x'},{dir:'down',lab:'x'}]},
+ {q:`The ratio of the electric force between two protons to that between two electrons is of the order of:`,
+  o:[p10('10','42'),p10('10','39'),p10('10','36'),'1'],a:'D'},
+ {q:`The force between two charged bodies is 'F'. If one of the charges is doubled and the distance between them is halved, the force acting on each charged body is:`,
+  o:['2F','4F','8F','16F'],a:'C'},
+ {q:`A torch is rated 2.2 V, 0.25 A. Calculate the charge passing through the bulb in one second and the energy transferred by the passage of each coulomb of charge.`,
+  o:['2.5 C and 0.55 J','0.25 C and 2.2 J','0.25 C and 2.2 V','0.25 C and 0.55 J'],a:'D'},
+ {q:`Which of the following statements is true?`,
+  o:['Electrostatic force obeys the inverse square law while gravitational force does not','Both gravitational force and electrostatic force are repulsive in nature','Gravitational force is much weaker than electrostatic force',"Both electrostatic force and gravitational force don't obey the inverse square law"],a:'C'},
+ {q:`The electric force between two charges placed in air is 2 N. When placed in a medium of dielectric constant 80, the force reduces to`,
+  o:['0.019 N','0.029 N','0.025 N','0.04 N'],a:'C'},
+ {q:`Two 1 kg spheres each carry a charge of magnitude 1 C. How does F<sub>E</sub>, the strength of the electric force between the spheres, compare with F<sub>G</sub>, the strength of their gravitational attraction?`,
+  o:['F<sub>E</sub> &lt; F<sub>G</sub>','F<sub>E</sub> &gt; F<sub>G</sub>','F<sub>E</sub> = F<sub>G</sub>','None of these'],a:'B'},
+ {q:`Four charges are arranged at the corners of a square ABCD, as shown in the figure. The force on the charge kept at the centre O is:`,
+  o:['Zero','Along the diagonal BD','Along the diagonal AC','Perpendicular to side AB'],a:'B', fig:svgSquare()},
+ {q:`When air is replaced by a dielectric medium of constant k, the maximum force of attraction between two charges separated by a distance`,
+  o:['Decreases k times','Remains unchanged','Increases k times','Increases (k−1) times'],a:'A'},
+ {q:`Two charges are placed at a certain distance apart in air. When a metallic sheet is placed between them, the electrostatic force between them will`,
+  o:['Decrease','Increase','Remain unchanged','Become zero'],a:'D'},
+ {q:`Two small conducting spheres of equal radius have charges +10 µC and −20 µC respectively and, placed at a distance r from each other, experience force F<sub>1</sub>. If they are brought in contact and separated to the same distance, they experience force F<sub>2</sub>. The ratio of F<sub>1</sub> to F<sub>2</sub> is`,
+  o:['1 : 8','−8 : 1','−1 : 2','+8 : 1'],a:'B'},
+ {q:`Two electric charges, originally 4 cm apart, are brought closer to each other until the force between them becomes 4 times. How much are they separated now?`,
+  o:['1 cm','2 cm','0.5 cm','0.25 cm'],a:'B'},
+ {q:`Two charges placed in air repel each other by a force of 10<sup>−4</sup> N. When oil is introduced between the charges, the force becomes ${p10('2.5','−5')} N. The dielectric constant of the oil is`,
+  o:['3','4','2','0.25'],a:'B'},
+ {q:`A charge q<sub>1</sub> exerts some force on a second charge q<sub>2</sub>. If a third charge q<sub>3</sub> is brought near, the force of q<sub>1</sub> exerted on q<sub>2</sub>:`,
+  o:['Increases','Zero','Decreases','Remains unchanged'],a:'D'},
+ {q:`The purpose of Millikan's oil drop experiment was to determine`,
+  o:['The charge of an electron','The mass of an electron','The ratio of charge to mass for an electron','The sign of charge on an electron'],a:'A'},
+ {q:`A charged particle of charge q<sub>0</sub> is moved around a charge +q along the circular path from A to B. The work done is:`,
+  o:[k1+'·'+frac('qq<sub>0</sub>','r'),k1+'·'+frac('2qq<sub>0</sub>','r'),k1+'·'+frac('qq<sub>0</sub>','r²'),'Zero'],a:'D', fig:svgCircle()},
+ {q:`The figure below shows three point charges, all positive. If the net electric force on the centre charge is zero, what is the value of ${frac('y','x')}?`,
+  o:[frac('4','9'),sqrt(frac('2','3')),sqrt(frac('3','2')),frac('3','2')],a:'C', fig:svgLine()},
+ {q:`Four electric charges A, B, C, D are arranged as shown. The electric force will be least between charges:`,
+  o:['A and B','A and D','B and D','A and C'],a:'D', fig:svgRect()},
+ {q:`Which diagram correctly shows the force F that acts on two charged spheres suspended close to each other?`,
+  a:'C', optType:'sphere',
+  cfg:[{l:'+',ld:'r',r:'+',rd:'r'},{l:'−',ld:'l',r:'+',rd:'r'},{l:'−',ld:'l',r:'−',rd:'r'},{l:'+',ld:'l',r:'−',rd:'r'}]},
+ {q:`The diagram shows two pairs of heavily charged plastic cubes. Cubes 1 and 2 attract each other, and cubes 1 and 3 repel each other. Which of the following illustrates the forces of cube 2 on cube 3 and cube 3 on cube 2?`,
+  a:'C', optType:'cube', fig:svgCubeSetup(),
+  cfg:[{c2:'up',c3:'up'},{c2:'up',c3:'down'},{c2:'down',c3:'up'},{c2:'down',c3:'down'}]},
+ {q:`In an external circuit, the direction of flow of conventional current is`,
+  o:['Along the direction of flow of electrons','From negative to positive','From positive to negative','None of these'],a:'C'},
+ {q:`During electrolysis, the current in the electrolyte is maintained by the flow of`,
+  o:['Electrons only','Negative ions only','Positive ions only','Both positive and negative ions'],a:'D'},
+];
+
+/* ============ render ============ */
+const LETTERS=['A','B','C','D'];
+const CHECK=`<svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>`;
+const CROSS=`<svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6 6 18M6 6l12 12"/></svg>`;
+/* safe storage: falls back to in-memory if localStorage is blocked (e.g. some file:// setups) */
+const LS = (()=>{try{const t='__t';localStorage.setItem(t,t);localStorage.removeItem(t);return localStorage;}
+  catch(e){const m={};return{getItem:k=>(k in m?m[k]:null),setItem:(k,v)=>{m[k]=String(v);},removeItem:k=>{delete m[k];}};}})();
+let state = JSON.parse(LS.getItem('estat01')||'{}');   // {n:'A'}
+let mode = LS.getItem('estat01_mode')||'practice';
+let filter = 0; const FILTERS=['All','Unanswered','Incorrect'];
+
+function optionInner(qi, li){
+  const item = Q[qi]; const L = LETTERS[li];
+  let content;
+  if(item.optType==='graph'){content=`<div class="figbox">${graphOpt(item.cfg[li].dir,item.cfg[li].lab)}</div>`;}
+  else if(item.optType==='sphere'){content=`<div class="figbox">${sphereOpt(item.cfg[li])}</div>`;}
+  else if(item.optType==='cube'){content=`<div class="figbox">${cubeOpt(item.cfg[li])}</div>`;}
+  else {content=`<span class="txt">${item.o[li]}</span>`;}
+  const isFig = !!item.optType;
+  if(isFig){
+    return `<button class="opt figopt" data-l="${L}" onclick="pick(${qi},'${L}')">
+      <div class="top"><span class="key">${L}</span></div>${content}
+      ${CHECK}${CROSS}</button>`;
+  }
+  return `<button class="opt" data-l="${L}" onclick="pick(${qi},'${L}')">
+    <span class="key">${L}</span>${content}${CHECK}${CROSS}</button>`;
+}
+
+function render(){
+  const root=document.getElementById('quiz');
+  root.innerHTML = Q.map((item,i)=>{
+    const n=i+1;
+    const opts = item.o? item.o.length : 4;
+    return `<article class="qcard" id="q${n}" data-n="${n}">
+      <div class="qhead">
+        <div class="qnum">${n}</div>
+        <div class="qbody">
+          <div class="stem">${item.q}</div>
+          ${item.fig?`<div class="fig">${item.fig}</div>`:''}
+          <div class="opts" id="opts${i}">
+            ${Array.from({length:opts},(_,li)=>optionInner(i,li)).join('')}
+          </div>
+          <div class="qfoot">
+            <button class="reveal" onclick="revealOne(${i})">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              Show answer
+            </button>
+            <span class="verdict" id="v${i}"></span>
+            <span class="anschip" id="chip${i}">Correct: <b>&nbsp;${item.a}</b></span>
+          </div>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+  // restore
+  Q.forEach((item,i)=>{ if(state[i+1]) applyPick(i,state[i+1],false); });
+  buildNav(); buildKey(); updateScore(); applyMode(); applyFilter();
+}
+
+function pick(qi,L){
+  if(mode==='study') return;
+  if(state[qi+1]) return;              // locked after first answer in practice
+  state[qi+1]=L; save();
+  applyPick(qi,L,true);
+  updateScore(); buildNav(); applyFilter(true);
+}
+
+function applyPick(qi,L,animate){
+  const item=Q[qi]; const box=document.getElementById('opts'+qi);
+  box.classList.add('locked');
+  box.querySelectorAll('.opt').forEach(b=>{
+    const bl=b.dataset.l;
+    if(bl===item.a) b.classList.add('correct');
+    if(bl===L && L!==item.a) b.classList.add('wrong');
+  });
+  const v=document.getElementById('v'+qi);
+  if(L===item.a){v.className='verdict good'; v.innerHTML='✓ Correct';}
+  else{v.className='verdict bad'; v.innerHTML=`✗ Incorrect — answer is ${item.a}`;}
+}
+
+function revealOne(qi){
+  const item=Q[qi]; const box=document.getElementById('opts'+qi);
+  box.querySelectorAll('.opt').forEach(b=>{ if(b.dataset.l===item.a) b.classList.add('correct'); });
+  document.getElementById('chip'+qi).classList.add('show');
+}
+
+function updateScore(){
+  let correct=0;
+  Q.forEach((item,i)=>{ if(state[i+1]===item.a) correct++; });
+  document.getElementById('scoreN').textContent=correct;
+  document.getElementById('scoreBar').style.width=(correct/Q.length*100)+'%';
+}
+
+/* ---- navigator ---- */
+function buildNav(){
+  const g=document.getElementById('navGrid');
+  g.innerHTML=Q.map((item,i)=>{
+    const n=i+1; let cls='';
+    if(state[n]){ cls = state[n]===item.a?'correct':(mode==='practice'?'wrong':'ans'); }
+    return `<a href="#q${n}" class="${cls}" onclick="flash(${n})">${n}</a>`;
+  }).join('');
+}
+function toggleNav(){document.getElementById('navGrid').classList.toggle('show');}
+function flash(n){const el=document.getElementById('q'+n); el.animate([{boxShadow:'0 0 0 3px var(--brand)'},{boxShadow:'var(--shadow)'}],{duration:900});}
+
+/* ---- answer key ---- */
+function buildKey(){
+  const t=document.getElementById('keyTable'); let html=''; const perRow=10;
+  for(let r=0;r<Q.length;r+=perRow){
+    html+='<tr>';
+    for(let c=0;c<perRow && r+c<Q.length;c++){const i=r+c;
+      html+=`<td><span class="qn">${i+1}</span><span class="av">${Q[i].a}</span></td>`;}
+    html+='</tr>';
+  }
+  t.innerHTML=html;
+}
+
+/* ---- modes ---- */
+function setMode(m){mode=m; LS.setItem('estat01_mode',m); applyMode(); buildNav(); applyFilter();}
+function applyMode(){
+  document.getElementById('mPractice').classList.toggle('on',mode==='practice');
+  document.getElementById('mStudy').classList.toggle('on',mode==='study');
+  Q.forEach((item,i)=>{
+    const box=document.getElementById('opts'+i);
+    const v=document.getElementById('v'+i);
+    // reset visual
+    box.classList.remove('locked');
+    box.querySelectorAll('.opt').forEach(b=>b.classList.remove('correct','wrong'));
+    v.className='verdict'; v.innerHTML='';
+    document.getElementById('chip'+i).classList.remove('show');
+    if(mode==='study'){
+      box.classList.add('locked');
+      box.querySelectorAll('.opt').forEach(b=>{ if(b.dataset.l===item.a) b.classList.add('correct'); });
+    } else if(state[i+1]){
+      applyPick(i,state[i+1],false);
+    }
+  });
+}
+
+/* ---- filter ---- */
+function cycleFilter(){filter=(filter+1)%FILTERS.length; document.getElementById('filterLbl').textContent=FILTERS[filter]; applyFilter();}
+function applyFilter(){
+  Q.forEach((item,i)=>{
+    const card=document.getElementById('q'+(i+1)); let show=true;
+    if(mode==='practice'){
+      if(filter===1) show = !state[i+1];
+      if(filter===2) show = state[i+1] && state[i+1]!==item.a;
+    }
+    card.classList.toggle('hide',!show);
+  });
+}
+
+/* ---- reset / theme / toast ---- */
+function resetAll(){
+  if(!confirm('Clear all your answers and start over?')) return;
+  state={}; save(); render(); toast('Progress cleared');
+}
+function save(){LS.setItem('estat01',JSON.stringify(state));}
+function toast(msg){const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1800);}
+
+function toggleTheme(){
+  const cur=document.documentElement.getAttribute('data-theme');
+  const mq=window.matchMedia('(prefers-color-scheme:dark)').matches;
+  let next;
+  if(cur==='dark') next='light';
+  else if(cur==='light') next='dark';
+  else next = mq?'light':'dark';
+  document.documentElement.setAttribute('data-theme',next);
+  LS.setItem('estat01_theme',next);
+}
+(function initTheme(){const t=LS.getItem('estat01_theme'); if(t) document.documentElement.setAttribute('data-theme',t);})();
+
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+=== PAGE 1 ===
+PRACTICE SHEET # 02-B (SCALARS AND VECTORS)
+1. The angle between rectangular components of a vector is:
+b. 60
+a.0
+c. 90
+d. 120
+2. A force of 1oN is acting along y-axis its component along x-axis is:
+a. 10N
+b. 20N
+c. 100N
+d. Zero N
+3.
+Two forces are acting together on an object. The magnitude of their resultant is minimum when the angle
+between the force is:
+c. 120
+a.0
+b. 60
+d. 180
+ 4. Two forces of 10N and 15N are acting simultaneously on an object in the same direction. Their resultant is:
+b. 5N
+a. Zero
+c. 25N
+d. 150N
+ 5. Three forces 9, 12 and 15 N acting on a point are in equilibrium. The angle between 9 N and 15 N is:
+a. cos-1()
+b. cos-1()
+c. T - cos-1()
+d. T - cos-1()
+6. 
+minutes. The velocity of the river in km/hr is:
+c. 4
+a. 1
+b.3
+d. V41
+7. The magnitudes of vectors A, B and C are 3, 4 and 5 units respectively. If A +B = C the angle between A
+and B is:
+b. cos-1 0.6
+a. π/2
+c. tan-1 7/5
+d. π/4
+8. The magnitudes of vectors A, B and C are 6, 8 and 10 units respectively. If A + B = C the angle between A
+and B is:
+a. π/2
+b. cos-1 0.6
+c. tan-1 7/5
+d. π/4
+9. If two non-zero vectors A and B obey the relation I A + BI = IA- BI, then the angle between them is:
+a. 1200
+b. 900
+c. 600
+d. 00
+10. Five equal forces of 10N each are applied at one point and all are lying in one plane. If the angles between
+them are equal the resultant force will be:
+c. 20N
+b. 10N
+a. Zero
+d. 10 V2N
+minimum force then the forces are:
+a. 6N and 10N
+b. 8N and 8N c. 4N and 12N
+d. 2N and 14N
+12. The magnitude of vector A, B and  are respectively 12, 5 and 13 units and A + B - C then the angle
+between A and B is:
+C. π/2
+a.0
+b.π
+d. π/4
+13. If resultant of two forces (F and F) acting on a point is F, then the angle between two forces is:
+b. 45o
+a. 00
+c. 600
+d. 1200
+14. A boy walks uniformly along the sides of a rectangular park of size 400 m x 300 m, starting from one corner to
+the other corner diagonally opposite. Which of the following statements is incorrect?
+a. He has traveled a distance of 700 m
+b. His displacement is 700 m
+c. His displacement is 500 m
+d. His velocity is uniform throughout the walk
+15. Which pair of the following forces will never give resultant force of 2N?
+a. 2N and 2N
+b. 1N and 1N
+c. 1N and 3N
+d. 1N and 4N
+16. Two forces 3N an 2N are at an angle  such that the resultant is R. The first force is now increased to 6N and
+the resultant becomes 2R. The value of  is:
+a. 300
+b. 600
+c. 900
+d. 1200
+FROM THE DESK OF: ENGR. M. BILAL ZIA
+
+=== PAGE 2 ===
+PRACTICE SHEET # O2-B (SCALARS AND VECTORS)
+17. If the resultant of n forces of different magnitudes acting at a point is zero, then the minimum value of n is:
+a.1
+b.2
+c. 3
+d. 4
+18. Can the resultant of 2 vectors be 0?
+a. Yes, when the 2 vectors are same in magnitude and direction
+b. No
+c. Yes, when the 2 vectors are same in magnitude but opposite in sense
+ d. Yes, when the 2 vectors are same in magnitude making an angle of 2 with each
+other.
+19. If the resultant of n forces of same magnitudes acting at a point is zero, then the minimum value of n is:
+a. 1
+b. 2
+c. 3
+d. 4
+20. The rectangular components of force 5 dyne are:
+a. 3 and 4 dyneb. 2.5 and 25 dyne
+c. 1 and 2 dyne
+d. 2 and 3 dyne
+21. Two forces of magnitude 7N and 5N act on a particle at an angle  to each other,  can have any value. The
+minimum magnitude of the resultant force is:
+b.8N
+c. 2N
+a. 12N
+d. 5N
+22. Two forces of 4 dyne and 3 dyne acts upon a body. The resultant force on the body can only be:
+a. Between 3 and 4 dyne
+b. Between 1 and 7 dynes
+c. More than 3 dyne
+d. More than 4 dynes
+23. The resultant of two equal forces is double of either of the force. The angle between them is:
+a.0
+b. 60
+c. 90
+d. 120
+24. Two forces are such than the sum of their magnitudes is 18N and their resultant is perpendicular to the
+smaller forces and the magnitude of the resultant is 12N then the magnitude of the forces is:
+a. 12 N, 6 N
+b. 13 N, 5 N
+c. 10 N, 8 N
+d. 16 N, 2 N
+25. The maximum and minimum magnitudes of the resultant of two given vectors are 17 units and 7 units
+respectively. If these two vectors are at right angles to each other, the magnitude of their result is:
+a. 14
+b. 16
+c. 18
+d. 13
+forces. The angle between the two forces is:
+b. 60°
+a. 1200
+c. 900
+d. 1500
+27. The vector sum of two forces is perpendicular to their vector differences in that case, the forces
+a. Are equal to each other in magnitude
+b. Are not equal to each other in magnitude
+c. Cannot be predicted
+d. None of these
+28. Which of the following sets of concurrent forces may be in equilibrium?
+a. F1 = 3N, F2 = 5N, F3 = 6N
+b. F1 = 3N, F2 = 5N, F3 = 15N
+C. F1 = 3N, F2 = 5N, F3 = 1N
+d. F1 = 3N, F2 = 5N, F3 = 9N
+29. One of the two forces is double the other and their resultant is equal to the greater force. The angle between
+them is:
+b. cos-1 (-})
+c. cos-1 (
+a. cos-1
+d. cos-1 (
+30. Two forces of 12N and 8N act upon a body. The resultant force on the body has a maximum value of:
+a. 4N
+b. ON
+c. 20N
+d. 8N
+31. If the resultant of two forces each of magnitude F is 2F, then the angle between them will be:
+c. 600
+a. 120°
+b. 30
+d. 00
+32. If the sum of two unit vectors is also a unit vector then the magnitude of their difference is:
+a. V3
+b. V5
+c. V7
+d. V11
+FROM THE DESK OF: ENGR. M. BILAL ZIA
+
+=== PAGE 3 ===
+Answer Keys
+10
+11
+12
+13
+14
+15
+16
+17
+19
+18
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+

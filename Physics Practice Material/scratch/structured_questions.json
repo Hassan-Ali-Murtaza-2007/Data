@@ -1,0 +1,4802 @@
+{
+  "atomic-physics_1": [
+    {
+      "num": 1,
+      "q": "The angular momentum of electron in nth orbit is given by",
+      "o": [
+        "h/2n",
+        "n²h/2π",
+        "nh/2",
+        "nh",
+        "2nr = + nh",
+        "mvr = nh",
+        "mvr = nh"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 3,
+      "q": "To explain his theory, Bohr used the concept of",
+      "o": [
+        "Conservation of energy",
+        "Conservation of quantum frequency",
+        "Conservation of linear momentum",
+        "Conservation of angular momentum second orbit is:",
+        "0.5",
+        "2",
+        "1",
+        "none of them"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 5,
+      "q": "Bohr's atomic model:",
+      "o": [
+        "Assumes that electrons have wave properties",
+        "Assumes only certain values of angular momenta to be possible for orbital electrons",
+        "Has an origin from the theory of relativity",
+        "Assumes that an electron in an atom can never radiate."
+      ],
+      "a": "B"
+    },
+    {
+      "num": 6,
+      "q": "The difference in angular momentum associated with the electron in the two successive orbits ofhydrogen atom is",
+      "o": [
+        "",
+        "h",
+        "",
+        "(n - 1)"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 7,
+      "q": "The orbital speed of the electron in the nth orbit is: 2元",
+      "o": [
+        "Vn nh",
+        "Vn = 2nmrn 2mrn nh",
+        "Vn : nh Tmrn",
+        "Vn= 23m/s"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 8,
+      "q": "The Rydberg constant'R' in per meter is",
+      "o": [
+        "1.0274x107",
+        "1.04274x107",
+        "1.0674 x 107",
+        "1.0974 x 107"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 9,
+      "q": "SI unit of Rydberg constant is:",
+      "o": [
+        "m-2",
+        "m-s",
+        "m-1",
+        "ms-1"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 10,
+      "q": "According to Bohr's atomic model, the energy is radiated in the form of a photon by an atom,whenever:",
+      "o": [
+        "One ofitselectrons jumpsfrom ahigherenergy orbittolower energyorbit",
+        "One ofits electrons speed up in its orbit",
+        "One of its electrons speed down in its orbit",
+        "One of its electrons jumps from a lower energy to a higher energy orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 11,
+      "q": "Which of the following statements about the Bohr model of the hydrogen atom is false",
+      "o": [
+        "Acceleration of electron in n=2 orbit is less than that in n=1 orbit",
+        "Angular momentum of electron in n=2 orbit is more than that in n=1 orbit",
+        "Kinetic energy ofelectron in n=2 orbit is less than thatin n=1orbit",
+        "Potential energy of electron in n=2 orbit is less than that in n=1 orbit cS energy required to take electron from first orbit to second orbit will be",
+        "10.2 e V",
+        "12.1e V",
+        "13.6 e V",
+        "3.4e V"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 13,
+      "q": "The radius of the first Bohr orbit in hydrogen atom is:",
+      "o": [
+        "8.85×10-12 cm",
+        "9.11x10-33 cm",
+        "0.53×10-8 cm",
+        "1.6×10-13 cm"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 14,
+      "q": "The radius of hydrogen atom is about:",
+      "o": [
+        "5×10-11 m",
+        "1×10-11 m",
+        "5×1011 m",
+        "5×10-11 cm"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 15,
+      "q": "The value of first Bohr's orbit radius is:",
+      "o": [
+        "0.053 nm",
+        "0.53A",
+        "0.53 nm",
+        "Both (a) & (b)"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 16,
+      "q": "In Bohr's model, if the atomic radius of the first orbit is r, then the radius of the fourth orbit is",
+      "o": [
+        "r/16",
+        "4r",
+        "16r",
+        "r"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 17,
+      "q": "The radius of the 2nd orbit in hydrogen atom is:",
+      "o": [
+        "Greater than the 1st orbit",
+        "Equal to the 1st orbit",
+        "Less than the 1st orbit.",
+        "None of these."
+      ],
+      "a": "A"
+    },
+    {
+      "num": 18,
+      "q": "The radius of first orbit of hydrogen atom is 0.53A. The radius of fourth orbit is:",
+      "o": [
+        "8.48A",
+        "2.12A",
+        "4.24A",
+        "0.193A"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 19,
+      "q": "When hydrogen atom goes from the ground to the first excited level, its radius:",
+      "o": [
+        "remainssame",
+        "becomes double",
+        "becomes half",
+        "becomes 4 times"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 20,
+      "q": "If the radius of the first orbit of hydrogen atom is 5.29x10-11 m, the radius of the second orbit will be:",
+      "o": [
+        "21.16×10-11m",
+        "15.87x10-11 m",
+        "10.58x10-11m",
+        "2.64×10-11m"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 21,
+      "q": "The speed of the electron in the first Bohr orbit is:",
+      "o": [
+        "2.19x106m/s",
+        "1.29x108 m/s",
+        "2.19×108m2s-1",
+        "0.19x106m/s"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 22,
+      "q": "When the hydrogen atom gets to its lowest excited level, its radius is. Bohrradius:",
+      "o": [
+        "four times",
+        "half",
+        "same",
+        "twice"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 23,
+      "q": "The total energy of electron in an atom:",
+      "o": [
+        "Vibrational energy + Rotational energy",
+        "Vibrational energy + K.E",
+        "PE+ K.E",
+        "Rotational energy + K.E"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 24,
+      "q": "In Bohr model of hydrogen atom, let P.E represents potential energy and T.E the total energy. In going to a higher level:",
+      "o": [
+        "P.E decreases, T.E increases",
+        "P.Eincreases,TEdecreases",
+        "P.Edecreases,TEdecreases",
+        "PE increases, TE increases",
+        "Both kinetic energy (K.E) and potential energy (P.E) increases",
+        "Both K.E and PE decreases",
+        "PE increases, K.E decreases, TE increases",
+        "PE decreases, K.E increases, TE decreases"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 26,
+      "q": "The electric P.E of an electron in an orbit at a distance rn from the positive charge",
+      "o": [
+        "Ke2/rn",
+        "Ke2/rn2",
+        "-Ke?/rn",
+        "-Ke2/rn2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 27,
+      "q": "If an electron jumps from 1st orbital to 3rd orbital, then it will",
+      "o": [
+        "No gain of energy",
+        "Release energy",
+        "Absorb energy",
+        "None of these"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 28,
+      "q": "When an electron is excited from lower to a higher orbit, it will:",
+      "o": [
+        "Emit energy",
+        "Absorb energy",
+        "Absorb as well as emit energy",
+        "None of these"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 29,
+      "q": "If an electron in an atom makes a transition from higher to a lower orbit, it will:",
+      "o": [
+        "Emit energy",
+        "Absorb energy",
+        "Neither emit nor absorb energy.",
+        "Absorb as well as emit energy"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 30,
+      "q": "The ground state energy for the hydrogen atom:",
+      "o": [
+        "-10.6 eV",
+        "-13.6 eV",
+        "-3.4 eV",
+        "-6.8 eV"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 31,
+      "q": "The numerical value of ground state energy is maximum for:",
+      "o": [
+        "1st orbit",
+        "3rd orbit",
+        "2nd orbit",
+        "4th orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 32,
+      "q": "A hydrogen atom is in first excited state. To ionize the atom, the minimum energy required is:",
+      "o": [
+        "-13.6 eV",
+        "Slightly less than 13.6 eV",
+        "-3.4 eV",
+        "-1.5eV"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 33,
+      "q": "The energy of the 4th orbit in hydrogen atom is:",
+      "o": [
+        "-2.51eV",
+        "-1360eV",
+        "-3.50eV",
+        "- 0.85eV"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 34,
+      "q": "The total energy of an electron in the first excited state of hydrogen atom is about -3.4 ev. Its kinetic energy in this state is:",
+      "o": [
+        "3.4eV",
+        "6.8 eV",
+        "-3.4 eV",
+        "-6.8 eV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 35,
+      "q": "The total energy of an electron in the first excited state of hydrogen atom is about -3.4 eV. Its potential energy in this state is:",
+      "o": [
+        "3.4 eV",
+        "6.8 eV",
+        "-3.4 eV",
+        "-6.8eV"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 36,
+      "q": "What is the energy required to ionize an H-atom from the third excited state, if ground state ionization energy of H-atom is 13.6 ev?",
+      "o": [
+        "0.85 eV",
+        "13.6eV",
+        "3.4 eV",
+        "1.51eV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 37,
+      "q": "The kinetic energy of an electron in first Bohr radius of H-atom is:",
+      "o": [
+        "13.6J",
+        "-13.6eV",
+        "13.6 eV",
+        "13.6 keV"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 38,
+      "q": "The energy of the 4th orbit in hydrogen atom is:",
+      "o": [
+        "- 2.51Ev",
+        "-13.60eV",
+        "-3.50eV",
+        "- 0.85eV The energy required to take the electron from first orbit to second orbit will be:",
+        "10.2 eV",
+        "13.6eV",
+        "12.1eV",
+        "3.4eV"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 40,
+      "q": "The energy of a hydrogen atom in its ground state is -13.6 ev. The energy of the level correspondingto n = 5 is:",
+      "o": [
+        "-0.85eV",
+        "-2.72 eV",
+        "-5.40 eV",
+        "-0.54 eV"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 41,
+      "q": "The ratio of the energies of the hydrogen atom in the first and the second excited states is: A 1:4 4:9 B 4:1 9:4",
+      "o": [],
+      "a": "D"
+    },
+    {
+      "num": 42,
+      "q": "The amount of energy required to transfer electron from first orbit hydrogen to third orbit is:",
+      "o": [
+        "13.6 eV",
+        "3.4 eV",
+        "12.09 eV",
+        "1.511 eV"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 43,
+      "q": "The energy necessary to remove the electron from n = 10th state in hydrogen atom will be:",
+      "o": [
+        "0.136eV",
+        "0.0136 eV",
+        "1.36eV",
+        "13.6eV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 44,
+      "q": "An atom with one electron in its ground state has an ionization energy of 25 ev. How much energy will be released when the electron makes the transition from an excited energy level, where E=-16 eV, to the ground state",
+      "o": [
+        "9eV",
+        "11 eV",
+        "16eV",
+        "25eV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 45,
+      "q": "In the Bohr model of the hydrogen atom, the lowest orbit responds to:",
+      "o": [
+        "infinite energy",
+        "maximum energy",
+        "minimum energy",
+        "zero energy"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 46,
+      "q": "The orbital velocity of electron in the ground state is v. If the electron is excited to energy state-0.54eV,its orbital velocitywillbe",
+      "o": [
+        "V",
+        "",
+        "号",
+        ""
+      ],
+      "a": "C"
+    },
+    {
+      "num": 47,
+      "q": "The velocity of an electron in the ground state of a hydrogen atom in m/s is:",
+      "o": [
+        "2×105",
+        "2×106",
+        "2×107",
+        "2×108"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 48,
+      "q": "The ratio of speed of an electron in ground state in Bohr's orbit of hydrogen atom to velocityoflightinairis: e? 2e’e0",
+      "o": [
+        " 260hc hc e2",
+        "260hc Eohc e2"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 49,
+      "q": "In excited state the total energy is E, what is K.E with proper sign",
+      "o": [
+        "2E",
+        "-E/2",
+        "2/E",
+        "-E 5o.In the state n=co of hydrogen atom, total energy of electron is:",
+        "5.2eV",
+        "9.8eV",
+        "Zero",
+        "10.5 eV cS"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 51,
+      "q": "Electron is held in the atom due to",
+      "o": [
+        "Weak nuclear forces",
+        "Gravitationalforces",
+        "Nuclear forces",
+        "Coulomb'sforces r.The coulomb forceFbetweenthetwo is:",
+        "Ke?r",
+        "Ke2r r3",
+        "=Ke2r",
+        "Ke2"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 53,
+      "q": "What is the ratio of the circumference of the first Bohr Orbit for the electron in the hydrogen atom to the de-Broglie wavelength of electrons having the same velocity as the electron in the first Bohr orbit of the hydrogen atom?",
+      "o": [
+        "1:1",
+        "1:2",
+        "1:4",
+        "2:1"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 54,
+      "q": "K2me*, has the dimensions of h2",
+      "o": [
+        "Length",
+        "Pressure",
+        "Work",
+        "Time"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 55,
+      "q": "The energies required in electron volt to remove an electron from three lowest excited states of hydrogen atom are:",
+      "o": [
+        "13.6, 3.4, 1.5",
+        "13.6, 6.8, 3.7",
+        "13.6, 10.2, 3.4",
+        "3.4, 1.5, 0.85"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 56,
+      "q": "As the quantum number increases, the energy difference between consecutive energy levels ofan atom:",
+      "o": [
+        "Increases",
+        "Remains same",
+        "Decreases",
+        "Becomesinfinite excited state is:",
+        "-3.40 eV",
+        "-0.85 eV",
+        "-1.51 eV",
+        "-0.54 eV"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 58,
+      "q": "According to Bohr's Model of Hydrogen atom:",
+      "o": [
+        "The linear velocity of electrons is quantized",
+        "Thetotal linearmomentumofelectronsisquantized",
+        "The angular momentum of electrons is quantized",
+        "The angular velocity electrons is quantized"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 59,
+      "q": "The energy of an electron:",
+      "o": [
+        "Is greater in outer orbit than in inner orbits",
+        "Is always the same whichever the orbit may be",
+        "Decreases as the quantum number increases",
+        "Is greater in inner orbits than in outer orbits"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 60,
+      "q": "It is known that ionization potential of hydrogen is 13.6 ev. When electron jumps from the first excited state to ground state, the emitted photon will have energy of:",
+      "o": [
+        "3.4eV",
+        "13.6 eV",
+        "10.2 eV",
+        "1.51eV"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 61,
+      "q": "The diagram shows the energy levels for an electron in a certain atom. Which transition shown represent the emission of a photon with the most energy?",
+      "o": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 62,
+      "q": "Which of the following transition in the hydrogen atom gives an emission of highest frequency?",
+      "o": [
+        "n = 2 to n = 1",
+        "n = 4 to n = 3",
+        "n = 3 to n = 2",
+        "n=5ton=2"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 63,
+      "q": "The angular momentum of electron in nth orbit is:",
+      "o": [
+        "",
+        "nh n2h",
+        "",
+        " nh"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 64,
+      "q": "The ratio of the energies of the hydrogen atom in first to second energy levels is: 4-99-",
+      "o": [
+        "",
+        " 1-44-1",
+        "",
+        ""
+      ],
+      "a": "D"
+    },
+    {
+      "num": 65,
+      "q": "The ionization energy of hydrogen atom is 13.6 ev. The energy requires to remove an electron from 2nd orbit is:",
+      "o": [
+        "13.6eV",
+        "9.5 eV",
+        "3.4 eV",
+        "1.5 eV"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 66,
+      "q": "According to Bohr's atomic model:",
+      "o": [
+        "An atom has heavy, negatively charged nucleus",
+        "The electron radiate energy only when it jumps to inner orbit",
+        "The electron can move only in particular orbit",
+        "Both B and C"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 67,
+      "q": "The ionization potential of an atom in ground state is 16 V. Whereas, Energy for nth shell is given by En = -Eo/n2. Its first excitation energy is:",
+      "o": [
+        "8eV",
+        "12 eV",
+        "4eV",
+        "16eV"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 68,
+      "q": "A hydrogen atom in ground state absorbs 12.1 eV of energy. The orbital angular momentum of the electron is increased by",
+      "o": [
+        "1.05 × 10-34 J s",
+        "2.10 ×10-34 J s",
+        "3.15 × 10-34 J s",
+        "4.20 × 10-34 J s"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 69,
+      "q": "A hydrogen atom in ground state absorbs 10.2 eV of energy. The orbital angular momentum of the electron is increased by",
+      "o": [
+        "1.05 × 10-34 J s",
+        "2.11 × 10-34 J s",
+        "4.22 × 10-34 J s",
+        "3.16 × 10-34 J s"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 70,
+      "q": "In a hydrogen atom, which of the following electronic transitions would involve the maximum energy change?",
+      "o": [
+        "fromn=4ton=2",
+        "from n = 2 to n = 1",
+        "from n = 3 to n = 2",
+        "from n = 3 to n = 1 cS . 71. In a hydrogen atom, which of the following electronic transitions would involve the maximum energychange?",
+        "from n = 2 to n = 1",
+        "fromn=4to n=1",
+        "from n = 5 to n = 1"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 72,
+      "q": "According to Bohr's theory the magnitude of angular momentum of an electron revolving",
+      "o": [
+        "from n = 3 to n = 1 in second orbit of hydrogen atom will be",
+        "2 πh",
+        "h/π",
+        "th",
+        "2h/T"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 73,
+      "q": "Thesizeofanatomisoftheorderof:",
+      "o": [
+        "1A",
+        "1 fm",
+        "1 nm",
+        "1 micron"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 74,
+      "q": "Thesizeofnucleus is oftheorderof:",
+      "o": [
+        "1A",
+        "1 fm c.1 nm",
+        "1 micron Answer Keys 15 43 57 29 71 44 58 72 16 30 45 59 73 17 31 46 60 74 18 32 19 61 47 20 34 62 21 35 49 63 22 36 50 64 51 65 23 37 52 24 38 10 66 25 53 11 67 39 12 54 26 40 68 55 69 13 41 56 70 14 28 42"
+      ],
+      "a": "B"
+    }
+  ],
+  "atomic-physics_2": [
+    {
+      "num": 3,
+      "q": "The prominent lines of the Balmer series lie in",
+      "o": [
+        "Visible",
+        "Infrared",
+        "Ultraviolet",
+        "Red"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 4,
+      "q": "The radiations emitted from hydrogen filled discharge tube show.",
+      "o": [
+        "Band spectrum",
+        "Line spectrum",
+        "Continuous spectrum",
+        "None"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 5,
+      "q": "When electron jumps from nth to the pth orbit in a hydrogen atom then the wavelength of the emitted radiation is given by 1[1 A =R-动",
+      "o": [
+        " R [p2 1[1 1=RH-7",
+        " p2 RH [42"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 6,
+      "q": "Lyman series in mathematical form can be written as: 1= RH [1 1[1-",
+      "o": [
+        "",
+        " [22 n2 RH [12 -",
+        "",
+        ""
+      ],
+      "a": "B"
+    },
+    {
+      "num": 7,
+      "q": "In emission spectrum of hydrogen atom, Paschen series is",
+      "o": [
+        "",
+        " (12 (1",
+        " 42 n2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 8,
+      "q": " in this relation P = 1, 2, 3 .... and n will be:",
+      "o": [
+        "P, P+ 1, P+ 2....",
+        "P, P- 1, P- 2...",
+        "P+ 1, P+ 2....",
+        "P- 1, P- 2...."
+      ],
+      "a": "B"
+    },
+    {
+      "num": 9,
+      "q": "In hydrogen spectrum, which one of the following series lies in the ultraviolet region:",
+      "o": [
+        "Balmer series",
+        "Bracket series",
+        "Pfund series",
+        "Lyman series 1o.Which of the following is not the spectral series of hydrogen atom?",
+        "Paschen series",
+        "Lyman series",
+        "Balmer series",
+        "None of these"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 11,
+      "q": "Paschen series is obtained when the transition of the electron is terminated on:",
+      "o": [
+        "3rd orbit",
+        "2nd orbit",
+        "1st orbit",
+        "4th orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 12,
+      "q": "The series spectral lines in the ultraviolet region of the hydrogen spectrum are called:",
+      "o": [
+        "Balmer series",
+        "Brackett series",
+        "Paschen series",
+        "Lyman series"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 13,
+      "q": "The Balmer series is obtained when an electron in hydrogen atom jumps from higher orbit to an orbit where n is equal to:",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 14,
+      "q": "The ratio of the longest and shortest wavelength of the Lyman series is approximately:",
+      "o": [
+        "4/3",
+        "9/4",
+        "9/5",
+        "16/7"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 15,
+      "q": "The ratio of the longest and shortest wavelength of the Balmer series is approximately:",
+      "o": [
+        "4/3",
+        "9/4",
+        "9/5",
+        "16/7"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 16,
+      "q": "According to Bohr's theory, a line in the Balmer series arises when the electron jumps from any of the higher orbits to the orbit with quantum number:",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 17,
+      "q": "Electron in the hydrogen atom jump from any higher orbit to 1st orbit. The set of lines emitted is called:",
+      "o": [
+        "Lyman",
+        "Blamer",
+        "Paschen",
+        "Brackett"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 18,
+      "q": "Which of the following transitions in hydrogen atom emits the photon of highest frequency:",
+      "o": [
+        "n = 1 to n= 3",
+        "n = 2 to n = 1",
+        "n = 2 to n = 8",
+        "n=6ton=2"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 19,
+      "q": "The shortest wavelength of Lyman series is (RH = Rydberg Constant):",
+      "o": [
+        "RH",
+        "3RH",
+        "1/RH",
+        "5/RH"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 20,
+      "q": "The shortest wavelength of Balmer series is (RH = Rydberg Constant): 4/RH 3RH 5/RH",
+      "o": [],
+      "a": "B"
+    },
+    {
+      "num": 21,
+      "q": "The longest wavelength observed in Balmer series is:",
+      "o": [
+        "36/5R",
+        "36/11R",
+        "36/7R",
+        "36/13R"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 22,
+      "q": "The longest wavelength observed in Paschen series is: A 144/7R C 36/11R B 36/7R D 36/13R",
+      "o": [],
+      "a": "A"
+    },
+    {
+      "num": 23,
+      "q": "if the electron in an hydrogen atom jumps from the third orbit to the second orbit, the emitted radiation has wavelength (R is the Rydberg's constant)",
+      "o": [
+        " 36",
+        "SR 5R",
+        " 5R"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 24,
+      "q": "when an electron jumps from higher orbit to lower orbit it emits photon of energy equal to.",
+      "o": [
+        "Difference of the energies in the two orbits.",
+        "Sum of the energies in the two orbits.",
+        "The energy of the higher orbit",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 25,
+      "q": "The shortest possible wavelength is associated with:",
+      "o": [
+        "Lyman Series",
+        "Paschen Series",
+        "Balmer Series",
+        "Brackett Series"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 26,
+      "q": "Radiation with wavelength longer than red light is called:",
+      "o": [
+        "Ultravioletradiation",
+        "Gamma radiation",
+        "Infra-red radiation",
+        "Visible radiation excited by monochromatic radiation of photon energy 12.1 eV. The spectral lines emitted by hydrogen atoms according to Bohr's theory will be",
+        "Four",
+        "Two",
+        "Three",
+        "One excited by monochromatic radiation of photon energy 10.2 ev. The spectral lines emitted by hydrogen atoms according to Bohr's theory will be",
+        "Four",
+        "Two",
+        "Three",
+        "One excited by monochromatic radiation of photon energy 12.75 eV. The spectral lines",
+        "Four",
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 30,
+      "q": "Bracket series is obtained when all transitions of electron terminate on",
+      "o": [
+        "4th orbit",
+        "5th orbit",
+        "3rd orbit",
+        "2nd orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 31,
+      "q": "In an electronic transition, hydrogen atom cannot emit",
+      "o": [
+        "y-rays",
+        "Infrared radiation",
+        "Visible light",
+        "Ultraviolet rays"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 32,
+      "q": "Which is an example of continuous spectra?",
+      "o": [
+        "Black body radiation",
+        "Molecular spectra",
+        "Atomic spectra",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 33,
+      "q": "A Balmer series spectral line is emitted when an electron in hydrogen atom jumps from",
+      "o": [
+        "A higher orbit to the first orbit",
+        "A higher orbit to the second orbit",
+        "The first orbit to a higher orbit",
+        "The second orbit to a higher orbit"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 34,
+      "q": "Which of the following is true?",
+      "o": [
+        "Lyman series is a continuous spectrum",
+        "Paschen series is a line spectrum in the infra-red",
+        "Ballmer series is a line spectrum in the ultraviolet",
+        "The spectral series formula can be derived from the Rutherford model of the hydrogen atom"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 35,
+      "q": "Photon of highest frequency will be absorbed when transition takes place from",
+      "o": [
+        "1st to 5th orbit",
+        "2nd to 5th orbit",
+        "3rd to 5th orbit",
+        "4th to 5th orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 36,
+      "q": "The wavelength of last spectral line in Lyman series in of Rydberg constant is",
+      "o": [
+        "R",
+        "r2",
+        " R2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 37,
+      "q": "The photons of energy 12.75 eV are passed through hydrogen gas in its ground state then number of lines observed in emission spectrum will be",
+      "o": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 38,
+      "q": "The energy required to move an electron from ground state to higher energy state is called:",
+      "o": [
+        "lonization Energy",
+        "Excitation Potential",
+        "Electron Affinity",
+        "Excitation Potential Energy"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 39,
+      "q": "The first excitation energy of H-atom will be:",
+      "o": [
+        "10.2 eV",
+        "3.4 eV",
+        "137.0 eV",
+        "9.4 eV the natural atom is:",
+        "Excitation potential",
+        "lonization energy",
+        "Threshold energy",
+        "Potential energy",
+        "Excitation potential",
+        "Ionization potential",
+        "Critical potential",
+        "Absolute potential",
+        "13.6 V",
+        "136.0 V",
+        "3.4 V",
+        "none of them"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 43,
+      "q": "With increasing quantum number the energy difference between adjacent levels in atoms",
+      "o": [
+        "Decreases",
+        "Increases",
+        "Decreases for low Z and increase for high Z atoms",
+        "Remains constant"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 44,
+      "q": "Four lowest energy levels of H atoms are shown in the figure. The number of possible emission lines would be n=4 n=3 n=2 n=1",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 45,
+      "q": "Certain hydrogen atoms are being excited to the stationary state designated by the principal quantum number n = 4. The number of maximum spectral lines observed will be:",
+      "o": [
+        "2 c. 3",
+        "4",
+        "6"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 46,
+      "q": "The relation for Pfund series is given as:",
+      "o": [
+        " RH",
+        " RH 22 n2 RH",
+        "",
+        " =RH 42 n2"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 47,
+      "q": "Photon of highest frequency emitted in Lyman series is given as:",
+      "o": [
+        "",
+        "f= RHC RH",
+        "f=: RH",
+        " RHC"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 48,
+      "q": "To find longest wavelength radiation in Balmer series, the value of ni used is:",
+      "o": [
+        "2 c. 4",
+        "3",
+        "80"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 49,
+      "q": "The ratio of the frequencies of the long wavelength limits of Lyman and Balmer series of hydrogen spectrum is:",
+      "o": [
+        "27:5 c. 4:1",
+        "5:27",
+        "1:4"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 50,
+      "q": "The Rydberg constant R = 1.09x107 m-1. The wavelength of the first line of the Balmer series is:",
+      "o": [
+        "6563A",
+        "6563nm",
+        "6563 micro meter",
+        "6563 fermi 5'1. The electron in the hydrogen atom makes a transition from n = 2 energy state to the ground state n = 1. The wavelength of emitted photon is: 3R",
+        "",
+        " 3R",
+        "",
+        ""
+      ],
+      "a": "A"
+    },
+    {
+      "num": 52,
+      "q": "Photon of highest frequency will be absorbed when transition takes place from:",
+      "o": [
+        "1st to 6th orbit",
+        "3rd to 5th orbit",
+        "5th to 1st orbit",
+        "4th to 5th orbit"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 53,
+      "q": "Which of the following is true for number of spectral lines in going from Lyman series to P-fund series?",
+      "o": [
+        "Increases",
+        "Unchanged",
+        "Decreases",
+        "May decreases orincreases"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 54,
+      "q": "Number of spectral lines in hydrogen atom is:",
+      "o": [
+        "3",
+        "15",
+        "6",
+        "Infinite"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 55,
+      "q": "The maximum wavelength of Lyman series is . C-R1-",
+      "o": [
+        "",
+        " 3R",
+        "",
+        " R2 RC"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 56,
+      "q": "An atom is excited to an energy level E1 from its ground state energy level Eo. The wavelength oftheradiation emitted is: Eo-E1 Ei_ Eo",
+      "o": [
+        "",
+        " hc hchc E1-Eo",
+        " hc E1-Eo"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 57,
+      "q": "For the hydrogen atom the transition n = 2 -→ n = 3 represents:",
+      "o": [
+        "anemissionlineofthePaschenseries",
+        "anabsorptionlineofthePaschenseries",
+        "an emission line of the Balmer series",
+        "an absorption line of the Balmer series"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 58,
+      "q": "Which of the transitions in hydrogen atom emits a photon of lowest frequency? (n = quantum number):",
+      "o": [
+        "n=2ton=1",
+        "n=3ton=1",
+        "n= 4 to n = 3",
+        "n=4ton=2"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 59,
+      "q": "The line spectrum of hydrogen atom contains the spectral lines in the region of:",
+      "o": [
+        "Ultraviolet",
+        "Visible",
+        "Infrared",
+        "All of these 6o.Rutherford concluded that the nucleus which is the central part of the atom is:",
+        "Positively charged",
+        "Negatively charged",
+        "Electrically neutral",
+        "None of these"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 61,
+      "q": "Radiation with wavelength shorter than violet light is called:",
+      "o": [
+        "Infra-red radiation",
+        "X-rays",
+        "Radar waves",
+        "Ultraviolet radiation"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 62,
+      "q": "During the transition of electron of hydrogen atom from higher orbit to a third orbit, a photon of:",
+      "o": [
+        "Paschenseriesisemitted",
+        "Balmer series is emitted",
+        "Lyman series is emitted",
+        "Brackett seriesisemitted"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 63,
+      "q": "An electron jumps from the 4th orbit to the 2nd orbit of hydrogen atom. Given the Rydberg's constant R = 103 cm-1. The frequency in Hz of the emitted radiation will be: 二× 105 × 1013",
+      "o": [
+        "",
+        " 16 × 1013",
+        "",
+        " 16 16"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 64,
+      "q": "The following fig indicates the energy levels of a certain atom. When electron moves from 2 E level to E a photon of wavelength  is emitted. The wavelength of photon produced during its transition from level 4E/3 to level E is. 2E 4/3E",
+      "o": [
+        "",
+        "",
+        "",
+        "3入"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 65,
+      "q": "An atom X excited to an energy state E2 from the ground state E. by collision with an atom, which of thefollowing statements is correct (l) The electron in X lose energy just after collision (Il) The excited atom X emits a photon given by hf=Eo - E2 (lll) The colliding atom lost energy to excite X",
+      "o": [
+        "All are correct",
+        "II and III",
+        "I and III",
+        "III only"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 66,
+      "q": "The energy levels of the hydrogen spectrum are shown in figure. There are some transitions A, B, C, D and E. Transition A, B and C respectively represent: n =00 -0.00 eV n=6 -0.36 eV n=5 -0.54 eV n=4- -0.85 eV n=3. -1.51 ev n=2 -3.39 ev -13.5 eV",
+      "o": [
+        "Series limit of Lyman series, third spectral line of Balmer series and second spectral line of Paschen series",
+        "Ionization potential of hydrogen, second spectral line of Balmer series and third spectral line of Paschen series",
+        "First member of Lyman series, third spectral line of Balmer series and the second spectral line of Paschen series",
+        "Series limit of Lyman series, second spectral line of Balmer series and the third spectral line ofPaschen series"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 67,
+      "q": "Figure shows the energy levels P, Q, R, S and G of an atom where G is the ground state. A red line in the emission spectrum of the atom can be obtained by an energy level change from Q to S. A blue line can be obtained by following energy level change:",
+      "o": [
+        "RtoS",
+        "RtoG",
+        "Qto R",
+        "P to Q"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 68,
+      "q": "Bracket series is obtained when all the transition of electron terminate at:",
+      "o": [
+        "First Orbit",
+        "Second Orbit",
+        "Third Orbit",
+        "Fourth Orbit"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 69,
+      "q": "A stream of electrons accelerated from rest through a potential difference of 12.75 V is bombarded on monoatomic hydrogen gas. In the emission spectrum one cannot observe any line of:",
+      "o": [
+        "Lyman series",
+        "Balmer series",
+        "Paschen series",
+        "Pfund series"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 70,
+      "q": "When the electron in the hydrogen atom jumps from 2nd orbit to 1st orbit, the wavelength of emitted radiation is 2. When an electron jumps from 3rd orbit to 1st orbit, the wavelength of emittedradiationis: 251",
+      "o": [
+        "入",
+        "",
+        "",
+        " 27 25"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 71,
+      "q": "The diagram shown represent energy levels of a certain atom. when electron moves from '4E' energy level to 'E' energy level a photon of wavelength '2'is emitted. what will be wavelength of 4E",
+      "o": [
+        "",
+        "",
+        ""
+      ],
+      "a": "B"
+    },
+    {
+      "num": 72,
+      "q": "which of the following has longest wavelength?",
+      "o": [
+        "X-rays",
+        "Visible radiations",
+        "Ultraviolet light",
+        "Infrared radiations"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 73,
+      "q": "When an electron drops from any higher orbit i.e., n ≥ 3 to the second orbit n = 2, the spectral lines produced fall in the region:",
+      "o": [
+        "visible",
+        "Ultraviolet",
+        "Infrared",
+        "X-rays"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 74,
+      "q": "The shortest wavelength ofradiation in Paschen series is:",
+      "o": [
+        "RH/9",
+        "9/RH",
+        "RH",
+        "9 +RH"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 75,
+      "q": "which of the following correctly represents the lowest state and all the possible excited state for Brackett series of the hydrogen atom?",
+      "o": [
+        "n=1,n=2to oo",
+        "n = 3, n = 4 to oo",
+        "n = 2, n = 3 to 00",
+        "n = 4, n = 5 to 0o"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 76,
+      "q": "An electron in hydrogen atom jumps from 5th orbit to 1st orbit. The wavelength of emitted radiation is: 25 25 RH",
+      "o": [
+        " 5RH 25 25",
+        " 24RH 7RH"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 77,
+      "q": "The Lyman transition involve:",
+      "o": [
+        "Largest changes of potential energy",
+        "Smallest changes of total energy",
+        "Smallest changes of potential energy",
+        "Largest changes of total energy and Paschen.Whichofthefollowing iscorrect?",
+        "Paschen series is in visible region",
+        "Brackettseriesisininfraredregion",
+        "Pfund series is in ultraviolet region",
+        "Balmer series is in x-ray region Answer Keys 43 15 57 71 44 58 72 16 30 45 59 17 31 73 46 60 18 32 74 19 75 47 61 34 20 48 62 76 35 49 21 63 22 36 50 64 78 23 37 51 65 52 66 24 38 10 25 39 53 67 11 12 26 40 54 68 55 13 27 41 69 56 14 28 42 70"
+      ],
+      "a": "D"
+    }
+  ],
+  "atomic-physics_3": [
+    {
+      "num": 1,
+      "q": "LASER means:",
+      "o": [
+        "Light amplification by simple energy radiation",
+        "Light amplification by stimulated emission of radiation",
+        "Light amplification by slow energy radiation",
+        "Light amplification by special energy radiation"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 2,
+      "q": "A LASER provides:",
+      "o": [
+        "An intense beam of photons",
+        "A coherent beam of photons",
+        "A mono chromatic beam of photons",
+        "All of the above"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 3,
+      "q": "A LASER can be sharply focused because it is:",
+      "o": [
+        "Circularly polarized",
+        "Intense",
+        "Highly directional",
+        "Highly coherent"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 4,
+      "q": "In laser production, the state in which more atoms are in the upper state than in the lower one is called",
+      "o": [
+        "Metalstable state",
+        "Normal state",
+        "PopulationInversion",
+        "All the above"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 5,
+      "q": "Reflecting mirrors in LASERis used to",
+      "o": [
+        "Further stimulation",
+        "Lasing more",
+        "For producing more energetic lasers",
+        "All the above"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 6,
+      "q": "LASERSareclassifiedinto",
+      "o": [
+        "Solid laser",
+        "Liquid laser",
+        "gas laser",
+        "Solid, liquid and Gas laser"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 7,
+      "q": "LASERaction can't be achieved without",
+      "o": [
+        "Population Inversion",
+        "Induced Emission",
+        "Spontaneous Emission",
+        "All of them"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 8,
+      "q": "The residing time of atoms in meta stable state in case of LASER action is:",
+      "o": [
+        "10-4 s",
+        "10-5 s",
+        "10-8 s",
+        "10-3 s"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 9,
+      "q": "Excited atoms return to their ground state in",
+      "o": [
+        "10-10 s",
+        "10-8 s",
+        "10-6 s",
+        "10-9 s"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 10,
+      "q": "The duration of a laser pulse is 10-8 sec. The uncertainty in its energy will be:",
+      "o": [
+        "6.625×10-26J",
+        "61.050×10-26 J",
+        "6.625×10-28J",
+        "10.5000×10-26J"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 11,
+      "q": "Operation ofa LASER depends upon:",
+      "o": [
+        "theexistence ofatoms in excited state",
+        "theexistence ofatoms inmetastable state",
+        "the existence ofatoms in ground state",
+        "spontaneous emission ofradiation"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 12,
+      "q": "Generation of LASER is due to de-excitation of an atom by:",
+      "o": [
+        "Incident electron with the emission of secondary electron",
+        "Incident photon with the emission of secondary photon",
+        "Incident proton with the emission of secondary proton",
+        "Incident neutron with the emission of secondary neutron"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 13,
+      "q": "Red light emitted in Helium-Neon laser is of wavelength",
+      "o": [
+        "500 nm",
+        "632.8 nm",
+        "750 nm",
+        "550nm"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 14,
+      "q": "The light amplifying gas used in solid lasers is:",
+      "o": [
+        "carbon dioxide gas",
+        "Helium-Neon gas",
+        "Argon ion gas",
+        "All of these"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 15,
+      "q": "The incident photon absorbed by an atom in the ground state E, thereby leaving the atom in the excited state Ez is called:",
+      "o": [
+        "induced emission",
+        "spontaneous emission",
+        "induced absorption",
+        "spontaneous absorption"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 16,
+      "q": "Thevelocity of LASERlight is",
+      "o": [
+        "Less than ordinary light.",
+        "More than ordinary light",
+        "Equal to ordinary light",
+        "Different for different colors or frequency"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 17,
+      "q": "The ratio of life time ofmetastable state to the normal excited state is",
+      "o": [
+        "1:105",
+        "1:104",
+        "105:1",
+        "1:106"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 18,
+      "q": "Who discovered X-rays?",
+      "o": [
+        "Roentgen",
+        "Marie curie",
+        "Rutherford",
+        "All"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 19,
+      "q": "X-rays are:",
+      "o": [
+        "Longitudinal waves",
+        "Matter waves",
+        "Electromagnetic waves",
+        "None of these"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 20,
+      "q": "X-rays are:",
+      "o": [
+        "high energy electrons",
+        "high energy photons",
+        "high energy protons",
+        "of unknown nature"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 21,
+      "q": "X-rays exhibits the phenomenon of:",
+      "o": [
+        "Diffraction",
+        "Interference",
+        "Polarization",
+        "All of the above"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 22,
+      "q": "The potential difference applied to an X-ray tube is increased. As a result, in the emitted radiations,",
+      "o": [
+        "Theintensity increases",
+        "The minimum wavelength increases",
+        "Theintensitydecreases",
+        "The minimum wavelength decreases"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 23,
+      "q": "The reverse process of photo-electric effect is called:",
+      "o": [
+        "Pair production",
+        "Annihilation of matter",
+        "Compton effect",
+        "Production of X-rays"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 24,
+      "q": "The penetrating power of X-rays is increased by:",
+      "o": [
+        "Decreasing their intensity",
+        "Increasing their intensity",
+        "Increasing their velocity",
+        "None of these."
+      ],
+      "a": "C"
+    },
+    {
+      "num": 25,
+      "q": "X-rays are not affected by:",
+      "o": [
+        "Electronic field",
+        "Magnetic field",
+        "Both A& B",
+        "None of these"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 26,
+      "q": "X-rays travel with the speed of",
+      "o": [
+        "beta rays",
+        "alpha rays",
+        "cathode rays",
+        "light"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 27,
+      "q": "The wavelength of X-rays is of the order of:",
+      "o": [
+        "centimeter",
+        "micron",
+        "angstrom",
+        "meter"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 28,
+      "q": "X-rays are similar in nature to:",
+      "o": [
+        "Cathode rays",
+        "Positive rays",
+        "Alpha rays",
+        "Y- rays"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 29,
+      "q": "The shortest wavelength of X-rays emitted from an X-ray tube depends on the:",
+      "o": [
+        "current in the tube",
+        "voltage applied to the tube",
+        "nature of the gas in the tube",
+        "atomic number of the target material cs"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 30,
+      "q": "UV radiation can be produced by",
+      "o": [
+        "Heating the filament",
+        "Electron excitation in the gas",
+        "lonization of atoms",
+        "All the above"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 31,
+      "q": "The energy in monochromatic X-rays of wavelength 1 A is roughly equal to",
+      "o": [
+        "2 x 10-15 J",
+        "2 x 10-16 J",
+        "2 x 10-17 J",
+        "2 x 10-18 J"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 32,
+      "q": "In an X-ray tube, electrons accelerated through a very high potential difference strike a metal target. If the potential difference is increased, the speed of the emitted X-rays.",
+      "o": [
+        "Increases",
+        "Decreases",
+        "First increases then decrease",
+        "Is always equal to 3 x 108 ms-1"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 33,
+      "q": "The minimum wavelength of X-rays produced in an X-ray tube is  when the operating voltage is V. What is the minimum wavelength of the X-rays when the operating voltage is V/2?",
+      "o": [
+        "2",
+        "入",
+        "2 入",
+        "4 入"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 34,
+      "q": "The largest distance between the inter-atomic places of a crystal is 10A. The upper limit for the wavelength of X-rays which can be studied with this crystal is:",
+      "o": [
+        "1A",
+        "5A",
+        "10A",
+        "20A"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 35,
+      "q": "X-rays photons cannot produce pair production because:",
+      "o": [
+        "Their rest mass is zero",
+        "They are electromagneticwaves",
+        "Their energy is less than the rest mass energy of the pair, 2moc2 = 1.02 MeV",
+        "They are chargeless"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 36,
+      "q": "The transition of inner shell electron in heavy atoms give rise to the emission of:",
+      "o": [
+        "Gamma rays",
+        "X-rays",
+        "Beta rays",
+        "None of these"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 37,
+      "q": "When the accelerating voltage applied on the electrons, in an X-ray tube, is increased beyond a critical value.",
+      "o": [
+        "The spectrum of whiteradiation unaffected",
+        "Only the intensities ofvarious wavelength are increased",
+        "Only the wavelength of characteristic radiation is affected",
+        "The intensities of characteristic lines relative to the white spectrum are increased but there is no change in wavelength equal to:",
+        "The energy of all the electrons in a target atom",
+        "The rest energy, moc2, of an electron",
+        "The kinetic energy of an incident-beam electron",
+        "The kinetic energy of a K-electron in the target atom"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 39,
+      "q": "In the continuous part of the spectrum of X-rays the limiting frequency is.",
+      "o": [
+        "Inversely proportional to the potential through which electrons have been accelerated",
+        "Is directly proportional to the accelerating potential",
+        "Not dependent upon the accelerating potential",
+        "Is dependent upon the nature of the target material"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 40,
+      "q": "Radiation emitted from TV picture tube is",
+      "o": [
+        "y-rays",
+        "X-rays",
+        "Far infrared",
+        "Infrared"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 41,
+      "q": "X-rays are used to take x-rays picture of human body to locate fractures etc., because:",
+      "o": [
+        "None of these",
+        "They are highly penetrating",
+        "They are EM Waves",
+        "They are neutral"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 42,
+      "q": "The continuous X-rays spectrum produced by an X-ray machine at constant voltage has",
+      "o": [
+        "A minimum frequency",
+        "A single wavelength",
+        "A maximum wavelength",
+        "A minimum wavelength"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 43,
+      "q": "The minimum wavelength of X-rays emitted from an X-ray tube operating at a voltage of 104 volts is roughly equal to",
+      "o": [
+        "1.24 A",
+        "1.5 A",
+        "2 A",
+        "2.5 A"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 44,
+      "q": "X-rays and y-rays both are electromagnetic waves. Which of the following statements is correct?",
+      "o": [
+        "The wavelength of X-rays is less than that of y-rays",
+        "The wavelength of X-rays is greater than that of y-rays",
+        "The frequency of -rays is less than that of X-rays.",
+        "The frequency and wavelength of X-rays are more than those of y-rays."
+      ],
+      "a": "B"
+    },
+    {
+      "num": 45,
+      "q": "Kg - characteristic X-rays are produced due to the transition of electrons",
+      "o": [
+        "From L-shell",
+        "From M-shell to L-shell",
+        "From M-shell to K-shell",
+        "From N-shell to K-shell"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 46,
+      "q": "Ka characteristics X-rays are produced due to transition of electron:",
+      "o": [
+        "Form L- shell to K-shell",
+        "From M-shell to L-shell",
+        "From M-shell to K-shell",
+        "From N-shell to K-shell"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 47,
+      "q": "An X-ray tube operating at 30 kV, will emit X-ray of minimum wavelength",
+      "o": [
+        "2840 A",
+        "0.413 A",
+        "2.14 A",
+        "1.78 A"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 48,
+      "q": "In an X-Rays tube, the intensity of the emitted X-rays beam is increased by",
+      "o": [
+        "Increasing the target potential",
+        "Decreasing the filament current",
+        "Increasing the filament current",
+        "Decreasing the target potential"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 49,
+      "q": "The production of characteristic Kg X-rays, the electron transition is",
+      "o": [
+        "n=3ton=1",
+        "n=3 to n=2",
+        "n=4 to n=2",
+        "n=2 to n=1"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 50,
+      "q": "The wavelength of X-rays decreases, when",
+      "o": [
+        "Temperature of target is increased",
+        "Intensity of electron beam ins increased",
+        "K.E of electrons striking the target is increased D: K.E of electrons striking the target is decreased"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 51,
+      "q": "The target in an X-rays unit is given a",
+      "o": [
+        "Zero potential",
+        "Low negative",
+        "High positive potential",
+        "High negative potential"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 52,
+      "q": "What is the effect of electric and magnetic fields on X-rays?",
+      "o": [
+        "X-rays deflected",
+        "X-rays are not deflected",
+        "X-rays are sometimes deflected and sometimes not",
+        "Nothing can be said"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 53,
+      "q": "In the X-ray tube before striking the target we accelerate the electrons through a potential difference of V volt. For which of the following value of V, we will have X-rays of largest wavelength?",
+      "o": [
+        "10 kV",
+        "20 kV",
+        "30 kV",
+        "40kV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 54,
+      "q": "The shortest wavelength of X-rays emitted from an X-ray tube depends upon",
+      "o": [
+        "Current in the tube",
+        "Voltage applied to tube",
+        "Nature of gas in tube",
+        "Atomic number of target material"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 55,
+      "q": "X-rays are not used for radar purpose because",
+      "o": [
+        "They are not reflected by target",
+        "They are electromagnetic wave",
+        "They are completely absorbed by air",
+        "They sometimes damage the target"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 56,
+      "q": "The minimum wavelength of X-rays can further be reduced by.",
+      "o": [
+        "Reducing the pressure or cooling the target",
+        "Increasing the temperature of the filament",
+        "Using the target element of higher atomic number",
+        "Increasing the potential difference between the cathode and the target"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 57,
+      "q": "The characteristic X-rays spectrum is due to",
+      "o": [
+        "The illumination of the target metal by ultra-violet radiation",
+        "The bombardment of the target by protons",
+        "The bombardment of target by electrons",
+        "The absorption of y radiation by the target metal"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 58,
+      "q": "What determines the hardness of the X-rays (Penetrating Power) obtained from the Coolidge tube",
+      "o": [
+        "Current in the filament",
+        "Pressure of air in the tube",
+        "Nature of target",
+        "Potential difference between cathode and target"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 59,
+      "q": "When an electron strikes the target in a Coolidge tube, its entire K. E",
+      "o": [
+        "Is converted into photon",
+        "May be converted into photon",
+        "May be converted into heat",
+        "Both B and C"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 60,
+      "q": "The penetrating power of X-rays depends on their.",
+      "o": [
+        "Applied voltage",
+        "Filament current",
+        "Source",
+        "All of the above"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 61,
+      "q": "In an X-ray tube, electrons each of charge e are accelerated through V potential difference allowed to hit a metal target. The wavelength of the X-rays emitted is .",
+      "o": [
+        "hc/ev",
+        "h/Ve",
+        "eV/h",
+        "Impossible to predict"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 62,
+      "q": "Maximum frequency in the spectrum from X-ray tube is directly proportional to the",
+      "o": [
+        "Number of incident electrons i.e., filament current",
+        "The kinetic energy of the incident electron i.e., the potential difference through which they are accelerated",
+        "The soft target which can easily emit electrons",
+        "All of above are correct"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 63,
+      "q": "X-rays are diffracted by a crystal but not by a diffraction grating because.",
+      "o": [
+        "The ions in a crystal are well arranged",
+        "The lines in a diffraction grating cannot reflect X-rays.",
+        "The penetration power of X-rays is high in a diffraction grating",
+        "The wavelengths of X-rays are of the same order of magnitude as the separation between atoms in the crystal"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 64,
+      "q": "Which of the following shows the best relation between wavelength and intensity?",
+      "o": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "a": "C"
+    },
+    {
+      "num": 65,
+      "q": "Hydrogen atom does not emit X-rays because.",
+      "o": [
+        "Its energy levels are too close to each other",
+        "Its energy levels are too far apart",
+        "It is too small in size",
+        "It has a single electron"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 66,
+      "q": "Consider a photon of continuous X-rays coming from a Coolidge tube. Its energy comes from",
+      "o": [
+        "K.E of the striking electron",
+        "K.E of free electron of the target",
+        "K.E of the ions of target",
+        "An atomic transition in thetarget"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 67,
+      "q": "Which of the following is correct option?",
+      "o": [
+        "Eα>Eβ > E",
+        "Eβ >Eα> E",
+        "Ey>Eβ > Eα",
+        "Eα = Eβ = Ey"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 68,
+      "q": "The electromagnetic waves that have highest wavelength is",
+      "o": [
+        "X-rays",
+        "Ultraviolet rays",
+        "Infrared rays",
+        "Microwaves"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 69,
+      "q": "Which x-ray photon will have longest wavelength?",
+      "o": [
+        "Kα",
+        "Ky",
+        "Kβ",
+        "Mα"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 70,
+      "q": "Protons are accelerated from rest by a potential difference 4 kV and strike a metal target. If a proton produces one photon on impact of minimum wavelength Arand similarly an electron accelerated to 4 kV strikes the target and produces a minimum wavelength A2 then",
+      "o": [
+        "入1 < 入2",
+        "入1 > 入2",
+        "入1 = 入2",
+        "No such relation can be established"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 71,
+      "q": "Target material in X-ray tube should be of",
+      "o": [
+        "Lowatomicnumberand lowmeltingpoint",
+        "Low atomic number and high melting point",
+        "High atomic number and low melting point",
+        "High atomic number and high melting point"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 72,
+      "q": " Thepenetratingpowerof X-rays doesnotdepend on:",
+      "o": [
+        "Potentialdifference ofX-ray tube",
+        "Wavelength of X-rays",
+        "Energy of X-rays",
+        "Current infilament cS"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 73,
+      "q": " Which of the following graphs about characteristics X-rays is correct?",
+      "o": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "a": "B"
+    },
+    {
+      "num": 74,
+      "q": " For X-rays, which of the following is not correct:",
+      "o": [
+        "Cause ionization in airwhen they pass through it",
+        "Can be used to detect flaws in metal castings",
+        "Travel with the speed of light",
+        "Can be deflected by electric and magnetic field",
+        "Kα",
+        "Lα C. Kβ",
+        "Lβ"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 75,
+      "q": " The energy of a photon of characteristic x-ray comes from:",
+      "o": [
+        "KE of striking electrons",
+        "Electronic transition of targetatoms",
+        "KE of filamentelectrons",
+        "KE of ions of target atoms"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 76,
+      "q": " Minimum wavelength of x-rays is related to applied potential as shown by graph: Amin 入min",
+      "o": [
+        "",
+        " Amin",
+        "",
+        ""
+      ],
+      "a": "B"
+    },
+    {
+      "num": 77,
+      "q": " The X-ray cannot be diffracted by means of an ordinary grating due to:",
+      "o": [
+        "Short wavelength",
+        "High speed",
+        "Large wavelength",
+        "All of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 78,
+      "q": " X-rays are widely used as a diagnostic tool in medicine because of its:",
+      "o": [
+        "Particle property",
+        "Cost of x-ray unit is low",
+        "High penetrating power",
+        "It is not electromagnetic waves"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 79,
+      "q": " Soft x-rays have",
+      "o": [
+        "High energy",
+        "Low energy",
+        "High frequency",
+        "Refracted by heavy atom"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 80,
+      "q": " Bremsstrahlung effectis",
+      "o": [
+        "Diffraction of x-rays",
+        "Absorption of x-rays",
+        "Production of x-rays",
+        "Production of continuous x-rays CS"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 81,
+      "q": " Lα x-rays are produced by the transition of electrons from",
+      "o": [
+        "n = 2 to n = 1",
+        "n=3ton=2",
+        "n = 3 to n = 1",
+        "n = 4 to n = 2"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 82,
+      "q": " The maximum frequency of x-ray produced by electrons accelerated through V volt will be:",
+      "o": [
+        "hc/ev",
+        "eV",
+        "h/eV",
+        "eV/h"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 83,
+      "q": " An X-Ray tube is operated at 25 kv. The minimum wavelength produced is",
+      "o": [
+        "0.75 A",
+        "0.25 A",
+        "0.5 A",
+        "1A"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 84,
+      "q": " X-ray emission of hydrogen atom is",
+      "o": [
+        "Possible under high temperature conditions",
+        "Not possible under any conditions because there are no discrete energy levels",
+        "Not possible under any conditions because its energy levels are too close to each other",
+        "None of these"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 85,
+      "q": " The beam of x-ray emitted from a target metal is",
+      "o": [
+        "Monochromatic",
+        "Bothmonochromaticand coherent",
+        "Coherent",
+        "Neither monochromatic nor coherent"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 86,
+      "q": " X-rays are less energetic than",
+      "o": [
+        "Gamma rays",
+        "Microwaves",
+        "Radio waves",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 87,
+      "q": " The word \"CAT\" in the CAT-scanning stands out for",
+      "o": [
+        "Continuously applied to tumors",
+        "Computerized Axial Topography",
+        "Computerized Axial Tomography",
+        "Both B and C"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 88,
+      "q": " Two electronic transitions are occurred in the target atoms of x-ray tube, one from L shell to K shell and other from N shell to L shell which emitted x-ray photon has more energy?",
+      "o": [
+        "L shell to K shell",
+        "Same in both cases",
+        "N shell to L shell",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 89,
+      "q": " Lg x-rays are produced by transition from",
+      "o": [
+        "n = 4 to n = 1",
+        "n = 3 to n = 1",
+        "n = 4 to n = 2",
+        "n = 3 to n = 2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 90,
+      "q": " If potential difference applied becomes doubled then frequency of x-rays photons would become",
+      "o": [
+        "0.5 times",
+        "2 times",
+        "4times",
+        "1.41 times"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 91,
+      "q": " The ratio of the energy of an x-ray photon of wavelength 1 A to that of visible light of wavelength 5000 A is",
+      "o": [
+        "1:5000",
+        "1:25 ×106",
+        "5000:1",
+        "25 × 106:1"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 92,
+      "q": " The voltage applied across an x-rays tube is nearly",
+      "o": [
+        "10 V",
+        "10000 V",
+        "100 V",
+        "106V"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 93,
+      "q": " Molybdenum is used as a target element for production of x-rays because it is",
+      "o": [
+        "A heavy element and can easily absorb high velocity electrons",
+        "A heavy element with a high melting point",
+        "An element having high thermal conductivity D, Heavy and can easily deflect electrons cS Answer Keys 15 29 57 71 85 44 58 72 86 16 30 45 59 17 31 73 87 46 60 74 88 18 32 75 19 33 47 61 89 76 20 34 48 62 90 77 21 35 49 63 91 22 50 64 78 92 36 51 65 79 23 37 93 52 66 80 10 24 38 53 11 25 39 67 81 12 82 26 40 41 69 13 27 55 83 56 70 14 28 42 84"
+      ],
+      "a": "B"
+    }
+  ],
+  "nuclear-physics_1": [
+    {
+      "num": 1,
+      "q": "Neutron and proton are commonly known as",
+      "o": [
+        "Nucleons",
+        "Bosons",
+        "Mesons",
+        "Quarks"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 2,
+      "q": "Nuclei having the same mass number but different atomic number are .",
+      "o": [
+        "Isotopes",
+        "Isotones",
+        "Isobars",
+        "Isomers"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 3,
+      "q": "Which of the following statements is correct?",
+      "o": [
+        "Two isobars always have the same mass number",
+        "Two isotopes always have the same mass number",
+        "Two isotones always have the same mass number",
+        "Two isobars always have the same atomic number"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 4,
+      "q": "Which of the following are not electromagnetic waves?",
+      "o": [
+        "Light rays",
+        "Gammarays",
+        "X-rays",
+        "Beta rays"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 5,
+      "q": "The charge on α- particle is:",
+      "o": [
+        "+e",
+        "-2e",
+        "+2e",
+        "+4e"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 6,
+      "q": "Alpha particles consist of:",
+      "o": [
+        "Hydrogen nuclei",
+        "Boron nuclei",
+        "Helium nuclei",
+        "Chlorine nuclei"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 7,
+      "q": "β-particles have erratic path (irregular path) due to their:",
+      "o": [
+        "Repulsion",
+        "Frequent deflections",
+        "High speed",
+        "Noneofthese"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 8,
+      "q": "Which of the following particles is more massive?",
+      "o": [
+        "Electron",
+        "Alpha particle",
+        "Betaparticle",
+        "It depends on the speed"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 9,
+      "q": "The ratio of mass of electron to proton is:",
+      "o": [
+        "1836",
+        "1863",
+        "1834",
+        "444 1o.Which of the three basic forces gravitational, electrostatic and nuclear is/are able to provide an attraction between two neutrons?",
+        "Electrostaticandnuclear",
+        "Gravitational and nuclear",
+        "Electrostaticandgravitational",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 11,
+      "q": "α,β and y radiations come out ofa radioactive substance:",
+      "o": [
+        "spontaneously",
+        "when it is heated",
+        "when it isputinareactor",
+        "under pressure"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 12,
+      "q": "A nuclide of mass number A and atomic number Z emits a β-particle. The mass number andatomic number of the resulting nuclide are, respectively;",
+      "o": [
+        "A,Z",
+        "A, Z+ 1",
+        "A+1,Z",
+        "A- A,Z-2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 13,
+      "q": "The rest mass of a Gamma radiation is:",
+      "o": [
+        "9.1 x10-31",
+        "1.67 x 10-2 kg",
+        "Zero",
+        "Infinity"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 14,
+      "q": "Alpha particles are highly ionizing because of their:",
+      "o": [
+        "Greater mass",
+        "Greater density",
+        "Greater charge and lower speeds",
+        "Greater energy"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 15,
+      "q": "Out of the following, the one which can pass through 20 cm thickness of steel is:",
+      "o": [
+        "α-rays",
+        "- rays",
+        "β-rays",
+        "ultraviolet rays"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 16,
+      "q": "y - rays are deflected by:",
+      "o": [
+        "An electric field but not by a magnetic field",
+        "A magnetic field but not by an electric field",
+        "Both electric and magnetic field",
+        "Neither an electric nor a magnetic field"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 17,
+      "q": "Isotopes are those nuclei of an element that have:",
+      "o": [
+        "Same mass number but different atomic number",
+        "Different mass number as well as atomic number",
+        "Same mass number as well as atomic number",
+        "Same atomic number but different mass number"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 18,
+      "q": "Electronsare",
+      "o": [
+        "Hardons",
+        "Baryons",
+        "Leptons",
+        "Photons"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 19,
+      "q": "The charge on β particle is:",
+      "o": [
+        "te",
+        "+2e",
+        "-e",
+        "-2e"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 20,
+      "q": "y rays are similar to:",
+      "o": [
+        "Cathode rays",
+        "X-rays",
+        "Positiverays",
+        "αrays"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 21,
+      "q": "An electric field can deflect:",
+      "o": [
+        "gamma rays",
+        "X-rays",
+        "α particles",
+        "neutrons"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 22,
+      "q": "The rest mass energy of an electron is:",
+      "o": [
+        "511 keV",
+        "931keV",
+        "510MeV",
+        "931MeV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 23,
+      "q": "Electrons:",
+      "o": [
+        "Can existinsidethe nucleus",
+        "Cannot exist inside the nucleus",
+        "Can exist both inside and outsidethenucleus",
+        "None oftheabove"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 24,
+      "q": "Thediameterof an atom is approximately:",
+      "o": [
+        "10-12 m",
+        "10-10 m",
+        "10-11 m",
+        "10-15 m"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 25,
+      "q": "The diameter of a nucleus is approximately:",
+      "o": [
+        "10-12 m",
+        "10-11 m",
+        "10-10 m",
+        "10-15 m"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 26,
+      "q": "The lightest particle of matter which can physically exist is called:",
+      "o": [
+        "Photon",
+        "Electron",
+        "Neutron",
+        "Proton"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 27,
+      "q": "Which of the following is not emitted by radioactive elements?",
+      "o": [
+        "αrays",
+        "rays",
+        "βrays",
+        "Neutrons"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 28,
+      "q": "The nucleus of an atom consists of:",
+      "o": [
+        "Electrons and protons",
+        "Electronsand neutrons",
+        "Electrons, protons and neutrons",
+        "neutrons and protons"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 29,
+      "q": "The number of electrons in an atom of atomic number Z and mass number A is:",
+      "o": [
+        "Z",
+        "A-Z",
+        "A",
+        "(A-Z)/2"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 30,
+      "q": "In stable nuclei, the number of neutrons (N) is related to the number of protons (Z) is:",
+      "o": [
+        "N<Z",
+        "N>Z",
+        "N=Z",
+        "N≥Z"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 31,
+      "q": "The mass of neutron is nearly same as that of:",
+      "o": [
+        "a proton",
+        "an epsilon",
+        "ameson",
+        "an electron"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 32,
+      "q": "The reciprocal of decay constant (a) of a radioactive element is:",
+      "o": [
+        "Half-life",
+        "Total life",
+        "Mean life",
+        "Curie"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 33,
+      "q": "Which one of the following statements is true of α particle?",
+      "o": [
+        "They cause ionization of air",
+        "They are used to detectflaws in metal castings",
+        "They cannot be deflected by electric fields",
+        "They cannot be deflected by magnetic fields"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 34,
+      "q": "High speed beta rays are:",
+      "o": [
+        "Electron",
+        "Electronand Positron",
+        "Positron",
+        "Proton"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 35,
+      "q": "NumberofQuarksinhydrogenatom (Protium):",
+      "o": [
+        "1 c. 3",
+        "2",
+        "4"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 36,
+      "q": "The difference between U235 and U238 atom is that:",
+      "o": [
+        "U238 contains 3more protons",
+        "U238 contains 3 more protons and 3 more electrons",
+        "U238 contains 3 more neutrons and 3 more electrons",
+        "U238 contains 3 more neutrons"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 37,
+      "q": "Which one is not the unit of radioactivity (activity of radioactive decay)?",
+      "o": [
+        "Bq",
+        "Decay/Second",
+        "Ci",
+        "Tesla/m?"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 38,
+      "q": "Curie is the unit of:",
+      "o": [
+        "Radioactivity",
+        "Half-life",
+        "Temperature",
+        "Transition of magnetism"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 39,
+      "q": "The unit of radioactivity'curie'is equal to",
+      "o": [
+        "3.74x109disintegrationpersec",
+        "3.55 x 1010 disintegration per sec",
+        "3.70 x 1010 disintegration per sec",
+        "3.60 x 1010 disintegration per sec"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 40,
+      "q": "Transuranic elements have atomic number.",
+      "o": [
+        "Greaterthan 72",
+        "Greater than 92",
+        "Greaterthan82",
+        "Greater than 102"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 41,
+      "q": "Which one is stable element in the following?",
+      "o": [
+        "Lead",
+        "Radium",
+        "Plutonium",
+        "Protactinium"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 42,
+      "q": "Which of the following is a correct statement?",
+      "o": [
+        "Gamma rays are high energy neutrons",
+        "Beta rays are same as cathode rays",
+        "Alpha particles are singly ionized helium atoms",
+        "Protons and neutrons have exactly the same mass"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 43,
+      "q": "Which one of the following radiations possesses maximum velocity?",
+      "o": [
+        "α-rays",
+        "-rays",
+        "β-rays",
+        "All of above have same speed"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 44,
+      "q": "Radioactivity does not depend upon:",
+      "o": [
+        "Initial number of atoms",
+        "Nature of Material",
+        "Temperature",
+        "Time"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 45,
+      "q": "Which of the following nuclides has equal number of neutrons and protons?",
+      "o": [
+        "1H1",
+        "2He4",
+        "4B9",
+        "3Li7"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 46,
+      "q": "Charge on β-particle is",
+      "o": [
+        "ti",
+        "+2",
+        "-1",
+        "-2"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 47,
+      "q": "Charge on α-particles is.",
+      "o": [
+        "+1",
+        "-2",
+        "+2",
+        "-1"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 48,
+      "q": "Which of the following pairs is an isobar?",
+      "o": [
+        "IHandH",
+        "1C and 18C",
+        "HandH",
+        "gP and si"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 49,
+      "q": "what is the ratio of the nuclear densities of two nuclei having mass number in the ratio 1:4?",
+      "o": [
+        "1: 1",
+        "1: 4",
+        "1:2",
+        "1:3 5o.Theradiusforanatomis times the radius of the nucleus.",
+        "105",
+        "1015",
+        "1010",
+        "1020"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 51,
+      "q": "Thenuclearforce:",
+      "o": [
+        "obeys inverse squarelaw of distance",
+        "is a long-range force",
+        "is a short-range force",
+        "is equal in strength to the electromagnetic force"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 52,
+      "q": "What is the charge on alpha particles emitted during the phenomenon of radioactivity?",
+      "o": [
+        "+e c. -e",
+        "+2e",
+        "-2e"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 53,
+      "q": "Which type of decay would cause the number of neutrons in the nucleus to decrease by 1?",
+      "o": [
+        "Alpha decay",
+        "β-decay",
+        "β+ decay",
+        "Gammadecay"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 54,
+      "q": "$ particle have been identified as electron, their energy:",
+      "o": [
+        "Is less as compared to the ordinary electrons",
+        "is greater as compared to the ordinary electrons",
+        "is same as compared to the ordinary electrons",
+        "Is zero"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 55,
+      "q": "In which type of decay is the identity of the nucleus unchanged?",
+      "o": [
+        "Alpha decay",
+        "β-decay",
+        "β+decay",
+        "Electron capture E. Gamma decay"
+      ],
+      "a": "E"
+    },
+    {
+      "num": 56,
+      "q": "Which type of decay ejects the heaviest particle?",
+      "o": [
+        "Alpha decay",
+        "β-decay",
+        "β+ decay",
+        "Electron capture E. Gamma decay"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 57,
+      "q": "Which type of decay would cause the atomic number of the nucleus to increase?",
+      "o": [
+        "Alpha decay",
+        "β-decay",
+        "β+decay",
+        "Electron capture E.Gammadecay"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 58,
+      "q": "Nuclei which have same number of protons but different number of neutrons are known as",
+      "o": [
+        "Isotopes",
+        "Isobars",
+        "Isomers",
+        "None of these"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 59,
+      "q": "The nucleus 14cd, after two successive β-, decays will give:",
+      "o": [
+        "149In",
+        " ust",
+        "1415Pd",
+        " emitted are, respectively:",
+        "6, 0",
+        "3,3",
+        "6, 4",
+        "4,6"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 61,
+      "q": "Which two nuclei contain the samenumber of neutrons?",
+      "o": [
+        "15N AND 150",
+        "1C AND 1C",
+        "si AND P",
+        "Na AND Mg Answer Keys 10 14 15 17 18 19 11 12 13 20 22 23 24 26 27 28 29 21 25 30 33 36 32 34 35 37 39 40 44 45 41 42 43 47 48 50 54 51 55 56 52 53 57 58 59 60 61"
+      ],
+      "a": "B"
+    }
+  ],
+  "nuclear-physics_2": [
+    {
+      "num": 1,
+      "q": "The phenomenon of radioactivity is associated with",
+      "o": [
+        "Fission of nuclei",
+        "Emission of spectral lines",
+        "Disintegration of nuclei",
+        "Spontaneous disintegration of nucleolus of atoms",
+        "Beta Particles",
+        "Alpha Particles",
+        "Gamma Particles",
+        "X Rays",
+        "the same mass number but a greater atomic number",
+        "the same mass number but a smaller atomic number",
+        "a smaller mass number but the same atomic number",
+        "a greater mass number but the same atomic number E. None of the above"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 4,
+      "q": "The reaction 85At218 -> 83Bi214 is an example of what type of radioactive decay?",
+      "o": [
+        "alpha",
+        "electron capture",
+        "β- E. gamma",
+        "β+"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 5,
+      "q": "Emission of y - rays from radioactive element result into:",
+      "o": [
+        "Increase of charge number 1",
+        "Decrease of mass number by 1",
+        "No change in the charge number",
+        "Decrease charge number by 1"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 6,
+      "q": "When a helium atom loses an electron, it becomes:",
+      "o": [
+        "An alpha particle",
+        "Proton",
+        "A positive helium ion",
+        "A negative helium ion"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 7,
+      "q": "Which of the reaction equations shows the emission of alpha particles?",
+      "o": [
+        "zXA - Z+1YA + 2He",
+        "zXA → z-1YA-4 + 2He",
+        "zXA -→ z-2YA-4 + He",
+        "zXA -→ z-2YA-1 + He"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 8,
+      "q": "A radioactive element zxA emits an α particle and changes to:",
+      "o": [
+        "z+2Y",
+        " A-Y",
+        "z-Y",
+        ""
+      ],
+      "a": "D"
+    },
+    {
+      "num": 9,
+      "q": "An α-particle can produce fluorescence in",
+      "o": [
+        "ZnS",
+        "Sodium iodide",
+        "Barium platinocyanide",
+        "All ofabove"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 10,
+      "q": "U32° nucleus emits two α - particle and two β - particles and transform into a thorium nucleus. Which of the following is the mass number and atomic number of the thorium nucleus so produced?",
+      "o": [
+        "230,90",
+        "234, 90",
+        "230,88",
+        "234,88"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 11,
+      "q": "In which radioactive disintegration neutron dissociates into proton and electron?",
+      "o": [
+        "α-emission",
+        "-emission",
+        "β-emission",
+        "None of these"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 12,
+      "q": "Beta ray emitted by a radioactive substance is:",
+      "o": [
+        "Anelectron which was existing outside thenucleus",
+        "An electron emitted bythenucleus as aresult of thedecay of neutron inside the nucleus",
+        "An electron which was existing inside the nucleus",
+        "A pulse of electromagnetic wave"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 13,
+      "q": "When a radioactive nucleus emits a gamma radiation than the mass number of atom",
+      "o": [
+        "Remainsame",
+        "Decreased by a factor 1",
+        "Increased by a factor 2",
+        "Increased by a factor 1"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 14,
+      "q": "Nuclide 9ox225 decays to nuclide Y with the emission of two α-particles and one β- particle. What is the composition of Y?",
+      "o": [
+        "89Y221",
+        "87Y217",
+        "85Y217",
+        "86Y216"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 15,
+      "q": "A naturally occurring radioactive element decays two alpha particles. Which one of the following represents the status of daughter element with respect to mass number A and charge number 2?",
+      "o": [
+        "Z decreases by 4 and A decreases by 2",
+        "Z decreases by 4 and A decreases by 8",
+        "Z decreases by 2 and A decreases by 4",
+        "Z decreases by 8 and A decreases by 4"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 16,
+      "q": "α, β and y-rays from a radioactive source are passed through 0.5 mm thick aluminum sheet. The transmitted radiations consist of:",
+      "o": [
+        "α,βand y-rays",
+        "-rays only",
+        "β and y-rays",
+        "α-rays only"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 17,
+      "q": "Radioactivity is a (1I) Chemical property ()spontaneousactivity (lll) Self disintegration property Which of the above statement is/are correct?",
+      "o": [
+        "I&II",
+        "III&I",
+        "II & III",
+        "I, II & III"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 18,
+      "q": "According to the equation x -→ Y + 3α particles, what are the atomic and mass numbers of'y'?",
+      "o": [
+        "Z- 6,A-12",
+        "Z-2,A-4",
+        "Z+ 1,A",
+        "Z + 3,A"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 19,
+      "q": "A certain radioactive nuclide of mass number 'x' decay by β - emission and α - emission to a second nuclide of mass number 't', which of the following correctly relates 'x' and 't'?",
+      "o": [
+        "x=t-4",
+        "x=t+4",
+        "X+3=t",
+        "x-1=t"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 20,
+      "q": "In a given reaction XA → Y+1 → BA-4 → BA-4 Radioactive radiations are emitted in the sequence.",
+      "o": [
+        ",β,α",
+        "Y,α,β",
+        "α,Y,β",
+        "β,α,"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 21,
+      "q": "In the nuclear decay z-AY Theparticleemitted in the sequence are",
+      "o": [
+        ",β,α",
+        "α,β,",
+        "β,α,Y",
+        "β,,α"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 22,
+      "q": "Which of the following is in the increasing order for penetrating power?",
+      "o": [
+        ",β,α",
+        "C. β,α,Y",
+        "D. α,β,Y",
+        " Y,α,β"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 23,
+      "q": "β particle ionizes an atom:",
+      "o": [
+        "Due to electrostatic force of attraction",
+        "Due to electrostatic force of repulsion",
+        "Due to direct collision",
+        "Due to gravitational force"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 24,
+      "q": "β particle has penetration power:",
+      "o": [
+        "100 times more than that of an α particle",
+        "100 times less than that of an α particle",
+        "1000 times less than that of an α particle",
+        "10 times more than that of an α particle"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 25,
+      "q": "The penetrating power of β-particles is",
+      "o": [
+        "Less than α-particles",
+        "Equal to α particles",
+        "Greater than α-particles",
+        "None of these"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 26,
+      "q": "Gamma-rays are",
+      "o": [
+        "Electromagnetic waves",
+        "Having high penetrating power",
+        "High energy photons",
+        "All of the above"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 27,
+      "q": "The ionization produces by beta particles are compared to alpha particle is:",
+      "o": [
+        "Very large",
+        "Small",
+        "Large",
+        "None"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 28,
+      "q": "When the alpha particle passes through a gas, it produces:",
+      "o": [
+        "Photoelectric effect",
+        "X-rays",
+        "lonization",
+        "None"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 29,
+      "q": "Gamma rays lose energy as they penetrate materials by the process of:",
+      "o": [
+        "Compton effect",
+        "Pair-production",
+        "Photoelectric effect",
+        "All"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 30,
+      "q": "α-radiations are used for the treatment of skin of patient due to:",
+      "o": [
+        "Highly ionizing power",
+        "Positively charged particles",
+        "Low penetration power",
+        "Helium nuclei"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 31,
+      "q": "Among the three types of radioactive radiation, which have strongest penetration power?",
+      "o": [
+        "Alpha",
+        "Gamma",
+        "Beta",
+        "α,βandhave samepenetration"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 32,
+      "q": "A radioactive nuclide decays by emitting an α - Particle and a y -ray photon, the change in the nucleon number will be:",
+      "o": [
+        "-4",
+        "-2",
+        "-2",
+        "-3"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 33,
+      "q": "lonizing capability of gamma rays is:",
+      "o": [
+        "Equal to alphaand betaparticle",
+        "Less than both alpha and beta particle",
+        "Less than alpha but greater than beta particles",
+        "Less than beta but greater than alpha particles"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 34,
+      "q": "Two radioactive samples, S1 and Sz have half live 3 hours and 7 hours respectively. If they have the same activity at certain instant t, what is the ratio of the number of atoms of Si to S2 at instant t?",
+      "o": [
+        "9:49",
+        "3:7",
+        "49:9",
+        "7:3 cS"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 35,
+      "q": "A nucleus nXm emits one α and one β-particles. The resulting nucleus is",
+      "o": [
+        "n-4Zm-4",
+        "nXm-4",
+        "n-2Ym-4",
+        "n-1Zm-4 four β - particles are emitted, what is the atomic number 'Z' and mass number 'A' of the stable isotopes:",
+        "Z = 70,A= 220",
+        "Z= 78, A = 212",
+        "Z =82,A= 212",
+        "Z= 82, A= 208"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 37,
+      "q": "In alpha decay, the ratio of decrease in proton number to the decrease in neutron numberis:",
+      "o": [
+        "2: 1",
+        "1:2",
+        "1:1",
+        "4:1"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 38,
+      "q": "Thorium is transformed after the emission of β - particles into:",
+      "o": [
+        "Bismuth",
+        "Protactinium",
+        "Polonium",
+        "Palladium"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 39,
+      "q": "A nucleus with Z = 92 emits the following in a sequence: α,β-,β-,α,α,α,α,α,β-,β-,α,β+,β+,α The Z of the resulting nucleus is",
+      "o": [
+        "74",
+        "76",
+        "78",
+        "82"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 40,
+      "q": "In the given nuclear reaction, A, B, C, D, E represents 92U238- → BThA- + Pac- → 92U234",
+      "o": [
+        "A = 234, B=90, C=234, D=93, E=α",
+        "A = 238, B=93, C=234, D=91, E=β",
+        "A = 234, B=90, C=238, D=94, E=α",
+        "A= 234, B=90, C=234, D=91, E=β"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 41,
+      "q": "The correct order of ionizing capacity of a, β and y-rays is",
+      "o": [
+        "α>>β",
+        "α>β>",
+        "α<β<",
+        "α>β>"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 42,
+      "q": "A radioactive nucleus 92X235 decays to 91Y231. Which of the following particles are emitted?",
+      "o": [
+        "Two deuterons and one positron",
+        "One alpha and one electron",
+        "One alpha and one proton",
+        "One proton and four neutrons"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 43,
+      "q": "Innuclearreactions,wehavetheconservationof",
+      "o": [
+        "Mass only",
+        "Momentum only",
+        "Energy only",
+        "Mass, energy and momentum"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 44,
+      "q": "A neutron during β decay changes to",
+      "o": [
+        "oneP,onev,onee-",
+        "one P,onee-,onev",
+        "oneet,onee-onev",
+        "All of the above"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 45,
+      "q": "A nucleus of atomic mass A and atomic number Z emits 'β' particles. The atomic mass and atomic number of the resulting nucleus are",
+      "o": [
+        "A,Z+1",
+        "A-4,Z-2",
+        "A+1,Z",
+        "A,Z",
+        "225Ra88",
+        "225Rn86",
+        "234Pa88",
+        "229Th90 deviation of α? Eloctrlc Fleld",
+        "α is a lighter particle",
+        "α is a heavier particle",
+        "α is a very fast-moving particle",
+        "None of these eadBox"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 48,
+      "q": "Emission of radiation from radioactive substance is:",
+      "o": [
+        "Dependent on both temperature and pressure",
+        "Independent of both temperature and pressure",
+        "Independent of temperature but dependent on pressure",
+        "Independent of pressure but dependent on temperature"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 49,
+      "q": "A uranium isotope 232U undergoes one α - decay and one -iβ decay. What is the atomic number of the final product?",
+      "o": [
+        "90",
+        "91",
+        "89",
+        "88"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 50,
+      "q": "In the nuclear reaction, 7N14 + 2He4 → :017 + ,themissingparticleis:",
+      "o": [
+        "Proton",
+        "Electron",
+        "α- Particle",
+        "Positron E. Neutron"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 51,
+      "q": "3gsr decays to 3gy by",
+      "o": [
+        "Emission of α-particles",
+        "Emission of β-particles",
+        "Emission of 1 α and 2 β-particles",
+        "Absorption ofelectrons"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 52,
+      "q": "In the following nuclear reaction, how many α and β particles are emitted? 20z4z8  58zx26",
+      "o": [
+        "3 α-particles and 2 β-particles",
+        "7 α-particles and 4 β-particles",
+        "6 α-particles and 2 β-particles",
+        "4 α-particles and 2 β-particles"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 53,
+      "q": "The nuclei of which one of the following pairs of nuclei are isotones?",
+      "o": [
+        "34Se74, 31Ga71",
+        "42Mo92, 40Zr92",
+        "20Ca40, 16S32",
+        "38Sr84, 38Sr86",
+        "6 α, 3β",
+        "4 α, 3β",
+        "3 α, 4 β",
+        "3 α,6β"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 55,
+      "q": "Which of the following cannot be emitted by radioactive substance during their decay?",
+      "o": [
+        "Electrons",
+        "Neutrinos",
+        "Protons",
+        "Helium nuclei"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 56,
+      "q": "Specify the parent, daughter nuclei and emitted particle in given reaction: 146=n 144=n 2=n 92=P 90=P 2=P Parent Daughter Emitted Nucleus Nucleus Particle",
+      "o": [
+        " Thorium Uranium Neutron",
+        " Uranium Thorium Neutron Thorium Uranium Alpha",
+        "Uranium Thorium Alpha"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 57,
+      "q": "The decay of a nucleus is accompanied by the emission of two β - particles and α - radiation. What effect (if any) does this decay have on the proton number and the nucleon number of the nucleus. Proton Nucleon Number Number",
+      "o": [
+        "Increases Decreases",
+        "Decreases Increases",
+        "Unchanged Decreases",
+        "Decreases Unchanged"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 58,
+      "q": "Radon - 220 is radioactive and decays to Polonium 216 with the emission of an α - How many neutrons are in the radon and polonium nuclei? Rn Po",
+      "o": [
+        "86 84",
+        "134 132",
+        "220 212",
+        "220 216"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 59,
+      "q": "A beta particle is a fast-moving electron. During a β - decay how the atomic number and mass number ofa nucleus change? Atomic Mass Number Number",
+      "o": [
+        " Remainsthesame Increases by one Increases by one",
+        " Remainsthesame",
+        " Increases by one Decreases by two Decreases bytwo",
+        " Decreases byfour cS daughternucleus? Mass number Atomic number 224",
+        " 86",
+        " 220 80",
+        " 222 86",
+        " 226 87 nucleus of radon. How many α and β particles are emitted? α- Particle β - Particles",
+        "1",
+        "2 c. 1",
+        "2"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 62,
+      "q": "Emission of alpha decay from a radioactive substance cause:",
+      "o": [
+        "Decrease in 'z' by 4 and decrease in 'A' by 2",
+        "Decrease in'Z' by 1 and 'A'remains same",
+        "Decrease 'A' by 1 and'Z'remains same",
+        "Decrease in'A'by 4 and decrease in'Z'by 2"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 63,
+      "q": "Which of the following effect is observed due to emission of β during the phenomenon of radioactivity?",
+      "o": [
+        "A increases by 1 and Z remains same",
+        "Zincreases by 1andAremains same",
+        "Z decreases by 1 and A remains same",
+        "A decrease by 1 and Z remains same"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 64,
+      "q": "A radioactive isotope W decay to X which decay to Y and Y decays to Z as represented by the figure below. What is the change in the atomic number from W to z?",
+      "o": [
+        "Increases by 3",
+        "Decreases by 3",
+        "Increases by 5",
+        "Decreases by 5 Answer Keys 10 11 12 14 15 16 13 17 19 20 21 22 23 24 25 26 28 29 30 35 36 31 32 33 34 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 54 53 55 56 57 58 59 60 61 62 63 64"
+      ],
+      "a": "B"
+    }
+  ],
+  "nuclear-physics_3": [
+    {
+      "num": 2,
+      "q": "Half-life of radioactive element is:",
+      "o": [
+        "Inversely proportional to square of decay constant",
+        "Directly proportional to decay constant",
+        "Directly proportional to square of decay constant",
+        "Inversely proportional to decay constant"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 3,
+      "q": "The decay constant is absolutely independent of:",
+      "o": [
+        "Mass number, charge number of radioactive substances",
+        "Density of nucleons in parent of radioactive substance",
+        "Temperature and pressure",
+        "Volume and charge of radioactive element"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 4,
+      "q": "What is the half-time of a radioactive sample (in minutes), ifit means life is 200 s?",
+      "o": [
+        "0.69 min",
+        "2.57 min",
+        "2 min",
+        "2.31 min"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 5,
+      "q": "In a sample of radioactive material, what fraction of the initial number of active nuclei will remain undisintegrated after half of a half-life of the sample?",
+      "o": [
+        " c. 1",
+        "",
+        "V2-1"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 6,
+      "q": "The radioactivity of a certain radioactive element drops to 1/64 of its initial value in 30 seconds.Its half-life is",
+      "o": [
+        "4 seconds",
+        "5 seconds",
+        "3 seconds",
+        "2 seconds"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 7,
+      "q": "The decay constant of radium is 4.28 x 10-4 per year. Its half-life will be",
+      "o": [
+        "1240years",
+        "1620years",
+        "2000years",
+        "63 years"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 8,
+      "q": "Let T be the mean life of a radioactive sample. 75% of the active nuclei present in the sample initially will decay in time.",
+      "o": [
+        "2T",
+        "(In 2) T",
+        "4T",
+        "2 (In 2) T"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 9,
+      "q": "The half-life of radium is 1600 years. The fraction of a sample of radium that would remain undecayed after 6400 years is:",
+      "o": [
+        "V2 c. 1/8",
+        "14",
+        "1/16"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 10,
+      "q": "The percentage of the original quantity of a radioactive material left after five half-lives is approximately:",
+      "o": [
+        "5%",
+        "1%",
+        "3%",
+        "20%"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 11,
+      "q": "Lead-199 has a half-life of 1.5 hours. If a researcher begins with 2 grams of lead-199, how much will remainafter 6 hours?",
+      "o": [
+        "0.125 grams",
+        "0.5 grams",
+        "0.25 grams",
+        "0.625 grams"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 12,
+      "q": "Tungsten-176 has a half-life of 2.5 hours. After how many hours will the disintegration rate of a tungsten-176 sample drop to  its initial value? Pls note: In(0.1) = -2.302",
+      "o": [
+        "5",
+        "12.5",
+        "8.3",
+        "25"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 13,
+      "q": "If the decay constant of an element is smaller then:",
+      "o": [
+        "More of its atoms will decay in a particular interval",
+        "Its infinite atoms will decay in a particular interval",
+        "Less of its atoms will decay in a particular interval",
+        "Both A & C are possible depending upon the half-life of element"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 14,
+      "q": "A naturally occurring disintegration involving the emission of high energy photons is called",
+      "o": [
+        "alpha decay",
+        "gamma decay",
+        "beta decay",
+        "sigma decay"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 15,
+      "q": "Half-life (T) and the disintegration constant (a) of a radioactive substance are related as:",
+      "o": [
+        "T = 1 T = 0.693",
+        "",
+        "^T = 0.693",
+        " =0.693"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 16,
+      "q": "There are initially 400 atoms in a radioactive sample. What would be the number of atoms after 3 half-lives?",
+      "o": [
+        "100",
+        "50",
+        "200",
+        "400"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 17,
+      "q": "The activity of a radioactive sample is 1.6 curie and its half-life is 2.5 days. Its activity after 10 days will be:",
+      "o": [
+        "0.8 curie",
+        "0.4 curie",
+        "0.1 curie",
+        "0.16 curie"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 18,
+      "q": "Relation for half-life ofany radioactive element is:",
+      "o": [
+        "T1/2 = 入 ln 2",
+        " n2",
+        "入= T1/2 ln 2",
+        " In2"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 19,
+      "q": "What is the ratio of undecayed and decayed nuclei of a radioactive element after 3 half- lives have elapsed?",
+      "o": [
+        "1/7",
+        "7",
+        "7/8",
+        "8/7 2o.The half-life ofa radioactive material depends upon",
+        "Temperature",
+        "Nature of material",
+        "Magnetic force",
+        "Pressure"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 21,
+      "q": "The percentage of radioactive nucleus that remains un-decayed after 4 half-lives nearly:",
+      "o": [
+        "6.25%",
+        "10%",
+        "5%",
+        "20% cS years respectively. The ratio of their activities after six years will be:",
+        "1: 4",
+        "1:8",
+        "4: 1",
+        "8: 1"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 23,
+      "q": "The ratio of the rate of decay of a parent atom to the number of radioactive nuclei present at that time is equal to:",
+      "o": [
+        "Half-life",
+        "Decay Constant",
+        "Mean life",
+        "Activity then which of the following will be the number of atoms left over after ten days?",
+        "5000",
+        "20000",
+        "12500",
+        "25000"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 25,
+      "q": "The sample of radioactive element decayed after 5 half-lives:",
+      "o": [
+        " No",
+        " 32 32 No_ No",
+        "",
+        " No_ No 31 32 32 31"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 26,
+      "q": "The sample of radioactive element left after 5 half-lives: 31 No",
+      "o": [
+        "",
+        " 32 32 No_ No",
+        "",
+        " N_ No 31 32 32 31"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 27,
+      "q": "The decay constant of a radioactive element is 0.01 per second. Its half-life period is:",
+      "o": [
+        "0.693 sec",
+        "69.3 sec",
+        "6.93 sec",
+        "693 sec"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 28,
+      "q": "Three fourths of the radioactive nuclei present in a radioactive sample decay in 3/4 s. The half-lifeofthe sampleis:",
+      "o": [
+        "3/4 s c. 1s",
+        "3/8s",
+        "2 s"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 29,
+      "q": "A sample contains 16 gm of a radioactive material, the half-life of which is two days. After 32 days, the amount of radioactive material left in the sample is",
+      "o": [
+        "14gm",
+        "12 gm",
+        "Less than 1 mg",
+        "1gm"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 30,
+      "q": "The activity of a radioactive sample is 3.2 curie and its half-life is 2.5 days. Its activity after 10 days will be:",
+      "o": [
+        "0.4 curie",
+        "0.2 curie",
+        "0.8 curie",
+        "0.32 curie"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 31,
+      "q": "A radioactive decay rate of radioactive elements is found to be 103 disintegrations per sec at a certain time. If the half-life of the element is 1 second, the decay rate after one second is. and after 3 second is",
+      "o": [
+        "500, 125",
+        "125,500",
+        "103, 103",
+        "100,10"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 32,
+      "q": "The ratio N/No is defined as the:",
+      "o": [
+        "Activity constant",
+        "Ratio of production",
+        "Relative activity",
+        "Disintegrationconstant"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 33,
+      "q": "A certain radioactive mass decays from 64 g to 2 g in 20 days. What is its half-life?",
+      "o": [
+        "5 days",
+        "4 days",
+        "10 days",
+        "6 days cS"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 34,
+      "q": "The half-life of radium is 1600 yrs. After 6400 yrs. the sample of the remaining radium would be its:",
+      "o": [
+        "1/8",
+        "1/16",
+        "1/4",
+        "1/18"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 35,
+      "q": "What will happen in a time of 7 hours, if a radioactive substance has an average life of 7 hours?",
+      "o": [
+        "Half the active nuclei decay",
+        "Less than half of the active nuclei decay",
+        "More than half of the active nuclei decay",
+        "All active nuclei decay"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 36,
+      "q": "Decay constant 'x' is given a: .4N/N",
+      "o": [
+        "",
+        " AN At",
+        "",
+        " AN/N At"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 37,
+      "q": "The radioactive decay obeys the law:",
+      "o": [
+        "No= N(1 + eat)",
+        " N= Noe-^t",
+        "N = Noe^t",
+        "N= Neat"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 38,
+      "q": "4.5 × 109 years is the half-life of:(NUMS 2020)",
+      "o": [
+        "U238 c. U236",
+        "U235",
+        "U14"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 39,
+      "q": "In the half-life of an element, the equation for the number of decaying atoms is given by:",
+      "o": [
+        "AN = -NAt",
+        "AN=^NAt",
+        "AN α-NAt",
+        "AN = -NAt 4o.The rate of decay (disintegration per unit time) of a radioactive element",
+        "is constant",
+        "Decreases exponentially with time",
+        "Decreases linearly with time",
+        "Varies'inversely as time"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 41,
+      "q": "The quantity of uranium is 400 g. After 3rd half-life, how much uranium will be left?",
+      "o": [
+        "50g",
+        "25g",
+        "100 g",
+        "200 g"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 42,
+      "q": "The half-life of radium is about 1600 years. If 100 g radium existing now, 25 g will remain undecayed after:",
+      "o": [
+        "4800 years",
+        "6400 years",
+        "2400years",
+        "3200 years"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 43,
+      "q": "Calculate the half-life of an element which has a decay constant of 4.3 × 103 s-1?",
+      "o": [
+        "2.9 × 10-4s",
+        "1.6 × 10-4 s",
+        "3.9×103s",
+        "2.9 × 103 s"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 44,
+      "q": "The relation 2, T1/2 = 0.693, which quantity represented by >.",
+      "o": [
+        "Half-life",
+        "Wavelength",
+        "Activity",
+        "Decay Constant"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 45,
+      "q": "Calculate the activity (decaying atoms per unit time) of radioactive strontium-90 having",
+      "o": [],
+      "a": "B"
+    },
+    {
+      "num": 6,
+      "q": "7 × 1021 atoms at t = 0. Decay constant of strontium-90 is 8.3 × 10-10 s-1?",
+      "o": [
+        "8.01 × 1010 Bq",
+        "5.6× 1011 s-1",
+        "5.6 × 1012 Bq",
+        "12 × 1010 Bq cS"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 46,
+      "q": "The half-life of strontium (Sr) is 8.70 hours. Its decay constant is:",
+      "o": [
+        "0.000022 s",
+        "0.000022 s",
+        "45000/s",
+        "0.000032/s"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 47,
+      "q": "The half-life of lodine - 31 is:",
+      "o": [
+        "10 days",
+        "45 days",
+        "8days",
+        "60 days"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 48,
+      "q": "The half-life of Carbon is 5730 years. How much carbon will be left after 22920 years?",
+      "o": [
+        "1/32th",
+        "1/64th",
+        "1/16th",
+        "1/4th"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 49,
+      "q": "A radioactive element emits 200 particles per second. After three hours 25 particles per second are emitted. The half-life period of element will be:",
+      "o": [
+        "50minutes",
+        "60 minutes",
+        "70 minutes",
+        "80 minutes"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 50,
+      "q": "A 32 g radioactive element decays and remains 2 g after 60 days. What is the half-life of radioactiveelement?",
+      "o": [
+        "2 days",
+        "10 days",
+        "6 days",
+        "15 days"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 51,
+      "q": "The half-life of a radioactive sample predicts about:",
+      "o": [
+        "Wholelifeofsample",
+        "Disintegration time of half number of atoms",
+        "Decay only",
+        "Totaltimeforstableatoms"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 52,
+      "q": "A radioactive substance is at t = 0, the number of atoms is 8 x 104. Its half-life period is 3 years. The number ofatoms 1 x 104 will remain after interval",
+      "o": [
+        "years",
+        "9years",
+        "years",
+        "6 years"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 53,
+      "q": "What fraction of a radioactive material will get disintegrated in a period of two half-lives",
+      "o": [
+        "Whole",
+        "One-fourth",
+        "Half",
+        "Three-fourth"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 54,
+      "q": "What percentage of original radioactive atoms is left after five half-lives?",
+      "o": [
+        "31.3%",
+        "31%",
+        "1%",
+        "3.125%"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 55,
+      "q": "The half-life of a certain element in 3.5 days at S.T.P. If the temperature is doubled and pressure is reduced to half then half-life of the same element will be",
+      "o": [
+        "1.75 days",
+        "3.5 days",
+        "7 days",
+        "14 days"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 56,
+      "q": "The radioactivity of a certain radioactive element drops to 1/32 of its initial value in 30 second. Its half-life is",
+      "o": [
+        "seconds",
+        "5 seconds",
+        "4seconds",
+        "6 seconds"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 57,
+      "q": "Tungsten-176 has a half-life of 2.5 hours. After how many hours will the disintegration",
+      "o": [
+        "5 c. 10",
+        "8.3",
+        "13 cs"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 58,
+      "q": "Half-life of a radioactive substance is T. The time taken for all the nuclei to disintegrate will be",
+      "o": [
+        "2T",
+        "4T",
+        "Uncertain",
+        "T2"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 59,
+      "q": "Radioactive materials can be identified or classified by measuring their",
+      "o": [
+        "Hardness",
+        "Half-life",
+        "Mass",
+        "Total life"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 60,
+      "q": "Half-life of radium is 1590 years. In how many years shall the earth loss allits radium due to radioactive decay?",
+      "o": [
+        "1590 x 106 years",
+        "1590 x 1024 years",
+        "1590 x 1012 years",
+        "Never"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 61,
+      "q": "Which of the following is not a mode of radioactive decay?",
+      "o": [
+        "Alpha decay",
+        "Fusion",
+        "Electron capture",
+        "Positronemission"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 62,
+      "q": "The half-life of radon is",
+      "o": [
+        "4 days",
+        "4years",
+        "4 months",
+        "4 weeks"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 63,
+      "q": "Half-life of Iodine 131 is 8 days. If 20 mg is present initially, how much Iodine is left behind after 2 half-lives?",
+      "o": [
+        "10 mg",
+        "2.5 mg",
+        "5 mg",
+        "1.25 mg"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 64,
+      "q": "The count rate of 10g of radioactive material was measured at different times and this has been shown in the figure. The half-life of material and the total counts (approximately) in the first half-life period, respectively are 100- Count Rate/Min-- 50 25",
+      "o": [],
+      "a": "D"
+    },
+    {
+      "num": 12,
+      "q": "5",
+      "o": [],
+      "a": "B"
+    },
+    {
+      "num": 0,
+      "q": "0 69 --T (hours)",
+      "o": [
+        "3h,235",
+        "3h, 50",
+        "4h, 9000",
+        "3h, 14000"
+      ],
+      "a": ""
+    },
+    {
+      "num": 65,
+      "q": "The half-life of a radioactive element which has only  of its original mass left after a lapse of 60 days is:",
+      "o": [
+        "12 days",
+        "60 days",
+        "32 days",
+        "64 days"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 66,
+      "q": "The half-life of the isotope 2iNa is 15 hours. How much times does it takes for 2 th of a sample of this isotope to decay?",
+      "o": [
+        "75 h c. 55 h",
+        "65 h",
+        "45 h cS"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 67,
+      "q": "Ahalf-life ofsodium24is which is used to estimate the volume of blood ina patient.",
+      "o": [
+        "6hours",
+        "15 hours",
+        "8hours",
+        "15 days"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 68,
+      "q": "The half-life period of a radioactive substance is 5 min. The amount of substance decayed in20minwill be",
+      "o": [
+        "75%",
+        "93.75%",
+        "25%",
+        "6.25 %"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 69,
+      "q": "When animal dies each gram of carbon in its body emits about 16β particle each minute. Each gram of carbon from same animal remains is found to emit 4β particles per minute. How old is the animal (Half-life of radioactive carbon is 60o0 years)?",
+      "o": [
+        "3000 years",
+        "12000years",
+        "6000 years",
+        "18000years Answer Keys 10 12 14 15 11 13 16 19 18 20 21 22 23 25 26 27 24 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 45 49 47 44 46 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69"
+      ],
+      "a": "C"
+    }
+  ],
+  "nuclear-physics_4": [
+    {
+      "num": 1,
+      "q": "The sum of masses of constituent protons and neutrons is:",
+      "o": [
+        "Less than the mass of nucleus",
+        "Equal to the mass of nucleus",
+        "Greater than the mass of nucleus",
+        "None of these"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 2,
+      "q": "Mass defect per nucleon is.",
+      "o": [
+        "Binding energy of nucleus",
+        "Packing fraction",
+        "Average energy of nucleus",
+        "All of above are one and same thing"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 3,
+      "q": "The energy equivalent to the mass reduced in the formation of a nucleus is called:",
+      "o": [
+        "Nuclear energy",
+        "Fusion energy",
+        "Potential energy",
+        "Binding energy"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 4,
+      "q": "Mass defect ofan atom refers to:",
+      "o": [
+        "Inaccurate measurement of mass of nucleons",
+        "Mass annihilated to produce energy to bind the nucleus",
+        "Packing fraction",
+        "Difference in the number of neutrons and protons in the nucleus"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 5,
+      "q": "The amount of energy required to break the nucleus is called:",
+      "o": [
+        "Nuclear",
+        "Potential energy",
+        "Kinetic energy",
+        "Binding energy"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 6,
+      "q": "Mass defect is given by Am which is equal to:",
+      "o": [
+        "Zmp - (A -Z)mn -mnucleus",
+        "Zmp + (A -Z)mn - mnucleus",
+        "Zmp + (A + Z)mn - mnucleus",
+        "Zmp + (A -Z)mn + mnucleus"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 7,
+      "q": "The mass of a neutron is unified mass scale is:",
+      "o": [
+        "0.00090 u",
+        "1.00898 u",
+        "1.00040 u",
+        "1.007275u"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 8,
+      "q": "The binding energy per nucleon is maximum for",
+      "o": [
+        "26Fe56",
+        "45Ba141",
+        "92U235",
+        "2He4"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 9,
+      "q": "The average binding energy of a nucleon inside an atomic nucleus is about:",
+      "o": [
+        "8eV",
+        "8J",
+        "8MeV",
+        "8ergs"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 10,
+      "q": "y-rays can cause photoelectric effect emission when their energy is:",
+      "o": [
+        "less than 0.1 MeV",
+        "Equal to 0.1 MeV",
+        "greater than 0.1 MeV",
+        "less than 0.1 eV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 11,
+      "q": "If M is the mass of nucleus and A is its Mass Number, then (M - A)/A is called its:",
+      "o": [
+        "binding energy",
+        "mass defect",
+        "Fermienergy",
+        "packing fraction"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 12,
+      "q": "For an exothermic reaction the Q value (Energy of the system) is:",
+      "o": [
+        "Positive",
+        "Infinite",
+        "Negative",
+        "Zero"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 13,
+      "q": "If the total binding energies of 2H, He, 29Fe and 235U nuclei are 2.22, 28.3, 492 and 1786 MeV respectively, identify the most stable nucleus out of the following:",
+      "o": [
+        "Fe",
+        "235U",
+        "2H",
+        "2He"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 14,
+      "q": "Binding energy of a nucleus is:",
+      "o": [
+        "The amount of energy required to split a nucleus into its constituent nucleons:",
+        "The energy released when nucleons of a given nucleus are fused together",
+        "According to Einstein's special theory of relativity it is the energy which corresponding to mass defect of the nucleus",
+        "All of these",
+        "",
+        " A = 56 A= 124",
+        " BN",
+        " A= 96 A = 96"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 16,
+      "q": "Anatomicnucleus hasmass:",
+      "o": [
+        "Less than the total mass of their constituent protons and neutrons",
+        "Equal to the total mass of their constituent protons and neutrons",
+        "Morethan the total mass oftheir constituentprotons and neutrons",
+        "Sometimes more and sometimes less than the total mass of their constituent protons and neutrons"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 17,
+      "q": "1 amu is equal to:",
+      "o": [
+        "1.66x10-24 kg",
+        "1.66x10-34 kg",
+        "1.66×10-19 kg",
+        "1.66x10-27 kg"
+      ],
+      "a": "D"
+    },
+    {
+      "num": 18,
+      "q": "One jouleofenergyabsorbedperkilogramof bodyis:",
+      "o": [
+        "Rem",
+        "Grey",
+        "Roentgens",
+        "Becquerel"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 19,
+      "q": "When the mass equal to 1 amu is converted completely into energy, then produced energy is:",
+      "o": [
+        "1.5×10-18J",
+        "1.5×10-14J",
+        "1.5×10-10J",
+        "1.5×10-12J"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 20,
+      "q": "0ne amu is equal to:",
+      "o": [
+        "931.0 MeV",
+        "93.1 MeV",
+        "9.31 MeV",
+        "0.931 MeV"
+      ],
+      "a": "A"
+    },
+    {
+      "num": 21,
+      "q": "0ne atomic mass unitis equal to:",
+      "o": [
+        "mass of one atom of hydrogen",
+        "mass of one atom of 6C12",
+        "1/12th of the mass of one atom of 6C12",
+        "10-27 Kg"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 22,
+      "q": "One microgram of matter converted into energy will give",
+      "o": [
+        "90J",
+        "9x 107J",
+        "9x103J",
+        "9 x 105J"
+      ],
+      "a": "C"
+    },
+    {
+      "num": 23,
+      "q": "1Gy is equal to:",
+      "o": [
+        "1 Jkg",
+        "1J-1kg",
+        "1Jkg1",
+        "J-1kg1"
+      ],
+      "a": "B"
+    },
+    {
+      "num": 24,
+      "q": "When an electron-positron pair annihilates, the energy released is (Electron'sMass=9x10-31kg,c=3x108m/s)",
+      "o": [
+        "1.6×10-13J",
+        "0.8x10-13J",
+        "3.2×10-13 J",
+        "4.0×10-13J Answer Keys 10 13 11 12 14 15 16 17 18 19 20 21 22 23 24"
+      ],
+      "a": "A"
+    }
+  ]
+}

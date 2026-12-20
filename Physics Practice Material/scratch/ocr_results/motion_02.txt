@@ -1,0 +1,604 @@
+=== PAGE 1 ===
+02
+projected vertically upwards from the ground with a speed of 30 m/s. The two stones will
+crosseachotherafteratime
+A. 1s
+B. 2s
+C. 3s
+D. 4s
+2. A stone (Stone #1) is dropped from the top ofa 30 m high cliff. At the same instant, another
+What will be the ratio of the distances traveled by the first and second stones when they
+cross each other? (Take g = 10m/s2)
+A. 1:5
+B. 5:1
+c. 1:1
+D. 5:30
+3. A stone (Stone #1) is dropped from the top of a 30 m high cliff. At the same instant, another
+stone (Stone #2) is projected vertically upward from the ground with a speed of 30 m/s.
+What will be the ratio of their speeds when they cross each other?
+(Take g = 10m/s2)
+A. 1:2
+B. 2:1
+C. 1:1
+D. 20:30
+4. A car is waiting at a traffic signal and when the signal turns green, the car starts ahead with
+a constant acceleration of 2 m/s2. At the same time a bus travelling with a constant speed of
+10 m/s overtakes and passes the car How far beyond it's starting point will the car overtake
+the bus?
+c. 90 m
+a. 40 m
+b.30 m
+d. 100 m
+5. A car is waiting at a traffic signal and when the signal turns green, the car starts ahead with
+a constant acceleration of 2 m/s?. At the same time a bus travelling with a constant speed of
+10 m/s overtakes and passes the car. What will the speed of car be as it overtakes the bus?
+c. 10 m/sec
+b.30 m/sec
+a. None
+d. 20 m/sec
+6. A particle moves along x axis from xi to Xf, which of the following values of the initial and
+final coordinates, which results in the displacement with the largest magnitude?
+A. Xi= 4m, Xf= -2m
+B. Xi = -4m, Xf = 4m
+C. Xi = 4m, Xf = 6m
+D. Xi = -4m, Xf = -8m
+7. A particle moves along x axis from Xi to Xf, which of the following values of the initial and
+final coordinates, which results in the displacement with the largest magnitude?
+A. Xi= 4m, Xf=-2m
+B. Xi = -4m, Xf = 4m
+C. Xi = 4m, Xf= 6m
+D. Xi = 4m, Xf = -8m
+8. Which of the following must always be true?
+I. If an object's acceleration is constant, then it must move in a straight line.
+Il. If an object's acceleration is zero, then its speed must remain constant.
+III. If an object's speed remains constant, then its acceleration must be zero.
+A. I and II only
+B. I and III only
+C. II only
+D. III only
+9. A baseball is thrown vertically into the air. The acceleration of the ball at its highest point
+(or any point during free fall motion) is
+A. 2g, down
+B. g, up
+C. Zero
+D. g, down
+10.A feather, initially at rest, is released in a vacuum 12 m above the surface of the earth.
+Which of the following statements is correct?
+CamScanner
+
+=== PAGE 2 ===
+A. The maximum velocity of the feather is 9.8 m/s
+B. The acceleration of the feather remains constant during the fall
+C. The acceleration of the feather increases during the fall
+D. The acceleration of the feather decreases until terminal velocity is reached
+between 1st and 2nd seconds of its motion, taking g=10 m/s2?
+A. 10 m
+B. 15 m
+c. 20 m
+D. 25 m
+12.If an iron ball and wooden ball of the same radius are released from the height 'h' in
+vacuum, then time taken by both of them to reach the ground will be:
+A. Unequal
+B. Equal
+C. Zero
+D. None of these
+seconds
+A. 1:3:5
+B. 1:4:9
+C. 1:25:45
+D. 1:20:45
+14.A baseball is hit straight up and is caught by the catcher 2.0 s later. The maximum height of
+the ball during this interval is, taking g=9.8 m/s?
+A. 4.9 m
+B. 19.6 m
+c. 9.8 m
+D. 12.6 m
+15.Two balls of masses m1 and m2 are thrown vertically upwards with the speed u. If air
+resistance is neglected, they will pass through their point of projection in the downward
+direction with a speed.
+A.
+B.
+m2u
+m2
+mi
+(m+mz)u
+D. u
+(m1-m2)
+16.An object dropped from the window of a tall building hits the ground in 12.0 s. If its
+acceleration is 9.8 m/s2, the height of the window above the ground is
+A. 706 m
+B. 353 m
+C. 118 m
+D. 29.4 m
+17.Distance covered by a freely falling body in 2 seconds will be
+A. 4.9 m
+B. 19.6 m
+C. 39.2 m
+D. 44.1 m
+18.A boy standing at the top of a tower of 20 m height drops a stone. Assuming g = 10 ms-2, the
+velocity with which it hits the ground is
+cS
+CamScanner
+
+=== PAGE 3 ===
+A. 20 m/s
+B. 10 m/s
+C. 40 m/s
+D. 5 m/s
+25 m, respectively. The ratio of the time taken by them to reach the ground is
+A. 5/4
+B. 5/12
+C. 12/5
+D. 4/5
+20.A hand ballis tossed vertically upward with a velocity of 19.6 meter per second.
+Approximately how high will it rise?
+A. 15 m
+B. 20 m
+C. 25 m
+D. 30 m
+21. The vertical velocity of ball thrown upward,
+_with time.
+A. Decrease linearly
+B. Doubles
+C. Remains constant
+D.Decreaseparabolically
+22.A body is moving with an initial velocity of 2 kms-1. After a time of 50 secs its velocity
+becomes 1.5 kms-1, Its acceleration will be:
+A. 30ms-2
+B. 20ms-2
+C. 40 ms-2
+D. 10 ms-2
+23.A cyclist is travelling at 15 ms-1 she applies brakes so that she doesn't collide with the wall
+in front of her at a distance of 18 m. Calculate the magnitude of deceleration
+A. 6.25 ms-2
+B. 13 ms-2
+C. 5.25 ms-2
+D. 12 ms-2
+24.If we drop an object, its initial velocity is 0 at t=0. How far will it fallin time 't'?
+A. 9.8t2
+B. 4.9t2
+C. 0.49t2
+D. 98t2
+25.A body is dropped from certain height and falls freely. Its velocity after 5 seconds will be:
+A. 0.4 m/s
+B. 9.4 m/s
+C. 0.49 m/s
+D. 4.9 m/s
+E. 49 m/s
+26.A stone is dropped from a building's top 80 m high from the ground. In how much time will
+ittouch theground?
+A. 2 s
+B. 4 s
+C. 8 s
+D. 10 s
+27.A ball is thrown vertically upwards with a velocity of 98 m/s. If it takes 10 seconds to reach
+the highest point, then the acceleration ofthe ball is:
+A. 9.8 ms-2
+B. 980 ms-2
+C. 98 ms-2
+D. -9.8 ms-2
+28.A ball is dropped from the roof of a very tall building. What is its velocity after falling for
+5.0s?
+A. 1.96 ms-1
+B. 9.80 ms-1
+C. 49.0 ms-1
+D. 98.0 ms-1
+CamScanner
+
+=== PAGE 4 ===
+the successive drops, in meters, at that instant is:
+a. 8, 4, 2, 1
+b. 7, 5, 3, 1
+c. 7.5, 5, 2.5, 1
+d. None
+30.Distance covered by a freely falling body in 3 sec will be:
+a.4.9m
+b.44.1m
+c. 19.6m
+d. 10m
+a.49.9m
+b.39.2m
+c.19.6m
+d.9.8m
+32.All objects in free fall near the surface of earth move towards the earth with:
+a. uniform acceleration
+b.variableacceleration
+c. no acceleration
+d. negative acceleration
+33.The weight of a body of mass 1 kg is:
+a. 1N
+b. 980N
+c. 98N
+N8'6'P
+34.A body of mass 5 kg starts from rest and falls freely. The distance covered by it in one
+second is:
+a. 9.8m
+b. 980m
+c. 49m
+d. 4.9m
+35.A particle, dropped from a height h, travels a distance 9h/25 in the last second. If g =
+9.8m/s2, then h is:
+a. 100 m
+b. 122.5 m
+c. 145 m
+d.16705 m
+a. 19.8m
+b. 29.4m
+c. 9.8m
+d. 4.9m
+37.The velocity of a particle at an instant is 10m/s and after 5s the velocity of the particle is
+20m/s. The velocity 3s before in m/s is:
+a.8
+b.4
+c.6
+d. 7
+38.A train of 150m length is going towards north direction at a speed of 10m/s. A parrot flies
+at a speed of 5m/s towards south direction parallel to the railway track. The time taken by
+the parrot to cross the train is equal to:
+a. 12 s
+b.8s
+c. 15 s
+d. 10 s
+39.A body is dropped from a tower, with zero velocity, reaches ground in 4 s. The height of the
+tower is about:
+a.80 m
+b. 20 m
+c. 160 m
+d.40m
+40.A car starts from rest and attains a speed of 40ms-1 in 20 sec. Its average acceleration in ms
+2 is:
+a. 0.5
+b.2
+c. 4
+d.8
+cS
+CamScanner
+
+=== PAGE 5 ===
+a. 14.9 m
+c. 39.2 m
+b.4.9 m
+d.44.1 m
+42. The distance covered by a body in time t starting from rest is:
+c. a2t/2
+a. at?2/2
+b. Vt
+d. at?
+43.A cricket ball is hit so that it travels straight up in air and it acquires 3 seconds to reach the
+maximum height. Its initial velocity is:
+a. 10m/s
+c.29.4m/s
+b.15m/s
+d.12.2 m/s
+44.Starting from rest and moving with a constant acceleration, a body covers a certain
+distance in time t. It covers the second half of the distance in time:
+(-)3
+a.亢
+d.t(1-岁)
+45.A stone is thrown vertically upwards with a velocity of 30m.s-1. If the acceleration due to
+gravity is 10m/s2, what is the distance travelled by the particle during the first second of its
+motion:
+a.30m
+b. 25m
+c.10m
+d.none of these
+46.Two bodies start falling freely from rest from the same height at an interval of 1 s. How long
+after the first body begins to fall will the two bodies be 10 m apart? (g = 10 m/s2)
+a. 0.5 s
+b.1.0 s
+c. 1.5 s
+d. 2.0 s
+47.A body dropped from a tower with zero velocity, reaches the ground in 3 sec. The height of
+thetowerisabout:
+a.45m
+c. 160m
+b.20m
+d.40m
+48. What will be the ratio of the distances moved by a freely falling body from rest in 4th and 5th
+seconds ofjourney?
+b. 7: 9
+a. 4: 5
+c. 16: 25
+d. 1: 1
+49.A particle moves with constant velocity of 10ms-1, It covers a distance of 20m along a
+straight line in two seconds. What is acceleration of the particle?
+a.20ms-2
+b. 10ms-2
+c. 1 ms-2
+d. zero
+50.A body moves from rest with a constant acceleration of 5 m/s2. Its instantaneous speed in
+m/s at the end of 10 seconds is:
+b. 5
+c. 2
+a. 50
+d. 0.5
+51.A car travelling at a speed of 30 km/hour is brought to a halt in 8 m by applying brakes. If
+the same car is travelling at 60 km/hour, it can be brought to a halt with the same braking
+force in
+A. 8m
+B. 16 m
+C. 24 m
+D. 32 m
+cS
+CamScanner
+
+=== PAGE 6 ===
+ground and bounces back. Direction of which of these changes in the progress
+A. Velocity only
+B.Acceleration,velocityanddisplacement
+C. Displacement and velocity
+D.Displacement and acceleration
+following which path (according to the observer on the station):
+A. Circular path
+B. Hyperbolic
+C. Straight line path
+D. Parabolic path
+following which path (according to the observer on the train who dropped the ball):
+A. Circular path
+B. Hyperbolic
+C. Straight line path
+D. Parabolic path
+55. The distance travelled by a moving car with velocity 15 m/s in 2 seconds, deceleration at 2
+m/s2 is equal to:
+A. 30 m
+B. 16 m
+C. 34m
+D. 26 m
+56. The distance travelled by a moving car with velocity 15 m/s in 2 seconds, acceleration at 2
+m/s2 is equal to:
+A.30m
+B. 16 m
+C. 34 m
+D. 26 m
+57.A man in a train moving with a constant velocity drops a ball on the platform. The path of
+the ball as seen by an observer standing on the platform is:
+a. a straight-line
+b.a circle
+c. a parabola
+d. none of these
+58.Two cars A and B travel along the same road in the same direction from the same starting
+How many hours will it take for B to overtake A?
+b.3
+a. 2
+c. 4
+d. 5
+59.In the above question, the distance travelled by the cars (in km) when they meet is:
+a. 100
+b.200
+c. 300
+d. 400
+60.Two cars A and B travel along the same road in the same direction from the same starting
+place. Car A maintains a speed of 60 km/h and car B 75 km/h, but B starts one hour later.
+How many hours will it take for B to overtake A?
+c. 5
+b.3
+a. 2
+d. 4
+61.In the above question, the distance travelled by the cars (in km) when they meet is:
+c. 300
+b. 200
+a. 100
+d. 400
+CamScanner
+
+=== PAGE 7 ===
+62. When two bodies move towards each other with constant speeds, the distance between
+them decreases at the rate of 9 m/s. if they move is the same direction with the same
+speeds, the distance between them increases at the rate of 4 m/s. Then their speeds are:
+a.6.5m/s &2.5m/s
+b.7m/s&2m/s
+c.4m/s&5m/s
+d.None ofthese
+63. Speed ofa train is reduced from 60 km/hr to 15 km/hr whilst it travels a distance of 450
+m. If the retardation is uniform, find how much further will it travel before coming to rest?
+a. 30 m
+b. 7.5 m
+c. 4.5 m
+d. 8.5 m
+retardation of 10 cm/sec2. Find the time it takes to define 1500 cm.
+a. 10s
+b. 30 s
+c. Both
+d. None
+65.Two masses A & B are moving in the same straight line. A move with a uniform velocity of
+11 m/sec; B starts from rest at the instant when it is 52.5 m ahead of A & moves with a
+uniform acceleration of 1 m/sec2. When will A catch B?
+a. 7 sec
+b. 15 sec
+c. 4.5 sec
+d. 8.5 sec
+66.In the above question, when will B catch A?
+a. 7 sec
+b. 15 sec
+c. 4.5 sec
+d. 8.5 sec
+67.Two bodies start moving in the same straight line at the same instant of time from the same
+origin. First body moves with a constant velocity of 40 m/s, and the second starts from rest
+with a constant acceleration of 4 m/s2. Find the time elapses before the second catches the
+first body.
+a. 10sec
+b. 20 sec
+c.30 sec
+d. 40 sec
+68.A ball is projected vertically upwards from the ground with a velocity of 20 m/s.
+a. How high it will go? (Answer: 2 sec.)
+b. How long will it take to reach the highest point? (Answer: 20m)
+c.
+When will it return to the ground? (Answer: 4 sec.)
+d. With what velocity will it return to the ground? (Answer: 20 m/s)
+69.A ball thrown vertically upwards with a speed of 20 m/s from the top of a tower strikes the
+base ofa tower in 6 seconds. Find height of the tower?
+b.75 m
+a. 60m
+c. 45 m
+d. 85 m
+70.A boy on a 20 m high cliff drops a stone. One second later he throws down another stone.
+Both the stones hit the ground simultaneously. Find the initial velocity of the second stone?
+a.15m/s
+b.75m/s
+c. 45 m/s
+d. 85 m/s
+71.A balloon is going upwards with a speed 10 m/s. When it is 400 m above the ground a stone
+is gently dropped. After how much time and with what velocity will the stone hit the
+ground?
+a.10 seconds&90 m/s.
+b.20 seconds&100 m/s.
+c. 30 seconds & 110 m/s.
+d. 40 seconds&120 m/s.
+72.A body starting from rest and moving with constant acceleration, covers 20 m in the first
+second. The distance travelled byit in 2nd second is
+a. 20m
+b.30 m
+c. 40 m
+d. 60 m
+CamScanner
+
+=== PAGE 8 ===
+73.A car running at 60 km/h is caused to stop in 3 s. Its average deceleration in km/h/s is:
+a. 5
+b. 10
+c. 20
+d. 60
+74.A stone, dropped from the top of the tower travels 25 m in the last second of its journey.
+The height of the tower is (g=10m/s2)
+a. 45m
+b. 90 m
+c. 72 m
+d.135 m
+are in theratio:
+a. 1:2:3
+b.1:3:5
+c.1:4:9
+d. None
+76.A stone falls freely from rest. The distance covered by it in the last second is equal to the
+distance covered by it in the first three seconds. The time taken by the stone to reach the
+ground is:
+a. 4s
+b.5 s
+c.8s
+d. 10 s
+77.A body, moving with constant acceleration, travels 200 cm in first two seconds and 220 cm
+in next four seconds. Its velocity after 7 seconds from the start is:
+a. 20 cm/s
+b. 100 cm/s
+c. 50 cm/s
+d. 10 cm/s
+78.A bullet fired into a fixed wooden block loses half its velocity after penetrating 60 cm. It
+comes to rest after penetrating a further distance of
+a. 10 cm
+c. 40 cm
+b. 20 cm
+d. 60 cm
+79.Two trains A and B, 100 km apart, are travelling towards each other with starting speeds of
+50 km/h for both, train A accelerating at 18 km/h? and B decelerating at 18 km/h?. The
+distance from the initial position of A where the engines cross each other is:
+a. 50 km
+b. 68 km
+c. 32 km
+d. 59 km
+80. A stone is dropped from a certain height can reach the ground in 5 s. If it is stopped after 3
+seconds of its fall and then allowed to fall again, the time taken by the stone to reach the
+ground for the remaining distance is:
+b.3 s
+c. 4 s
+a. 2 s
+d.None ofthese
+81.A body starts from rest and moves with a constant acceleration. The ratio of the distance
+covered in the nth second to the distance covered in n seconds is:
+2-1
+b, 1+
+d.2+1
+a.
+n2
+n2
+82. The initial velocity of a particle moving in a straight line is 10 m/s and its retardation is 2
+m/s2. The distance moves by the particle in the fifth second of its motion is:
+c. 50 m
+b. 19 m
+d. 75 m
+a. 1 m
+83yA ball dropped from a tower covers half the total distance in the last second of its motion.
+The total time of fall is (g= 10 m/s2):
+c. (2 + V2) s
+a. V2 s
+b. 2 s
+d.2V2 s
+cS
+CamScanner
+
+=== PAGE 9 ===
+Answer Keys
+43
+57
+15
+71
+29
+58
+16
+72
+30
+59
+17
+31
+45
+73
+46
+74
+60
+18
+32
+61
+33
+47
+75
+19
+20
+34
+48
+76
+62
+21
+35
+49
+63
+36
+50
+64
+78
+22
+51
+65
+37
+23
+79
+24
+38
+52
+66
+80
+10
+11
+25
+39
+53
+67
+81
+26
+40
+54
+68
+82
+12
+All the Above
+55
+69
+83
+13
+27
+41
+14
+56
+70
+28
+42
+
